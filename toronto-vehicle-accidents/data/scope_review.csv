@@ -1,0 +1,146 @@
+collision_id,datetime,street1,street2,road_user,impactype,road_class,accloc,flag
+2006:897916,2006-04-18T19:30,WARDEN AVE,COMSTOCK RD,passenger,Angle,Major Arterial,At Intersection,transit bus
+2006:909261,2006-06-19T12:08,LAKE SHORE BLVD W,FIFTH ST,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2006:909409,2006-06-20T20:55,BARTLEY DR,TISDALE AVE,motorcyclist,SMV Unattended Vehicle,Collector,At Intersection,unattended vehicle
+2007:997564,2007-10-19T10:10,BERGAMOT AVE,ISLINGTON AVE,passenger,Approaching Head On,Collector,,transit bus
+2007:1004342,2007-11-23T09:50,DON MILLS RD,OVERLEA BLVD,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2007:1004306,2007-11-23T19:47,ST CLAIR AVE E,BRIMLEY RD,passenger,SMV Unattended Vehicle,Minor Arterial,,unattended vehicle
+2008:1045221,2008-06-27T00:53,FLEET ST,STADIUM RD,driver,Approaching Head On,Major Arterial,,transit bus
+2008:1069315,2008-11-11T07:20,PHARMACY AVE,STEELES AVE E,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2009:1094299,2009-03-13T09:14,GERRARD ST E,DE GRASSI ST,pedestrian,Pedestrian Collision (internal code),Minor Arterial,At Intersection,transit bus
+2009:1100239,2009-04-20T13:30,RONCESVALLES AVE,HIGH PARK BLVD,pedestrian,Pedestrian Collision (internal code),Minor Arterial,,transit bus
+2009:1102324,2009-05-01T12:36,ST CLAIR AVE W,ORIOLE RD,passenger,SMV Unattended Vehicle,Major Arterial,,unattended vehicle
+2009:1111945,2009-06-30T19:30,5050 SHEPPARD AVE E,,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2009:1122417,2009-09-01T12:03,SPADINA AVE,NASSAU ST,cyclist,Cyclist Collision (internal code),Major Arterial,,transit bus
+2009:1142168,2009-12-15T01:22,WILSON AVE,DUFFERIN ST,driver,SMV Unattended Vehicle,Major Arterial,At Intersection,unattended vehicle
+2010:1148390,2010-01-18T06:55,MOUNT PLEASANT RD,EGLINTON AVE E,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2010:1149557,2010-01-24T00:32,QUEEN ST E,MUNRO ST,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2010:1154990,2010-02-28T23:00,VILLIERS ST,MUNITION ST,driver,SMV Unattended Vehicle,Local,,unattended vehicle
+2010:1171997,2010-06-06T08:22,UNIVERSITY AVE,ORDE ST,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2010:1177531,2010-07-16T16:47,JANE ST,DUNDAS ST W,passenger,Turning Movement,Major Arterial,At Intersection,transit bus
+2010:1184434,2010-08-20T22:15,LAKE SHORE BLVD E,JOSEPH DUGGAN RD,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2010:1189134,2010-09-14T10:55,SPADINA AVE,SULLIVAN ST,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2010:1189375,2010-09-15T04:18,WESTON RD,CHURCH ST,driver,SMV Unattended Vehicle,Minor Arterial,,unattended vehicle
+2010:1202989,2010-11-19T07:44,LOWER SPADINA AVE,LAKE SHORE BLVD W,cyclist,Cyclist Collision (internal code),Major Arterial,At Intersection,transit bus
+2010:1206992,2010-12-11T19:35,ST CLAIR AVE E,DANFORTH RD,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2010:1209207,2010-12-23T20:27,BATHURST ST,BRIDGMAN AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2011:1212031,2011-01-11T10:23,QUEEN ST W,BATHURST ST,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2011:1213866,2011-01-21T05:19,DUFFERIN ST,NORTON AVE W,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2011:1215284,2011-01-29T00:00,BLOOR ST W,CONCORD AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2011:1249510,2011-08-16T06:06,374 BROCK AVE,PUBLIC LANE,driver,SMV Other,Laneway,,laneway/trail
+2011:1252228,2011-08-30T14:38,LAWRENCE AVE E,E OF DVP ON RAMP Aven,passenger,Rear End,Major Arterial,,transit bus
+2011:1270884,2011-12-21T07:06,JANE ST,DRIFTWOOD AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2012:1277329,2012-01-26T09:03,DIXON RD,ISLINGTON AVE,passenger,Turning Movement,Major Arterial,At Intersection,transit bus
+2012:1311647,2012-08-25T23:50,MARILAKE DR,SUMMERGLADE DR,driver,SMV Unattended Vehicle,Local,,unattended vehicle
+2013:1334928,2013-01-10T18:51,MORNINGSIDE AVE,OLD FINCH AVE,driver,Turning Movement,Minor Arterial,At Intersection,transit bus
+2013:1336921,2013-01-23T15:56,EGLINTON AVE E,SINNOTT RD,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2013:1364430,2013-07-08T17:15,MCCOWAN RD,KENHATCH BLVD,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2013:1370122,2013-08-13T11:33,STEELES AVE E,MIDDLEFIELD RD,passenger,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2013:130927832,2013-11-07T11:41,HARBORD ST,SPADINA AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,,transit bus
+2014:142586405,2014-07-28T05:53,HUMBERLINE DR,FINCH AVE W,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2014:4002817424,2014-09-01T01:47,EGLINTON AVE E,MARKHAM RD,pedestrian,Pedestrian Collision (internal code),Major Arterial,Non-Intersection,transit bus
+2014:142879736,2014-09-10T06:20,OKEEFE LANE,DUNDAS SQ,pedestrian,Pedestrian Collision (internal code),Laneway,,laneway/trail
+2014:143084786,2014-10-11T10:24,LAWRENCE AVE W,ALLEN X N LAWRENCE RAMP,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2014:4003267619,2014-11-09T05:59,KIPLING AVE,WESTHUMBER BLVD,passenger,Angle,Major Arterial,At Intersection,transit bus
+2014:4003516677,2014-12-19T17:40,FINCH AVE E,NEILSON RD,pedestrian,Pedestrian Collision (internal code),Minor Arterial,At Intersection,transit bus
+2015:5000260881,2015-02-13T15:16,ROYAL YORK RD,MANITOBA ST,passenger,Other,Minor Arterial,,transit bus
+2015:5000611703,2015-04-13T17:34,WILSON AVE,WILLIAM CRAGG DR,driver,Rear End,Major Arterial,,transit bus
+2015:5001722553,2015-10-06T06:21,MORNINGSIDE AVE,SHEPPARD AVE E,driver,Rear End,Major Arterial,Non-Intersection,transit bus
+2015:5002074254,2015-12-03T20:38,KINGSTON RD,FAIRCROFT BLVD,driver,SMV Unattended Vehicle,Major Arterial,Non-Intersection,unattended vehicle
+2016:6000164025,2016-01-28T09:25,DUNDAS ST W,POPLAR AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2016:6000294353,2016-02-18T22:30,MACDONELL AVE,LN n QUEEEN E FULLER,pedestrian,Pedestrian Collision (internal code),Local,At Intersection,transit bus
+2016:6001334259,2016-07-29T18:25,KINGSTON RD,GUILDCREST DR,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2016:6001535813,2016-08-30T06:30,WARDEN AVE,FINCH AVE E,passenger,Rear End,Major Arterial,At Intersection,transit bus
+2016:6001911469,2016-10-27T15:49,CHERRY ST,POLSON ST,driver,SMV Other,Collector,Overpass or Bridge,bridge/tunnel
+2017:7000303904,2017-02-18T00:29,KIPLING AVE,NEW TORONTO ST,driver,SMV Other,Major Arterial,Underpass or Tunnel,bridge/tunnel
+2017:7001287888,2017-07-18T10:54,EGLINTON AVE E,MIDLAND AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,Non-Intersection,transit bus
+2017:7001442419,2017-08-10T18:10,SHEPPARD AVE E,WATER TOWER GT,driver,Rear End,Major Arterial,At Intersection,transit bus
+2018:8008069034,2018-05-04T23:54,DIXON RD,27 S DIXON W RAMP,pedestrian,Pedestrian Collision (internal code),Major Arterial,Overpass or Bridge,bridge/tunnel
+2018:8000879182,2018-05-15T22:37,LAKE SHORE BLVD W,THIRTEENTH ST,passenger,Sideswipe,Major Arterial,Intersection-Related,transit bus
+2018:8000967424,2018-05-29T09:34,STEELES AVE E,KENNEDY RD,passenger,Other,Major Arterial,Intersection-Related,transit bus
+2018:8001460468,2018-08-09T00:50,HIGHWAY 2A W,HIGHLAND CREEK OVERPASS,pedestrian,Pedestrian Collision (internal code),Expressway,Non-Intersection,expressway/ramp
+2018:8001751421,2018-09-21T16:00,NUTHATCH LANE,DOCTOR O LANE,pedestrian,Pedestrian Collision (internal code),Laneway,Intersection-Related,laneway/trail
+2018:8002016979,2018-11-01T17:12,AVENUE RD,GLENGARRY AVE,passenger,Rear End,Major Arterial,Intersection-Related,transit bus
+2018:8002065935,2018-11-09T06:50,ELLESMERE RD,BIRCHMOUNT RD,pedestrian,Pedestrian Collision (internal code),Major Arterial,Non-Intersection,transit bus
+2018:8002139374,2018-11-20T18:04,665 LAWRENCE AVE W,,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2019:9000088115,2019-01-15T05:55,155 UNIVERSITY AVE,,pedestrian,Pedestrian Collision (internal code),Major Arterial,Laneway,laneway/trail
+2019:9000419013,2019-03-07T09:01,EGLINTON AVE W,MCROBERTS AVE,pedestrian,Pedestrian Collision (internal code),Major Arterial,Non-Intersection,transit bus
+2019:9000524060,2019-03-23T03:30,SHEPPARD AVE W,SUNFIELD RD,driver,Turning Movement,Major Arterial,At Intersection,transit bus
+2019:9000563702,2019-03-29T06:30,BLOOR ST E,SHERBOURNE ST,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2019:9001965744,2019-10-11T16:24,1166 ISLINGTON AVE,,driver,SMV Unattended Vehicle,Major Arterial,Non-Intersection,unattended vehicle
+2020:0001915138,2020-10-08T23:30,COLLEGE ST,RUSHOLME PARK CRES,motorcyclist,SMV Unattended Vehicle,Major Arterial,Non-Intersection,unattended vehicle
+2020:0002109352,2020-11-06T19:20,WILLIAM R ALLEN RD N,LAWRENCE AVE W,pedestrian,Pedestrian Collision (internal code),Expressway,Non-Intersection,expressway/ramp
+2021:1000734326,2021-04-21T23:05,DUNDAS ST W,AUGUSTA AVE,passenger,SMV Unattended Vehicle,Major Arterial,Intersection-Related,unattended vehicle
+2021:1001013918,2021-05-31T22:40,DON VALLEY PARKWAY S,DON MILLS RD,motorcyclist,SMV Other,Expressway,Non-Intersection,expressway/ramp
+2021:1001163687,2021-06-21T18:42,FINCH AVE E,KENNETH AVE,passenger,Rear End,Major Arterial,Non-Intersection,transit bus
+2021:1001249614,2021-07-03T22:33,DON VALLEY PARKWAY S,GERRARD ST E,pedestrian,Pedestrian Collision (internal code),Expressway,Non-Intersection,expressway/ramp
+2021:1001250454,2021-07-04T01:38,KINGSTON RD,SHEPPARD AVE E,driver,Angle,Major Arterial,At Intersection,transit bus
+2021:1001373443,2021-07-21T19:37,27 S 427 C S RAMP,HIGHWAY 401 X E,passenger,Rear End,Expressway Ramp,Non-Intersection,expressway/ramp
+2021:1001547694,2021-08-15T14:15,DON VALLEY PARKWAY N,BAYVIEW BLOOR DVP N RAMP,motorcyclist,Rear End,Expressway,Non-Intersection,expressway/ramp
+2021:1001719723,2021-09-01T11:24,COXWELL AVE,GERRARD ST E,passenger,Other,Minor Arterial,At Intersection,transit bus
+2021:1001896382,2021-10-03T01:32,F G GARDINER XY E,ISLINGTON AVE,passenger,Rear End,Expressway,Non-Intersection,expressway/ramp
+2021:1002183788,2021-11-12T20:30,DON VALLEY PARKWAY S,DUNDAS ST E,pedestrian,Pedestrian Collision (internal code),Expressway,Non-Intersection,expressway/ramp
+2022:2000223282,2022-02-03T09:22,F G GARDINER XY W,ROYAL YORK RD,driver,Rear End,Expressway,Non-Intersection,expressway/ramp
+2022:2000383216,2022-02-28T10:50,FINCH AVE E,MCCOWAN RD,pedestrian,Pedestrian Collision (internal code),Major Arterial,At Intersection,transit bus
+2022:2000699120,2022-04-15T00:43,DON VALLEY PARKWAY S,LEASIDE BDGE,pedestrian,Pedestrian Collision (internal code),Expressway,Non-Intersection,expressway/ramp
+2022:2001166978,2022-06-20T00:47,MARKHAM RD,BLAKEMANOR BLVD,pedestrian,Pedestrian Collision (internal code),Major Arterial,Non-Intersection,transit bus
+2022:2001513623,2022-08-07T00:13,HIGHWAY 2A E,HIGHLAND CREEK OVERPASS,pedestrian,Pedestrian Collision (internal code),Expressway,Non-Intersection,expressway/ramp
+2022:2001863583,2022-09-24T22:18,DUFFERIN ST,MARTIN ST,motorcyclist,Angle,Major Arterial,Non-Intersection,transit bus
+2023:3000810912,2023-04-13T06:00,84 BARRINGTON AVE,,pedestrian,Reversing,Local,Non-Intersection,reversing
+2023:3000839391,2023-04-16T08:24,BLOOR ST W,ABERFOYLE CRES,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2023:3001015199,2023-05-07T00:35,MARKHAM RD,SHEPPARD AVE E,pedestrian,Reversing,Major Arterial,Non-Intersection,reversing
+2023:3001288337,2023-06-06T07:31,MOUNT PLEASANT BLOOR RAMP,MOUNT PLEASANT RD,pedestrian,Reversing,Major Arterial Ramp,Laneway,expressway/ramp; laneway/trail; reversing
+2023:3001362364,2023-06-14T12:35,EGLINTON AVE E,MASON RD,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3001452923,2023-06-24T00:31,GARDINER E LOWER JARVIS RAMP,LOWER JARVIS ST,pedestrian,Reversing,Expressway Ramp,Non-Intersection,expressway/ramp; reversing
+2023:3001535064,2023-07-03T00:26,MORNINGSIDE AVE,MORNINGVIEW TRL,pedestrian,Reversing,Minor Arterial,Non-Intersection,reversing
+2023:3001559884,2023-07-05T16:25,DUNDAS ST W,HIGH PARK AVE,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3001611724,2023-07-11T13:53,HORNER AVE,THIRTIETH ST,pedestrian,Reversing,Minor Arterial,Intersection-Related,reversing
+2023:3001759851,2023-07-28T22:18,WARDEN AVE,ELLESMERE RD,pedestrian,Reversing,Major Arterial,Non-Intersection,reversing
+2023:3001816584,2023-08-04T18:48,VAUGHAN RD,ATLAS AVE,pedestrian,Reversing,Minor Arterial,Non-Intersection,reversing
+2023:3002104181,2023-09-08T20:39,VICTORIA PARK AVE,BISCAYNE BLVD,pedestrian,Reversing,Major Arterial,Non-Intersection,reversing
+2023:3002326104,2023-10-06T04:11,BURNHAMTHORPE RD,THE WEST MALL,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2023:3002330153,2023-10-06T15:44,BROWNS LINE,JELLICOE AVE,pedestrian,Reversing,Major Arterial Ramp,Non-Intersection,expressway/ramp; reversing
+2023:3002371012,2023-10-12T06:47,STEELES AVE E,KELVIN GROVE AVE,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2023:3002403703,2023-10-16T10:40,DAVISVILLE AVE,MOUNT PLEASANT RD,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2023:3002964045,2023-10-27T19:44,150 WYNFORD DR,,pedestrian,Reversing,Minor Arterial,Intersection-Related,reversing
+2023:3002515701,2023-10-30T10:14,DUFFERIN ST,RIDELLE AV,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3002578946,2023-11-07T06:20,KIPLING AVE,RONSON DR,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3002611058,2023-11-11T03:03,FGX W,B AMD DUNN AV,passenger,SMV Other,Expressway,Non-Intersection,expressway/ramp
+2023:3002626902,2023-11-13T10:33,DUFFERIN ST,EGLINTON AVE W,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3002633234,2023-11-14T06:42,WELLINGTON ST E,SCOTT ST,pedestrian,Reversing,Minor Arterial,Intersection-Related,reversing
+2023:3002743496,2023-11-28T10:25,YONGE ST,HILLSDALE AVE E,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3002816709,2023-12-07T12:46,ST CLAIR AVE W,WINONA DR,pedestrian,Reversing,Major Arterial,Intersection-Related,reversing
+2023:3002835959,2023-12-09T20:40,256 EPSOM DOWNS DR,,pedestrian,Reversing,Local,Non-Intersection,reversing
+2023:3002971030,2023-12-28T19:11,DUFFERIN ST,FISHER ST,pedestrian,Reversing,Minor Arterial,Non-Intersection,reversing
+2024:4000146970,2024-01-20T08:43,LAKE SHORE BLVD E,CHERRY ST,driver,Approaching Head On,Expressway,Non-Intersection,expressway/ramp
+2024:4000243538,2024-02-01T18:55,JANE ST,CLAIR RD,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2024:4000255083,2024-02-03T08:30,FINCH AVE E,WILLOWDALE AVE,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2024:4000307046,2024-02-09T21:35,MILNER AVE,MORNINGSIDE AVE,pedestrian,Reversing,Major Arterial,Non-Intersection,reversing
+2024:4000445004,2024-02-28T12:10,DON VALLEY PARKWAY S,YORK MILLS RD,passenger,Sideswipe,Expressway,Non-Intersection,expressway/ramp
+2024:4000503890,2024-03-06T22:06,GARDINER XWY,,pedestrian,Reversing,Expressway,Non-Intersection,expressway/ramp; reversing
+2024:4000534624,2024-03-11T05:36,640 LAWRENCE AVE W,,pedestrian,Reversing,Major Arterial,Non-Intersection,reversing
+2024:4000724712,2024-04-04T22:11,AVENUE RD,WILSON AVE,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2024:4000890993,2024-04-26T08:52,ALBION RD,BEATTIE AVE,pedestrian,Reversing,Major Arterial,At Intersection,reversing
+2024:4000924442,2024-04-30T13:23,AVENUE RD,ELGIN AVE,cyclist,Cyclist Collision (internal code),Major Arterial,At Intersection,e-scooter/e-bike
+2024:4001170728,2024-05-30T13:48,ST. DUNSTAN DR,DANFORTH AVE,pedestrian,Reversing,Local,Non-Intersection,reversing
+2024:4001225203,2024-06-06T05:09,RONCESVALLES AVE,BOUSTEAD AVE,pedestrian,Reversing,Minor Arterial,Non-Intersection,reversing
+2024:4001308528,2024-06-16T11:59,LEASIDE BDGE,DON VALLEY PARKWAY N,passenger,SMV Other,Expressway,Non-Intersection,expressway/ramp
+2024:4001454862,2024-07-04T02:04,F G GARDINER XY E,DUFFERIN ST,passenger,Rear End,Expressway,Non-Intersection,expressway/ramp
+2024:4999999901,2024-08-15T11:32,LESLIE ST,SHEPPARD AVE E,cyclist,Cyclist Collision (internal code),,Trail,laneway/trail
+2024:4002214492,2024-10-09T16:02,KINGSTON RD,KINDSWOOD RD,pedestrian,SMV Other,Major Arterial,At Intersection,transit bus
+2024:4002675153,2024-12-10T20:25,OSSINGTON AVE,BLOOR ST W,pedestrian,SMV Other,Major Arterial,Intersection-Related,transit bus
+2025:5000308970,2025-02-11T10:45,WILSON AVE,HWY 401 WB OFF RAMP,pedestrian,SMV Other,Expressway Ramp,T Intersection,expressway/ramp
+2025:5000885791,2025-04-29T18:03,SHEPPARD AVE E,MEADOWVALE RD,driver,Rear End,Major Arterial,Intersection-Related,transit bus
+2025:5001027926,2025-05-18T00:32,HWY 401 EB OFF RAMP RAMP E,RENFORTH DR,passenger,Angle,Expressway Ramp,Intersection-Related,expressway/ramp
+2025:5001208906,2025-06-10T19:06,KIPLING AVE,STEELES AVE W,motorcyclist,Same Direction,Major Arterial,Non-Intersection,transit bus
+2025:5999999901,2025-06-12T21:00,DANFORTH AVE,BROADVIEW AVE,other_micromobility,Cyclist Collision (internal code),,Non-Intersection,e-scooter/e-bike
+2025:5001286160,2025-06-20T19:41,GARDINER EXPY E,ISLINGTON AVE,motorcyclist,Rear End,Expressway,Non-Intersection,expressway/ramp
+2025:5001385176,2025-07-03T15:15,ATOMIC AVE,NORTH QUEEN ST,cyclist,Turning Movement,Minor Arterial,At Intersection,e-scooter/e-bike
+2025:5001424314,2025-07-08T17:40,GARDINER EXPY W,LOWER JARVIS ST,driver,Rear End,Expressway,Non-Intersection,expressway/ramp
+2025:5001495986,2025-07-18T06:38,CHURCH ST,GERRARD ST E,cyclist,Angle,Minor Arterial,Intersection-Related,e-scooter/e-bike
+2025:5001593834,2025-07-30T21:00,CODSELL AVE,GODDARD ST,other_micromobility,Angle,Local,Intersection-Related,e-scooter/e-bike
+2026:6000039154,2026-01-06T14:29,2571 KINGSTON RD,MIDLAND AVE,pedestrian,Reversing,Major Arterial,At/Near Private Drive,reversing
+2026:6001133854,2026-06-01T18:36,79 SHORNCLIFFE RD,,driver,SMV Unattended Vehicle,,Non-Intersection,unattended vehicle
+2026:6991301938,2026-06-23T15:53,KINGSTON RD,RASPBERRY RD,cyclist,Cyclist Collision (internal code),,Non-Intersection,e-scooter/e-bike
+2026:6001481640,2026-07-17T08:44,DUFFERIN ST,DUFFERIN PARK AVE,other_micromobility,Turning Movement,,At Intersection,e-scooter/e-bike
+2026:6001576257,2026-07-29T19:40,UNWIN AVE,LESLIE ST,other_micromobility,Turning Movement,,Non-Intersection,e-scooter/e-bike

@@ -1,0 +1,942 @@
+ID,Field,Value,Note
+2016_6000179020,Intersection,Y,Dufferin St and Armstrong Ave; pedestrian crossing Dufferin (CityNews/Toronto Star via pasted summary)
+2016_6000181395,Intersection,Y,Reported at Derrydown Rd and Romfield Dr; crash also described near a curve by Killamarsh Dr (borderline)
+2016_6000188538,Intersection,Y,Reported "near" Birmingham St and Twenty First/Second St; two-vehicle collision (judgement call)
+2016_6000414700,Intersection,N,Reported just east of Islington Ave on Steeles; report location wording inconsistent (judgement call)
+2023_3002628249,Intersection,Y,Finch Ave E and Warden Ave; news described rider as 50s vs City age 34 (same collision per user)
+2026_6001452933,Intersection,Y,Ran red light at Lawrence Ave E and Charlottetown Blvd; news date 13 Jul vs City date 7 Jul unresolved
+2024_4001569684,Age,"0, 42","Infant of the 42-year-old victim died the next day; age 0 is an assumption, NA was listed first"
+2026_6000753475,Age,80,From an AI Overview; unconfirmed death in report
+2026_6000926263,Age,25,ESTIMATE; report said motorcyclist in his 20s
+2026_6001121140,Age,66,From an AI Overview citing CP24
+2026_6002149186,Gender,Female,CP24 Oct 13 2026: 68-year-old woman died in two-vehicle crash on Lawrence Ave E
+2026_6002149186,Mobility Scooter,N,Occupant of a vehicle in a two-vehicle collision
+2026_6002149186,Single Vehicle,N,BMW and Ford Escape collided (two vehicles)
+2026_6002282924,Mobility Scooter,N,42-year-old Toronto traffic agent on foot directing traffic; struck by dump truck (CP24 Oct 29 2026)
+2026_6002282924,Single Vehicle,N,Pedestrian struck by a dump truck
+2026_6002089357,Gender,Male,CP24 Oct 4 2026: adult male found on roadway near Keele St and Steeles Ave W ~2am; article says Vaughan/North York; age not given (probable match)
+2026_6002089357,Mobility Scooter,N,Pedestrian struck by a vehicle (probable match)
+2026_6002089357,Single Vehicle,N,Pedestrian struck by a vehicle (probable match)
+2026_6001930216,Gender,Male,agent research (high): Motorcycle vs left-turning car; age not stated https://www.cp24.com/local/toronto/2026/09/14/motorcyclist-dead-following-collision-involving-a-car-in-scarborough/
+2026_6001930216,Mobility Scooter,N,agent research (high): Motorcycle vs left-turning car; age not stated https://www.cp24.com/local/toronto/2026/09/14/motorcyclist-dead-following-collision-involving-a-car-in-scarborough/
+2026_6001930216,Single Vehicle,N,agent research (high): Motorcycle vs left-turning car; age not stated https://www.cp24.com/local/toronto/2026/09/14/motorcyclist-dead-following-collision-involving-a-car-in-scarborough/
+2026_6001889080,Gender,Male,agent research (high): Motorcycle struck by left-turning SUV https://www.tps.ca/media-centre/news-releases/66866/
+2026_6001889080,Mobility Scooter,N,agent research (high): Motorcycle struck by left-turning SUV https://www.tps.ca/media-centre/news-releases/66866/
+2026_6001889080,Single Vehicle,N,agent research (high): Motorcycle struck by left-turning SUV https://www.tps.ca/media-centre/news-releases/66866/
+2026_6001864527,Gender,"Male, Male",agent research (high): Audi hit traffic pole; driver and passenger https://www.tps.ca/media-centre/news-releases/66850/
+2026_6001864527,Mobility Scooter,N,agent research (high): Audi hit traffic pole; driver and passenger https://www.tps.ca/media-centre/news-releases/66850/
+2026_6001864527,Single Vehicle,Y,agent research (high): Audi hit traffic pole; driver and passenger https://www.tps.ca/media-centre/news-releases/66850/
+2026_6001856314,Gender,Female,agent research (high): Pedestrian struck by RAV4 https://www.cp24.com/local/toronto/2026/09/05/82-year-old-woman-struck-by-suv-in-scarborough-dies-in-hospital/
+2026_6001856314,Mobility Scooter,N,agent research (high): Pedestrian struck by RAV4 https://www.cp24.com/local/toronto/2026/09/05/82-year-old-woman-struck-by-suv-in-scarborough-dies-in-hospital/
+2026_6001856314,Single Vehicle,N,agent research (high): Pedestrian struck by RAV4 https://www.cp24.com/local/toronto/2026/09/05/82-year-old-woman-struck-by-suv-in-scarborough-dies-in-hospital/
+2026_6001860840,Gender,Female,agent research (high): Pedestrian on sidewalk hit by SUV https://www.tps.ca/media-centre/news-releases/66848/
+2026_6001860840,Mobility Scooter,N,agent research (high): Pedestrian on sidewalk hit by SUV https://www.tps.ca/media-centre/news-releases/66848/
+2026_6001860840,Single Vehicle,N,agent research (high): Pedestrian on sidewalk hit by SUV https://www.tps.ca/media-centre/news-releases/66848/
+2026_6001738439,Gender,Male,agent research (medium): Motorcycle vs BMW; age not stated in release https://www.tps.ca/media-centre/news-releases/66743/
+2026_6001738439,Mobility Scooter,N,agent research (medium): Motorcycle vs BMW; age not stated in release https://www.tps.ca/media-centre/news-releases/66743/
+2026_6001738439,Single Vehicle,N,agent research (medium): Motorcycle vs BMW; age not stated in release https://www.tps.ca/media-centre/news-releases/66743/
+2026_6001591576,Gender,Male,agent research (high): Pedestrian struck by TTC streetcar https://www.tps.ca/media-centre/news-releases/66583/
+2026_6001591576,Mobility Scooter,N,agent research (high): Pedestrian struck by TTC streetcar https://www.tps.ca/media-centre/news-releases/66583/
+2026_6001591576,Single Vehicle,N,agent research (high): Pedestrian struck by TTC streetcar https://www.tps.ca/media-centre/news-releases/66583/
+2026_6001576257,Gender,Male,agent research (high): E-scooter rider vs Sprinter van https://www.tps.ca/media-centre/news-releases/66559/
+2026_6001576257,Mobility Scooter,N,agent research (high): E-scooter rider vs Sprinter van https://www.tps.ca/media-centre/news-releases/66559/
+2026_6001576257,Single Vehicle,N,agent research (high): E-scooter rider vs Sprinter van https://www.tps.ca/media-centre/news-releases/66559/
+2026_6001481640,Gender,Male,agent research (high): E-scooter rider vs Honda Civic turning left https://www.tps.ca/media-centre/news-releases/66454/
+2026_6001481640,Mobility Scooter,N,agent research (high): E-scooter rider vs Honda Civic turning left https://www.tps.ca/media-centre/news-releases/66454/
+2026_6001481640,Single Vehicle,N,agent research (high): E-scooter rider vs Honda Civic turning left https://www.tps.ca/media-centre/news-releases/66454/
+2026_6001430081,Gender,"Male, Female",agent research (high): Two pedestrians struck by vehicle after red-light crash https://www.tps.ca/media-centre/news-releases/66402/
+2026_6001430081,Mobility Scooter,N,agent research (high): Two pedestrians struck by vehicle after red-light crash https://www.tps.ca/media-centre/news-releases/66402/
+2026_6001430081,Single Vehicle,N,agent research (high): Two pedestrians struck by vehicle after red-light crash https://www.tps.ca/media-centre/news-releases/66402/
+2026_6001346771,Gender,Male,agent research (high): Motorcycle hit side of turning SUV https://www.tps.ca/media-centre/news-releases/66324/
+2026_6001346771,Mobility Scooter,N,agent research (high): Motorcycle hit side of turning SUV https://www.tps.ca/media-centre/news-releases/66324/
+2026_6001346771,Single Vehicle,N,agent research (high): Motorcycle hit side of turning SUV https://www.tps.ca/media-centre/news-releases/66324/
+2025_5001867995,Gender,Female,agent research (high): Woman 24 in crosswalk struck by Subaru https://www.cp24.com/local/toronto/2025/09/05/pedestrian-fatally-struck-by-vehicle-in-scarborough/
+2025_5001867995,Mobility Scooter,N,agent research (high): Woman 24 in crosswalk struck by Subaru https://www.cp24.com/local/toronto/2025/09/05/pedestrian-fatally-struck-by-vehicle-in-scarborough/
+2025_5001867995,Single Vehicle,N,agent research (high): Woman 24 in crosswalk struck by Subaru https://www.cp24.com/local/toronto/2025/09/05/pedestrian-fatally-struck-by-vehicle-in-scarborough/
+2025_5001593834,Gender,Female,agent research (high): Woman 64 on electric kick scooter hit by Mazda hit-and-run https://www.cbc.ca/lite/story/1.7598826
+2025_5001593834,Mobility Scooter,N,agent research (high): Woman 64 on electric kick scooter hit by Mazda hit-and-run https://www.cbc.ca/lite/story/1.7598826
+2025_5001593834,Single Vehicle,N,agent research (high): Woman 64 on electric kick scooter hit by Mazda hit-and-run https://www.cbc.ca/lite/story/1.7598826
+2025_5001495986,Gender,Male,agent research (medium): E-bike rider 28 hit by pickup; died July 31 https://www.cp24.com/news/2025/08/08/e-bike-rider-dies-in-hospital-after-collision-with-pickup-truck-in-downtown-toronto/
+2025_5001495986,Mobility Scooter,N,agent research (medium): E-bike rider 28 hit by pickup; died July 31 https://www.cp24.com/news/2025/08/08/e-bike-rider-dies-in-hospital-after-collision-with-pickup-truck-in-downtown-toronto/
+2025_5001495986,Single Vehicle,N,agent research (medium): E-bike rider 28 hit by pickup; died July 31 https://www.cp24.com/news/2025/08/08/e-bike-rider-dies-in-hospital-after-collision-with-pickup-truck-in-downtown-toronto/
+2025_5001424314,Gender,Male,agent research (high): Three-vehicle fiery Gardiner crash; driver 68 man https://www.cp24.com/local/toronto/2025/07/09/fiery-gardiner-collision-leaves-1-person-dead-4-others-injured/
+2025_5001424314,Mobility Scooter,N,agent research (high): Three-vehicle fiery Gardiner crash; driver 68 man https://www.cp24.com/local/toronto/2025/07/09/fiery-gardiner-collision-leaves-1-person-dead-4-others-injured/
+2025_5001424314,Single Vehicle,N,agent research (high): Three-vehicle fiery Gardiner crash; driver 68 man https://www.cp24.com/local/toronto/2025/07/09/fiery-gardiner-collision-leaves-1-person-dead-4-others-injured/
+2025_5001385176,Gender,Male,agent research (high): 56-year-old man e-bike vs dump truck left turn https://torontonewswire.com/police-issue-alert-after-e-bike-rider-dies-after-hitting-dump-truck-near-sherway-mall/
+2025_5001385176,Mobility Scooter,N,agent research (high): 56-year-old man e-bike vs dump truck left turn https://torontonewswire.com/police-issue-alert-after-e-bike-rider-dies-after-hitting-dump-truck-near-sherway-mall/
+2025_5001385176,Single Vehicle,N,agent research (high): 56-year-old man e-bike vs dump truck left turn https://torontonewswire.com/police-issue-alert-after-e-bike-rider-dies-after-hitting-dump-truck-near-sherway-mall/
+2025_5001315029,Gender,Female,agent research (high): TPS release: 99 woman struck by Mercedes; death not stated https://weeklyvoice.com/tps-personal-injury-collision-25-2025-victoria-park-avenue-and-sunrise-avenue/
+2025_5001315029,Mobility Scooter,N,agent research (high): TPS release: 99 woman struck by Mercedes; death not stated https://weeklyvoice.com/tps-personal-injury-collision-25-2025-victoria-park-avenue-and-sunrise-avenue/
+2025_5001315029,Single Vehicle,N,agent research (high): TPS release: 99 woman struck by Mercedes; death not stated https://weeklyvoice.com/tps-personal-injury-collision-25-2025-victoria-park-avenue-and-sunrise-avenue/
+2025_5001286160,Gender,Male,agent research (high): Motorcyclist 24 struck back of F-150 https://www.cp24.com/local/toronto/2025/06/21/collision-on-gardiner-expressway-leaves-one-person-dead/
+2025_5001286160,Mobility Scooter,N,agent research (high): Motorcyclist 24 struck back of F-150 https://www.cp24.com/local/toronto/2025/06/21/collision-on-gardiner-expressway-leaves-one-person-dead/
+2025_5001286160,Single Vehicle,N,agent research (high): Motorcyclist 24 struck back of F-150 https://www.cp24.com/local/toronto/2025/06/21/collision-on-gardiner-expressway-leaves-one-person-dead/
+2025_5001208906,Gender,Male,agent research (high): Motorcyclist 29 thrown under TTC bus; two vehicles https://www.cp24.com/local/toronto/2025/06/10/motorcyclist-in-life-threatening-condition-after-getting-pinned-under-bus-toronto-police
+2025_5001208906,Mobility Scooter,N,agent research (high): Motorcyclist 29 thrown under TTC bus; two vehicles https://www.cp24.com/local/toronto/2025/06/10/motorcyclist-in-life-threatening-condition-after-getting-pinned-under-bus-toronto-police
+2025_5001208906,Single Vehicle,N,agent research (high): Motorcyclist 29 thrown under TTC bus; two vehicles https://www.cp24.com/local/toronto/2025/06/10/motorcyclist-in-life-threatening-condition-after-getting-pinned-under-bus-toronto-police
+2025_5001131644,Gender,Male,agent research (high): Man 65 crossing struck by 41-year-old driver https://www.ctvnews.ca/toronto/article/65-year-old-man-struck-and-killed-while-crossing-the-street-in-scarborough/
+2025_5001131644,Mobility Scooter,N,agent research (high): Man 65 crossing struck by 41-year-old driver https://www.ctvnews.ca/toronto/article/65-year-old-man-struck-and-killed-while-crossing-the-street-in-scarborough/
+2025_5001131644,Single Vehicle,N,agent research (high): Man 65 crossing struck by 41-year-old driver https://www.ctvnews.ca/toronto/article/65-year-old-man-struck-and-killed-while-crossing-the-street-in-scarborough/
+2024_4001323901,Gender,Male,agent research (medium): Nissan vs transport truck; age not stated https://toronto.ctvnews.ca/mobile/crash-in-etobicoke-leaves-1-driver-dead-police-1.6931261
+2024_4001323901,Mobility Scooter,N,agent research (medium): Nissan vs transport truck; age not stated https://toronto.ctvnews.ca/mobile/crash-in-etobicoke-leaves-1-driver-dead-police-1.6931261
+2024_4001323901,Single Vehicle,N,agent research (medium): Nissan vs transport truck; age not stated https://toronto.ctvnews.ca/mobile/crash-in-etobicoke-leaves-1-driver-dead-police-1.6931261
+2024_4001308528,Gender,Male,agent research (medium): Man fell from bridge onto vehicle; age not stated https://globalnews.ca/news/5206688/northbound-dvp-closure-leaside-bridge-toronto
+2024_4001308528,Mobility Scooter,N,agent research (medium): Man fell from bridge onto vehicle; age not stated https://globalnews.ca/news/5206688/northbound-dvp-closure-leaside-bridge-toronto
+2024_4001308802,Gender,Male,agent research (medium): Audi vs Smart Car; age not stated https://toronto.ctvnews.ca/man-dies-in-hospital-after-collision-in-west-toronto-1.6929809
+2024_4001308802,Mobility Scooter,N,agent research (medium): Audi vs Smart Car; age not stated https://toronto.ctvnews.ca/man-dies-in-hospital-after-collision-in-west-toronto-1.6929809
+2024_4001308802,Single Vehicle,N,agent research (medium): Audi vs Smart Car; age not stated https://toronto.ctvnews.ca/man-dies-in-hospital-after-collision-in-west-toronto-1.6929809
+2024_4001225203,Gender,Male,agent research (medium): Hit-and-run male pedestrian; age not stated https://toronto.ctvnews.ca/pedestrian-dead-after-being-struck-by-vehicle-that-fled-in-roncesvalles-1.6915661
+2024_4001225203,Mobility Scooter,N,agent research (medium): Hit-and-run male pedestrian; age not stated https://toronto.ctvnews.ca/pedestrian-dead-after-being-struck-by-vehicle-that-fled-in-roncesvalles-1.6915661
+2024_4001225203,Single Vehicle,N,agent research (medium): Hit-and-run male pedestrian; age not stated https://toronto.ctvnews.ca/pedestrian-dead-after-being-struck-by-vehicle-that-fled-in-roncesvalles-1.6915661
+2024_4001170728,Gender,Male,agent research (medium): Man in his 30s; date not stated in article https://globalnews.ca/news/10535036/man-dead-after-being-struck-by-vehicle-east-toronto
+2024_4001170728,Mobility Scooter,N,agent research (medium): Man in his 30s; date not stated in article https://globalnews.ca/news/10535036/man-dead-after-being-struck-by-vehicle-east-toronto
+2024_4001170728,Single Vehicle,N,agent research (medium): Man in his 30s; date not stated in article https://globalnews.ca/news/10535036/man-dead-after-being-struck-by-vehicle-east-toronto
+2024_4000924442,Gender,Male,agent research (high): Cyclist 39 struck by flatbed truck https://weeklyvoice.com/tps-fatal-collision-13-2024-avenue-road-and-elgin-avenue-area/
+2024_4000924442,Mobility Scooter,N,agent research (high): Cyclist 39 struck by flatbed truck https://weeklyvoice.com/tps-fatal-collision-13-2024-avenue-road-and-elgin-avenue-area/
+2024_4000924442,Single Vehicle,N,agent research (high): Cyclist 39 struck by flatbed truck https://weeklyvoice.com/tps-fatal-collision-13-2024-avenue-road-and-elgin-avenue-area/
+2024_4000825869,Gender,Male,agent research (high): Van hit median; passenger died April 22 https://weeklyvoice.com/tps-fatal-collision-14-2024-highway-27-and-humber-college-boulevard/
+2024_4000825869,Mobility Scooter,N,agent research (high): Van hit median; passenger died April 22 https://weeklyvoice.com/tps-fatal-collision-14-2024-highway-27-and-humber-college-boulevard/
+2024_4000825869,Single Vehicle,Y,agent research (high): Van hit median; passenger died April 22 https://weeklyvoice.com/tps-fatal-collision-14-2024-highway-27-and-humber-college-boulevard/
+2024_4000750096,Gender,Male,agent research (high): Cyclist Vlad Zotov 59 hit by Ford Bronco https://globalnews.ca/news/10409196/cyclist-struck-bayview-toronto
+2024_4000750096,Mobility Scooter,N,agent research (high): Cyclist Vlad Zotov 59 hit by Ford Bronco https://globalnews.ca/news/10409196/cyclist-struck-bayview-toronto
+2024_4000750096,Single Vehicle,N,agent research (high): Cyclist Vlad Zotov 59 hit by Ford Bronco https://globalnews.ca/news/10409196/cyclist-struck-bayview-toronto
+2024_4000724712,Gender,Female,agent research (high): Woman in her 60s pedestrian struck https://globalnews.ca/news/10404662/pedestrian-killed-wilson-avenue-toronto
+2024_4000724712,Mobility Scooter,N,agent research (high): Woman in her 60s pedestrian struck https://globalnews.ca/news/10404662/pedestrian-killed-wilson-avenue-toronto
+2024_4000724712,Single Vehicle,N,agent research (high): Woman in her 60s pedestrian struck https://globalnews.ca/news/10404662/pedestrian-killed-wilson-avenue-toronto
+2024_4000550957,Gender,Male,agent research (high): Stolen Mercedes driver 19; six-vehicle crash https://toronto.ctvnews.ca/driver-was-going-nearly-triple-the-speed-limit-when-he-ran-red-light-causing-deadly-collision-in-scarborough-siu-1.6960541
+2024_4000550957,Mobility Scooter,N,agent research (high): Stolen Mercedes driver 19; six-vehicle crash https://toronto.ctvnews.ca/driver-was-going-nearly-triple-the-speed-limit-when-he-ran-red-light-causing-deadly-collision-in-scarborough-siu-1.6960541
+2024_4000550957,Single Vehicle,N,agent research (high): Stolen Mercedes driver 19; six-vehicle crash https://toronto.ctvnews.ca/driver-was-going-nearly-triple-the-speed-limit-when-he-ran-red-light-causing-deadly-collision-in-scarborough-siu-1.6960541
+2024_4000534624,Gender,Male,agent research (high): Pedestrian hit by car at Lawrence/Varna; age 54/55 https://globalnews.ca/news/10351087/pedestrian-hit-lawrence-varna-toronto
+2024_4000534624,Mobility Scooter,N,agent research (high): Pedestrian hit by car at Lawrence/Varna; age 54/55 https://globalnews.ca/news/10351087/pedestrian-hit-lawrence-varna-toronto
+2024_4000534624,Single Vehicle,N,agent research (high): Pedestrian hit by car at Lawrence/Varna; age 54/55 https://globalnews.ca/news/10351087/pedestrian-hit-lawrence-varna-toronto
+2024_4000503890,Gender,Male,agent research (medium): Man crossing Gardiner; age 60s; date inferred https://toronto.ctvnews.ca/man-dies-after-being-struck-by-vehicle-on-gardiner-expressway-1.6797898
+2024_4000503890,Mobility Scooter,N,agent research (medium): Man crossing Gardiner; age 60s; date inferred https://toronto.ctvnews.ca/man-dies-after-being-struck-by-vehicle-on-gardiner-expressway-1.6797898
+2024_4000503890,Single Vehicle,N,agent research (medium): Man crossing Gardiner; age 60s; date inferred https://toronto.ctvnews.ca/man-dies-after-being-struck-by-vehicle-on-gardiner-expressway-1.6797898
+2024_4000445004,Gender,Female,agent research (high): Woman 20 died; Nissan hit Silverado and dump truck https://globalnews.ca/news/10323375/dvp-york-mills-crash
+2024_4000445004,Mobility Scooter,N,agent research (high): Woman 20 died; Nissan hit Silverado and dump truck https://globalnews.ca/news/10323375/dvp-york-mills-crash
+2024_4000445004,Single Vehicle,N,agent research (high): Woman 20 died; Nissan hit Silverado and dump truck https://globalnews.ca/news/10323375/dvp-york-mills-crash
+2023_3001452923,Mobility Scooter,N,agent research (high): Gender not stated; Camry struck pedestrian https://globalnews.ca/news/9799504/toronto-pedestrian-death-saturday-collision/
+2023_3001452923,Single Vehicle,N,agent research (high): Gender not stated; Camry struck pedestrian https://globalnews.ca/news/9799504/toronto-pedestrian-death-saturday-collision/
+2023_3001362364,Gender,Female,agent research (medium): 65F struck by Ford Escape; time 12:41 vs 12:35 https://globalnews.ca/news/9770867/pedestrian-struck-fatal-toronto
+2023_3001362364,Mobility Scooter,N,agent research (medium): 65F struck by Ford Escape; time 12:41 vs 12:35 https://globalnews.ca/news/9770867/pedestrian-struck-fatal-toronto
+2023_3001362364,Single Vehicle,N,agent research (medium): 65F struck by Ford Escape; time 12:41 vs 12:35 https://globalnews.ca/news/9770867/pedestrian-struck-fatal-toronto
+2023_3001288337,Gender,Female,agent research (high): Woman struck by tow truck; age not stated https://globalnews.ca/news/9748755/mount-pleasant-road-bloor-street-east-pedestrian-struck
+2023_3001288337,Mobility Scooter,N,agent research (high): Woman struck by tow truck; age not stated https://globalnews.ca/news/9748755/mount-pleasant-road-bloor-street-east-pedestrian-struck
+2023_3001288337,Single Vehicle,N,agent research (high): Woman struck by tow truck; age not stated https://globalnews.ca/news/9748755/mount-pleasant-road-bloor-street-east-pedestrian-struck
+2023_3001202915,Gender,Male,agent research (high): Motorcyclist hit by car turning https://globalnews.ca/news/9728755/toronto-greenhold-crescent-lawrence-avenue-collision
+2023_3001202915,Mobility Scooter,N,agent research (high): Motorcyclist hit by car turning https://globalnews.ca/news/9728755/toronto-greenhold-crescent-lawrence-avenue-collision
+2023_3001202915,Single Vehicle,N,agent research (high): Motorcyclist hit by car turning https://globalnews.ca/news/9728755/toronto-greenhold-crescent-lawrence-avenue-collision
+2023_3001205970,Gender,Male,agent research (high): Cyclist man in 30s struck by vehicle https://globalnews.ca/news/9729511/cyclist-struck-scarlett-road/
+2023_3001205970,Mobility Scooter,N,agent research (high): Cyclist man in 30s struck by vehicle https://globalnews.ca/news/9729511/cyclist-struck-scarlett-road/
+2023_3001205970,Single Vehicle,N,agent research (high): Cyclist man in 30s struck by vehicle https://globalnews.ca/news/9729511/cyclist-struck-scarlett-road/
+2023_3001076357,Gender,Male,agent research (high): Motorcycle and car collision https://www.cp24.com/news/man-55-dies-in-hospital-after-collision-in-north-york-1.6398170
+2023_3001076357,Mobility Scooter,N,agent research (high): Motorcycle and car collision https://www.cp24.com/news/man-55-dies-in-hospital-after-collision-in-north-york-1.6398170
+2023_3001076357,Single Vehicle,N,agent research (high): Motorcycle and car collision https://www.cp24.com/news/man-55-dies-in-hospital-after-collision-in-north-york-1.6398170
+2023_3000965934,Gender,Male,agent research (high): Driver in 60s; two-vehicle collision https://globalnews.ca/news/9664087/toronto-fatal-collision-brimley-lawrence-ave
+2023_3000965934,Mobility Scooter,N,agent research (high): Driver in 60s; two-vehicle collision https://globalnews.ca/news/9664087/toronto-fatal-collision-brimley-lawrence-ave
+2023_3000965934,Single Vehicle,N,agent research (high): Driver in 60s; two-vehicle collision https://globalnews.ca/news/9664087/toronto-fatal-collision-brimley-lawrence-ave
+2023_3000862268,Gender,Female,agent research (high): Four-vehicle collision; woman 64 https://toronto.ctvnews.ca/alleged-drunk-driver-struck-killed-toronto-woman-stopped-at-red-light-1.6366931
+2023_3000862268,Mobility Scooter,N,agent research (high): Four-vehicle collision; woman 64 https://toronto.ctvnews.ca/alleged-drunk-driver-struck-killed-toronto-woman-stopped-at-red-light-1.6366931
+2023_3000862268,Single Vehicle,N,agent research (high): Four-vehicle collision; woman 64 https://toronto.ctvnews.ca/alleged-drunk-driver-struck-killed-toronto-woman-stopped-at-red-light-1.6366931
+2023_3000839391,Gender,Female,agent research (high): Woman 69 hit-and-run by Prius https://globalnews.ca/news/9627751/bloor-street-aberfoyle-crescent-hit-and-run
+2023_3000839391,Mobility Scooter,N,agent research (high): Woman 69 hit-and-run by Prius https://globalnews.ca/news/9627751/bloor-street-aberfoyle-crescent-hit-and-run
+2023_3000839391,Single Vehicle,N,agent research (high): Woman 69 hit-and-run by Prius https://globalnews.ca/news/9627751/bloor-street-aberfoyle-crescent-hit-and-run
+2023_3000810912,Gender,Male,agent research (medium): Barrington/Doncaster 61M pedestrian; address not confirmed https://globalnews.ca/news/9620535/pedestrian-struck-barrington-doncaster-toronto/amp
+2023_3000810912,Mobility Scooter,N,agent research (medium): Barrington/Doncaster 61M pedestrian; address not confirmed https://globalnews.ca/news/9620535/pedestrian-struck-barrington-doncaster-toronto/amp
+2023_3000810912,Single Vehicle,N,agent research (medium): Barrington/Doncaster 61M pedestrian; address not confirmed https://globalnews.ca/news/9620535/pedestrian-struck-barrington-doncaster-toronto/amp
+2023_3000609959,Mobility Scooter,N,agent research (medium): Two vehicles; victim 37 Escape driver gender unstated https://globalnews.ca/news/9562836/dundas-street-nottingham-drive-toronto-police/
+2023_3000609959,Single Vehicle,N,agent research (medium): Two vehicles; victim 37 Escape driver gender unstated https://globalnews.ca/news/9562836/dundas-street-nottingham-drive-toronto-police/
+2022_2000899254,Gender,Male,agent research (medium): Locksley/Roselawn single motorcycle crash; Salinas Crt not named https://toronto.ctvnews.ca/male-motorcyclist-dead-after-crash-in-toronto-1.5903239
+2022_2000899254,Mobility Scooter,N,agent research (medium): Locksley/Roselawn single motorcycle crash; Salinas Crt not named https://toronto.ctvnews.ca/male-motorcyclist-dead-after-crash-in-toronto-1.5903239
+2022_2000899254,Single Vehicle,Y,agent research (medium): Locksley/Roselawn single motorcycle crash; Salinas Crt not named https://toronto.ctvnews.ca/male-motorcyclist-dead-after-crash-in-toronto-1.5903239
+2022_2000774562,Gender,Female,agent research (medium): News says age 100 not 99; SUV hit pedestrian https://toronto.ctvnews.ca/100-year-old-woman-struck-by-suv-in-north-york-dies-in-hospital-1.5882682
+2022_2000774562,Mobility Scooter,N,agent research (medium): News says age 100 not 99; SUV hit pedestrian https://toronto.ctvnews.ca/100-year-old-woman-struck-by-suv-in-north-york-dies-in-hospital-1.5882682
+2022_2000774562,Single Vehicle,N,agent research (medium): News says age 100 not 99; SUV hit pedestrian https://toronto.ctvnews.ca/100-year-old-woman-struck-by-suv-in-north-york-dies-in-hospital-1.5882682
+2022_2000699120,Gender,Male,agent research (medium): Fell from Leaside Bridge then struck by several vehicles (SIU) https://www.siu.on.ca/en/news_template.php?nrid=7708
+2022_2000699120,Mobility Scooter,N,agent research (medium): Fell from Leaside Bridge then struck by several vehicles (SIU) https://www.siu.on.ca/en/news_template.php?nrid=7708
+2022_2000699120,Single Vehicle,N,agent research (medium): Fell from Leaside Bridge then struck by several vehicles (SIU) https://www.siu.on.ca/en/news_template.php?nrid=7708
+2022_2000692125,Gender,Female,agent research (medium): Hit-and-run pedestrian; news says woman in 20s not 30 https://globalnews.ca/news/8759621/pedestrian-collision-spadina-king-toronto
+2022_2000692125,Mobility Scooter,N,agent research (medium): Hit-and-run pedestrian; news says woman in 20s not 30 https://globalnews.ca/news/8759621/pedestrian-collision-spadina-king-toronto
+2022_2000692125,Single Vehicle,N,agent research (medium): Hit-and-run pedestrian; news says woman in 20s not 30 https://globalnews.ca/news/8759621/pedestrian-collision-spadina-king-toronto
+2022_2000627947,Gender,Female,agent research (high): Woman in 40s lying on road hit by TTC vehicle https://www.narcity.com/toronto/a-ttc-driver-allegedly-hit-a-woman-lying-on-the-road-has-been-declared-dead
+2022_2000627947,Mobility Scooter,N,agent research (high): Woman in 40s lying on road hit by TTC vehicle https://www.narcity.com/toronto/a-ttc-driver-allegedly-hit-a-woman-lying-on-the-road-has-been-declared-dead
+2022_2000627947,Single Vehicle,N,agent research (high): Woman in 40s lying on road hit by TTC vehicle https://www.narcity.com/toronto/a-ttc-driver-allegedly-hit-a-woman-lying-on-the-road-has-been-declared-dead
+2022_2000630643,Gender,Female,agent research (high): 64-year-old woman struck by transport truck https://toronto.ctvnews.ca/pedestrian-was-killed-after-shopping-cart-became-entangled-with-a-transport-truck-police-say-1.5849310
+2022_2000630643,Mobility Scooter,N,agent research (high): 64-year-old woman struck by transport truck https://toronto.ctvnews.ca/pedestrian-was-killed-after-shopping-cart-became-entangled-with-a-transport-truck-police-say-1.5849310
+2022_2000630643,Single Vehicle,N,agent research (high): 64-year-old woman struck by transport truck https://toronto.ctvnews.ca/pedestrian-was-killed-after-shopping-cart-became-entangled-with-a-transport-truck-police-say-1.5849310
+2022_2000598961,Gender,"Male, Male, Female",agent research (high): Driver 36 M; pedestrians 75 M and 43 F https://globalnews.ca/news/8727788/lake-shore-superior-mimico-toronto-fatal-crash-update
+2022_2000598961,Mobility Scooter,N,agent research (high): Driver 36 M; pedestrians 75 M and 43 F https://globalnews.ca/news/8727788/lake-shore-superior-mimico-toronto-fatal-crash-update
+2022_2000598961,Single Vehicle,N,agent research (high): Driver 36 M; pedestrians 75 M and 43 F https://globalnews.ca/news/8727788/lake-shore-superior-mimico-toronto-fatal-crash-update
+2022_2000422292,Gender,Female,agent research (high): BMW struck concrete barrier; 19-year-old woman died https://toronto.ctvnews.ca/woman-19-dies-in-crash-along-toronto-s-waterfront-1.5807609
+2022_2000422292,Mobility Scooter,N,agent research (high): BMW struck concrete barrier; 19-year-old woman died https://toronto.ctvnews.ca/woman-19-dies-in-crash-along-toronto-s-waterfront-1.5807609
+2022_2000422292,Single Vehicle,Y,agent research (high): BMW struck concrete barrier; 19-year-old woman died https://toronto.ctvnews.ca/woman-19-dies-in-crash-along-toronto-s-waterfront-1.5807609
+2022_2000425405,Gender,Male,agent research (medium): Man 45 on sidewalk hit by reversing SUV; date not stated https://toronto.ctvnews.ca/man-dead-after-being-struck-by-vehicle-in-downtown-toronto-1.5807844
+2022_2000425405,Mobility Scooter,N,agent research (medium): Man 45 on sidewalk hit by reversing SUV; date not stated https://toronto.ctvnews.ca/man-dead-after-being-struck-by-vehicle-in-downtown-toronto-1.5807844
+2022_2000425405,Single Vehicle,N,agent research (medium): Man 45 on sidewalk hit by reversing SUV; date not stated https://toronto.ctvnews.ca/man-dead-after-being-struck-by-vehicle-in-downtown-toronto-1.5807844
+2022_2000383216,Gender,Male,agent research (medium): 47-year-old man hit by TTC bus; year inferred from Monday https://www.narcity.com/toronto/toronto-man-dead-after-being-hit-by-a-ttc-bus-on-monday
+2022_2000383216,Mobility Scooter,N,agent research (medium): 47-year-old man hit by TTC bus; year inferred from Monday https://www.narcity.com/toronto/toronto-man-dead-after-being-hit-by-a-ttc-bus-on-monday
+2022_2000383216,Single Vehicle,N,agent research (medium): 47-year-old man hit by TTC bus; year inferred from Monday https://www.narcity.com/toronto/toronto-man-dead-after-being-hit-by-a-ttc-bus-on-monday
+2022_2000375775,Gender,Female,agent research (high): Driver 23 lost control hit concrete barrier https://toronto.ctvnews.ca/23-year-old-woman-dead-after-car-crash-in-toronto-1.5798213
+2022_2000375775,Mobility Scooter,N,agent research (high): Driver 23 lost control hit concrete barrier https://toronto.ctvnews.ca/23-year-old-woman-dead-after-car-crash-in-toronto-1.5798213
+2022_2000375775,Single Vehicle,Y,agent research (high): Driver 23 lost control hit concrete barrier https://toronto.ctvnews.ca/23-year-old-woman-dead-after-car-crash-in-toronto-1.5798213
+2022_2000320162,Gender,Female,agent research (high): Woman 80 struck by turning Honda in crosswalk https://globalnews.ca/news/8630953/bay-college-pedestrian-struck-toronto
+2022_2000320162,Mobility Scooter,N,agent research (high): Woman 80 struck by turning Honda in crosswalk https://globalnews.ca/news/8630953/bay-college-pedestrian-struck-toronto
+2022_2000320162,Single Vehicle,N,agent research (high): Woman 80 struck by turning Honda in crosswalk https://globalnews.ca/news/8630953/bay-college-pedestrian-struck-toronto
+2022_2000223282,Gender,Male,agent research (medium): Man 27 crashed into flatbed truck on Gardiner https://globalnews.ca/news/8591981/fatal-crash-gardiner-expressway-royal-york-toronto
+2022_2000223282,Mobility Scooter,N,agent research (medium): Man 27 crashed into flatbed truck on Gardiner https://globalnews.ca/news/8591981/fatal-crash-gardiner-expressway-royal-york-toronto
+2022_2000223282,Single Vehicle,N,agent research (medium): Man 27 crashed into flatbed truck on Gardiner https://globalnews.ca/news/8591981/fatal-crash-gardiner-expressway-royal-york-toronto
+2021_1001538488,Mobility Scooter,N,"agent research (medium): Bloor/Lothian near Islington, single car hit pole; gender unreported; cross street differs https://globalnews.ca/news/one-dead-another-clinging-to-life-in-terrible-overnight-crash-at-bloor-and-islington"
+2021_1001538488,Single Vehicle,Y,"agent research (medium): Bloor/Lothian near Islington, single car hit pole; gender unreported; cross street differs https://globalnews.ca/news/one-dead-another-clinging-to-life-in-terrible-overnight-crash-at-bloor-and-islington"
+2021_1001428194,Gender,Male,agent research (high): Kipling/Jutland; motorcycle hit by SUV left-turning https://www.cp24.com/news/motorcyclist-dead-after-collision-in-etobicoke-1.5528305
+2021_1001428194,Mobility Scooter,N,agent research (high): Kipling/Jutland; motorcycle hit by SUV left-turning https://www.cp24.com/news/motorcyclist-dead-after-collision-in-etobicoke-1.5528305
+2021_1001428194,Single Vehicle,N,agent research (high): Kipling/Jutland; motorcycle hit by SUV left-turning https://www.cp24.com/news/motorcyclist-dead-after-collision-in-etobicoke-1.5528305
+2021_1001388501,Gender,Male,agent research (high): Kingston near Midland; 71-year-old man pedestrian struck by car https://globalnews.ca/news/8056643/kingston-midland-pedestrian-struck-toronto-traffic/
+2021_1001388501,Mobility Scooter,N,agent research (high): Kingston near Midland; 71-year-old man pedestrian struck by car https://globalnews.ca/news/8056643/kingston-midland-pedestrian-struck-toronto-traffic/
+2021_1001388501,Single Vehicle,N,agent research (high): Kingston near Midland; 71-year-old man pedestrian struck by car https://globalnews.ca/news/8056643/kingston-midland-pedestrian-struck-toronto-traffic/
+2021_1001364901,Gender,"Male, Female",agent research (medium): Man and woman died; ages unreported; two cars; victim order assumed https://globalnews.ca/news/8044708/carlingview-drive-constellation-court-crash
+2021_1001364901,Mobility Scooter,N,agent research (medium): Man and woman died; ages unreported; two cars; victim order assumed https://globalnews.ca/news/8044708/carlingview-drive-constellation-court-crash
+2021_1001364901,Single Vehicle,N,agent research (medium): Man and woman died; ages unreported; two cars; victim order assumed https://globalnews.ca/news/8044708/carlingview-drive-constellation-court-crash
+2021_1001297899,Gender,Male,agent research (high): 61-year-old driver lost control hit tree and pole https://globalnews.ca/news/8019385/etobicoke-fatal-collision-toronto-police/
+2021_1001297899,Mobility Scooter,N,agent research (high): 61-year-old driver lost control hit tree and pole https://globalnews.ca/news/8019385/etobicoke-fatal-collision-toronto-police/
+2021_1001297899,Single Vehicle,Y,agent research (high): 61-year-old driver lost control hit tree and pole https://globalnews.ca/news/8019385/etobicoke-fatal-collision-toronto-police/
+2021_1001250737,Gender,Male,agent research (high): Motorcyclist hit sign post near Allen Rd https://globalnews.ca/news/8001975/motorcycle-crash-allen-road-sheppard-avenue-west
+2021_1001250737,Mobility Scooter,N,agent research (high): Motorcyclist hit sign post near Allen Rd https://globalnews.ca/news/8001975/motorcycle-crash-allen-road-sheppard-avenue-west
+2021_1001250737,Single Vehicle,Y,agent research (high): Motorcyclist hit sign post near Allen Rd https://globalnews.ca/news/8001975/motorcycle-crash-allen-road-sheppard-avenue-west
+2021_1001195784,Mobility Scooter,N,"agent research (medium): Motorcyclist hit pole, no other vehicles; gender not stated https://www.ctvnews.ca/toronto/article/motorcyclist-dead-after-crashing-into-pole-in-scarborough"
+2021_1001195784,Single Vehicle,Y,"agent research (medium): Motorcyclist hit pole, no other vehicles; gender not stated https://www.ctvnews.ca/toronto/article/motorcyclist-dead-after-crashing-into-pole-in-scarborough"
+2021_1001151188,Gender,Male,agent research (high): 35-year-old motorcyclist collided with turning BMW https://globalnews.ca/news/7965476/motorcycle-crash-lake-shore-forty-second-etobicoke-toronto-police
+2021_1001151188,Mobility Scooter,N,agent research (high): 35-year-old motorcyclist collided with turning BMW https://globalnews.ca/news/7965476/motorcycle-crash-lake-shore-forty-second-etobicoke-toronto-police
+2021_1001151188,Single Vehicle,N,agent research (high): 35-year-old motorcyclist collided with turning BMW https://globalnews.ca/news/7965476/motorcycle-crash-lake-shore-forty-second-etobicoke-toronto-police
+2020_0001393549,Gender,Female,agent research (high): Woman struck crossing Sheppard W by Acura https://globalnews.ca/news/7220522/pedestrian-dead-struck-by-vehicle-sheppard-avenue-west-toronto/
+2020_0001393549,Mobility Scooter,N,agent research (high): Woman struck crossing Sheppard W by Acura https://globalnews.ca/news/7220522/pedestrian-dead-struck-by-vehicle-sheppard-avenue-west-toronto/
+2020_0001393549,Single Vehicle,N,agent research (high): Woman struck crossing Sheppard W by Acura https://globalnews.ca/news/7220522/pedestrian-dead-struck-by-vehicle-sheppard-avenue-west-toronto/
+2020_0000888584,Gender,Female,agent research (medium): City pickup truck struck woman; age not confirmed https://globalnews.ca/news/6937831/lawrence-fern-meadows-crash-scarborough/
+2020_0000888584,Mobility Scooter,N,agent research (medium): City pickup truck struck woman; age not confirmed https://globalnews.ca/news/6937831/lawrence-fern-meadows-crash-scarborough/
+2020_0000888584,Single Vehicle,N,agent research (medium): City pickup truck struck woman; age not confirmed https://globalnews.ca/news/6937831/lawrence-fern-meadows-crash-scarborough/
+2019_9002465950,Gender,"Male, Male",agent research (high): Two 19-year-old men struck on sidewalk by car https://globalnews.ca/news/6329525/toronto-three-pedestrians-hit-impaired-driver/
+2019_9002465950,Mobility Scooter,N,agent research (high): Two 19-year-old men struck on sidewalk by car https://globalnews.ca/news/6329525/toronto-three-pedestrians-hit-impaired-driver/
+2019_9002465950,Single Vehicle,N,agent research (high): Two 19-year-old men struck on sidewalk by car https://globalnews.ca/news/6329525/toronto-three-pedestrians-hit-impaired-driver/
+2019_9002274826,Gender,Female,agent research (high): Passenger in Mazda; collided with taxi https://globalnews.ca/news/6253408/teen-charged-north-york-crash-don-mills-green-belt/
+2019_9002274826,Mobility Scooter,N,agent research (high): Passenger in Mazda; collided with taxi https://globalnews.ca/news/6253408/teen-charged-north-york-crash-don-mills-green-belt/
+2019_9002274826,Single Vehicle,N,agent research (high): Passenger in Mazda; collided with taxi https://globalnews.ca/news/6253408/teen-charged-north-york-crash-don-mills-green-belt/
+2019_9002192530,Gender,Male,agent research (high): Pedestrian hit by cement truck; died later https://globalnews.ca/news/6288472/man-dies-hospital-hit-by-cement-truck-keele-lawrence/
+2019_9002192530,Mobility Scooter,N,agent research (high): Pedestrian hit by cement truck; died later https://globalnews.ca/news/6288472/man-dies-hospital-hit-by-cement-truck-keele-lawrence/
+2019_9002192530,Single Vehicle,N,agent research (high): Pedestrian hit by cement truck; died later https://globalnews.ca/news/6288472/man-dies-hospital-hit-by-cement-truck-keele-lawrence/
+2019_9001835582,Gender,Male,"agent research (high): Boy, 17, struck crossing road https://globalnews.ca/news/5942598/pedestrian-struck-scarborough-golf-club-confederation"
+2019_9001835582,Mobility Scooter,N,"agent research (high): Boy, 17, struck crossing road https://globalnews.ca/news/5942598/pedestrian-struck-scarborough-golf-club-confederation"
+2019_9001835582,Single Vehicle,N,"agent research (high): Boy, 17, struck crossing road https://globalnews.ca/news/5942598/pedestrian-struck-scarborough-golf-club-confederation"
+2019_9001460001,Mobility Scooter,N,agent research (medium): Motorcycle vs van; rider gender and age not stated https://globalnews.ca/news/5723133/motorcyclist-dead-islington-finch
+2019_9001460001,Single Vehicle,N,agent research (medium): Motorcycle vs van; rider gender and age not stated https://globalnews.ca/news/5723133/motorcyclist-dead-islington-finch
+2019_9001351159,Mobility Scooter,N,agent research (medium): Motorcycle vs minivan; gender not stated; age 26 per CBC snippet https://www.cp24.com/mobile/news/motorcyclist-dies-after-crash-in-etobicoke-police-1.4514763
+2019_9001351159,Single Vehicle,N,agent research (medium): Motorcycle vs minivan; gender not stated; age 26 per CBC snippet https://www.cp24.com/mobile/news/motorcyclist-dies-after-crash-in-etobicoke-police-1.4514763
+2019_9001332621,Gender,Female,agent research (medium): Elderly woman hit by city garbage truck; age 68 unconfirmed https://www.cbc.ca/lite/story/1.5213954
+2019_9001332621,Mobility Scooter,N,agent research (medium): Elderly woman hit by city garbage truck; age 68 unconfirmed https://www.cbc.ca/lite/story/1.5213954
+2019_9001332621,Single Vehicle,N,agent research (medium): Elderly woman hit by city garbage truck; age 68 unconfirmed https://www.cbc.ca/lite/story/1.5213954
+2019_9001184914,Gender,Female,agent research (high): 56-year-old woman struck by truck https://globalnews.ca/news/5432909/pedestrian-fatal-victoria-queen-street-east/
+2019_9001184914,Mobility Scooter,N,agent research (high): 56-year-old woman struck by truck https://globalnews.ca/news/5432909/pedestrian-fatal-victoria-queen-street-east/
+2019_9001184914,Single Vehicle,N,agent research (high): 56-year-old woman struck by truck https://globalnews.ca/news/5432909/pedestrian-fatal-victoria-queen-street-east/
+2019_9001160017,Gender,Male,agent research (high): Driver killed when pursued suspect vehicle crashed into him; SIU https://globalnews.ca/news/5422566/police-watchdog-investigating-crash-in-toronto-that-left-77-year-old-man-dead/
+2019_9001160017,Mobility Scooter,N,agent research (high): Driver killed when pursued suspect vehicle crashed into him; SIU https://globalnews.ca/news/5422566/police-watchdog-investigating-crash-in-toronto-that-left-77-year-old-man-dead/
+2019_9001160017,Single Vehicle,N,agent research (high): Driver killed when pursued suspect vehicle crashed into him; SIU https://globalnews.ca/news/5422566/police-watchdog-investigating-crash-in-toronto-that-left-77-year-old-man-dead/
+2019_9001143584,Gender,Female,agent research (high): Impaired driver struck woman on corner https://globalnews.ca/news/5416279/impaired-driving-fatal-regent-park-hit-and-run
+2019_9001143584,Mobility Scooter,N,agent research (high): Impaired driver struck woman on corner https://globalnews.ca/news/5416279/impaired-driving-fatal-regent-park-hit-and-run
+2019_9001143584,Single Vehicle,N,agent research (high): Impaired driver struck woman on corner https://globalnews.ca/news/5416279/impaired-driving-fatal-regent-park-hit-and-run
+2019_9001127498,Gender,Male,agent research (medium): Motorcycle collided with another vehicle; age not given https://globalnews.ca/news/5404107/motorcyclist-killed-collision-north-queen-street-queensway/
+2019_9001127498,Mobility Scooter,N,agent research (medium): Motorcycle collided with another vehicle; age not given https://globalnews.ca/news/5404107/motorcyclist-killed-collision-north-queen-street-queensway/
+2019_9001127498,Single Vehicle,N,agent research (medium): Motorcycle collided with another vehicle; age not given https://globalnews.ca/news/5404107/motorcyclist-killed-collision-north-queen-street-queensway/
+2019_9000846736,Mobility Scooter,N,agent research (medium): Car hit light pole; 16-year-old driver died; gender not stated https://toronto.ctvnews.ca/mercedes-slams-into-light-pole-in-scarborough-one-dead-1.4416649
+2019_9000846736,Single Vehicle,Y,agent research (medium): Car hit light pole; 16-year-old driver died; gender not stated https://toronto.ctvnews.ca/mercedes-slams-into-light-pole-in-scarborough-one-dead-1.4416649
+2019_9000563702,Gender,Female,agent research (medium): Woman in her 60s struck by TTC bus https://globalnews.ca/news/5109839/pedestrian-struck-bloor-sherbourne
+2019_9000563702,Mobility Scooter,N,agent research (medium): Woman in her 60s struck by TTC bus https://globalnews.ca/news/5109839/pedestrian-struck-bloor-sherbourne
+2019_9000563702,Single Vehicle,N,agent research (medium): Woman in her 60s struck by TTC bus https://globalnews.ca/news/5109839/pedestrian-struck-bloor-sherbourne
+2019_9000419013,Gender,Male,agent research (medium): Man in his 70s struck; death not confirmed in snippet https://amp.cbc.ca/news/canada/toronto/pedestrian-struck-eglinton-mcroberts-1.5046621
+2019_9000419013,Mobility Scooter,N,agent research (medium): Man in his 70s struck; death not confirmed in snippet https://amp.cbc.ca/news/canada/toronto/pedestrian-struck-eglinton-mcroberts-1.5046621
+2019_9000419013,Single Vehicle,N,agent research (medium): Man in his 70s struck; death not confirmed in snippet https://amp.cbc.ca/news/canada/toronto/pedestrian-struck-eglinton-mcroberts-1.5046621
+2018_8001732179,Gender,Male,agent research (high): Rider trapped under vehicle; age 40s https://toronto.ctvnews.ca/male-motorcyclist-killed-in-york-collision-1.4099707
+2018_8001732179,Mobility Scooter,N,agent research (high): Rider trapped under vehicle; age 40s https://toronto.ctvnews.ca/male-motorcyclist-killed-in-york-collision-1.4099707
+2018_8001732179,Single Vehicle,N,agent research (high): Rider trapped under vehicle; age 40s https://toronto.ctvnews.ca/male-motorcyclist-killed-in-york-collision-1.4099707
+2018_8001708692,Gender,Male,agent research (high): BMW struck Harley https://www.cbc.ca/lite/story/1.4825336
+2018_8001708692,Mobility Scooter,N,agent research (high): BMW struck Harley https://www.cbc.ca/lite/story/1.4825336
+2018_8001708692,Single Vehicle,N,agent research (high): BMW struck Harley https://www.cbc.ca/lite/story/1.4825336
+2018_8001685122,Gender,Female,agent research (medium): Woman on motorized scooter struck; age 60s-70s; scooter type not explicit https://globalnews.ca/news/4442138/sixth-lake-shore-fatal-collision-etobicoke/
+2018_8001685122,Single Vehicle,N,agent research (medium): Woman on motorized scooter struck; age 60s-70s; scooter type not explicit https://globalnews.ca/news/4442138/sixth-lake-shore-fatal-collision-etobicoke/
+2018_8001460468,Gender,Male,agent research (medium): Multiple vehicles; date not shown in snippet https://globalnews.ca/news/4378009/pedestrian-struck-killed-scarborough
+2018_8001460468,Mobility Scooter,N,agent research (medium): Multiple vehicles; date not shown in snippet https://globalnews.ca/news/4378009/pedestrian-struck-killed-scarborough
+2018_8001460468,Single Vehicle,N,agent research (medium): Multiple vehicles; date not shown in snippet https://globalnews.ca/news/4378009/pedestrian-struck-killed-scarborough
+2018_8001386062,Gender,Male,agent research (medium): Lost control and flipped; age 50s vs 47 https://globalnews.ca/news/4359435/motorcyclist-dead-etobicoke
+2018_8001386062,Mobility Scooter,N,agent research (medium): Lost control and flipped; age 50s vs 47 https://globalnews.ca/news/4359435/motorcyclist-dead-etobicoke
+2018_8001386062,Single Vehicle,Y,agent research (medium): Lost control and flipped; age 50s vs 47 https://globalnews.ca/news/4359435/motorcyclist-dead-etobicoke
+2018_8001362922,Gender,Female,agent research (medium): Hit-and-run; date inferred from Thursday https://globalnews.ca/news/4354061/pedestrian-killed-hit-and-run-eglinton-west
+2018_8001362922,Mobility Scooter,N,agent research (medium): Hit-and-run; date inferred from Thursday https://globalnews.ca/news/4354061/pedestrian-killed-hit-and-run-eglinton-west
+2018_8001362922,Single Vehicle,N,agent research (medium): Hit-and-run; date inferred from Thursday https://globalnews.ca/news/4354061/pedestrian-killed-hit-and-run-eglinton-west
+2018_8001355778,Mobility Scooter,N,agent research (medium): Driver hit pole; gender not stated https://globalnews.ca/tag/doris-avenue/
+2018_8001355778,Single Vehicle,Y,agent research (medium): Driver hit pole; gender not stated https://globalnews.ca/tag/doris-avenue/
+2018_8001077165,Gender,Male,agent research (high): Hit-and-run; man in 50s https://globalnews.ca/news/4273618/motorcyclist-dead-hit-and-run-st-clair-danforth-avenue
+2018_8001077165,Mobility Scooter,N,agent research (high): Hit-and-run; man in 50s https://globalnews.ca/news/4273618/motorcyclist-dead-hit-and-run-st-clair-danforth-avenue
+2018_8001077165,Single Vehicle,N,agent research (high): Hit-and-run; man in 50s https://globalnews.ca/news/4273618/motorcyclist-dead-hit-and-run-st-clair-danforth-avenue
+2018_8001064286,Gender,Female,agent research (high): Cyclist Dalia Chako hit by truck https://www.cp24.com/news/woman-fatally-struck-by-truck-while-riding-bike-in-the-annex-1.3970203
+2018_8001064286,Mobility Scooter,N,agent research (high): Cyclist Dalia Chako hit by truck https://www.cp24.com/news/woman-fatally-struck-by-truck-while-riding-bike-in-the-annex-1.3970203
+2018_8001064286,Single Vehicle,N,agent research (high): Cyclist Dalia Chako hit by truck https://www.cp24.com/news/woman-fatally-struck-by-truck-while-riding-bike-in-the-annex-1.3970203
+2018_8001058392,Gender,Female,agent research (high): Hit-and-run by F150 https://toronto.ctvnews.ca/female-pedestrian-dies-after-apparent-hit-and-run-in-briar-hill-1.3968835
+2018_8001058392,Mobility Scooter,N,agent research (high): Hit-and-run by F150 https://toronto.ctvnews.ca/female-pedestrian-dies-after-apparent-hit-and-run-in-briar-hill-1.3968835
+2018_8001058392,Single Vehicle,N,agent research (high): Hit-and-run by F150 https://toronto.ctvnews.ca/female-pedestrian-dies-after-apparent-hit-and-run-in-briar-hill-1.3968835
+2018_8001000138,Gender,Male,agent research (medium): SUV struck rider; man in 50s https://www.cp24.com/news/male-motorcyclist-dead-after-pileup-crash-on-lakeshore-1.3956917
+2018_8001000138,Mobility Scooter,N,agent research (medium): SUV struck rider; man in 50s https://www.cp24.com/news/male-motorcyclist-dead-after-pileup-crash-on-lakeshore-1.3956917
+2018_8001000138,Single Vehicle,N,agent research (medium): SUV struck rider; man in 50s https://www.cp24.com/news/male-motorcyclist-dead-after-pileup-crash-on-lakeshore-1.3956917
+2018_8000973371,Gender,Male,agent research (medium): Motorcycle hit tractor-trailer; man in 20s https://globalnews.ca/news/4241429/motorcycle-collision-tractor-trailer-etobicoke
+2018_8000973371,Mobility Scooter,N,agent research (medium): Motorcycle hit tractor-trailer; man in 20s https://globalnews.ca/news/4241429/motorcycle-collision-tractor-trailer-etobicoke
+2018_8000973371,Single Vehicle,N,agent research (medium): Motorcycle hit tractor-trailer; man in 20s https://globalnews.ca/news/4241429/motorcycle-collision-tractor-trailer-etobicoke
+2018_8000912175,Gender,Male,agent research (medium): Head-on two-vehicle crash; location approximate https://globalnews.ca/news/4221787/allen-wilson-north-york-crash/amp
+2018_8000912175,Mobility Scooter,N,agent research (medium): Head-on two-vehicle crash; location approximate https://globalnews.ca/news/4221787/allen-wilson-north-york-crash/amp
+2018_8000912175,Single Vehicle,N,agent research (medium): Head-on two-vehicle crash; location approximate https://globalnews.ca/news/4221787/allen-wilson-north-york-crash/amp
+2018_8000880741,Gender,Male,agent research (high): Cyclist Douglas Crosbie hit by truck https://globalnews.ca/news/4215720/douglas-crosbie-remembered-toronto/amp
+2018_8000880741,Mobility Scooter,N,agent research (high): Cyclist Douglas Crosbie hit by truck https://globalnews.ca/news/4215720/douglas-crosbie-remembered-toronto/amp
+2018_8000880741,Single Vehicle,N,agent research (high): Cyclist Douglas Crosbie hit by truck https://globalnews.ca/news/4215720/douglas-crosbie-remembered-toronto/amp
+2018_8000874551,Gender,Male,agent research (high): 73-year-old man hit by Hyundai https://toronto.ctvnews.ca/pedestrian-hit-by-vehicle-in-north-toronto-dies-of-injuries-in-hospital-1.3933725
+2018_8000874551,Mobility Scooter,N,agent research (high): 73-year-old man hit by Hyundai https://toronto.ctvnews.ca/pedestrian-hit-by-vehicle-in-north-toronto-dies-of-injuries-in-hospital-1.3933725
+2018_8000874551,Single Vehicle,N,agent research (high): 73-year-old man hit by Hyundai https://toronto.ctvnews.ca/pedestrian-hit-by-vehicle-in-north-toronto-dies-of-injuries-in-hospital-1.3933725
+2017_7003236001,Gender,Female,agent research (high): Pedestrian struck while crossing; driver stayed https://globalnews.ca/news/3928508/passmore-maybrook-scarborough-pedestrian-struck
+2017_7003236001,Mobility Scooter,N,agent research (high): Pedestrian struck while crossing; driver stayed https://globalnews.ca/news/3928508/passmore-maybrook-scarborough-pedestrian-struck
+2017_7003236001,Single Vehicle,N,agent research (high): Pedestrian struck while crossing; driver stayed https://globalnews.ca/news/3928508/passmore-maybrook-scarborough-pedestrian-struck
+2017_7003222099,Gender,Female,agent research (high): Struck by taxi at Eglinton/Weston https://globalnews.ca/news/3923980/eglinton-weston-toronto-collision
+2017_7003222099,Mobility Scooter,N,agent research (high): Struck by taxi at Eglinton/Weston https://globalnews.ca/news/3923980/eglinton-weston-toronto-collision
+2017_7003222099,Single Vehicle,N,agent research (high): Struck by taxi at Eglinton/Weston https://globalnews.ca/news/3923980/eglinton-weston-toronto-collision
+2017_7003211588,Gender,Male,agent research (medium): Reported age 52; lost control of vehicle; single-vehicle per snippets https://www.ctvnews.ca/toronto/article/man-dies-in-hospital-after-scarborough-village-crash
+2017_7003211588,Mobility Scooter,N,agent research (medium): Reported age 52; lost control of vehicle; single-vehicle per snippets https://www.ctvnews.ca/toronto/article/man-dies-in-hospital-after-scarborough-village-crash
+2017_7003211588,Single Vehicle,Y,agent research (medium): Reported age 52; lost control of vehicle; single-vehicle per snippets https://www.ctvnews.ca/toronto/article/man-dies-in-hospital-after-scarborough-village-crash
+2017_7003200949,Gender,Female,agent research (high): Truck turning; second pedestrian injured https://www.cp24.com/news/woman-23-struck-and-killed-by-truck-near-st-lawrence-market-1.3723505
+2017_7003200949,Mobility Scooter,N,agent research (high): Truck turning; second pedestrian injured https://www.cp24.com/news/woman-23-struck-and-killed-by-truck-near-st-lawrence-market-1.3723505
+2017_7003200949,Single Vehicle,N,agent research (high): Truck turning; second pedestrian injured https://www.cp24.com/news/woman-23-struck-and-killed-by-truck-near-st-lawrence-market-1.3723505
+2017_7001855401,Gender,Male,agent research (high): Cyclist hit by pickup after streetcar collision https://globalnews.ca/news/3810673/cyclist-fatally-struck-in-parkdale
+2017_7001855401,Mobility Scooter,N,agent research (high): Cyclist hit by pickup after streetcar collision https://globalnews.ca/news/3810673/cyclist-fatally-struck-in-parkdale
+2017_7001855401,Single Vehicle,N,agent research (high): Cyclist hit by pickup after streetcar collision https://globalnews.ca/news/3810673/cyclist-fatally-struck-in-parkdale
+2017_7001803207,Gender,Female,agent research (high): Hit-and-run; vehicle mounted sidewalk; age 63 matches https://globalnews.ca/news/3786789/woman-dead-hit-and-run-york-mills-and-don-mills
+2017_7001803207,Mobility Scooter,N,agent research (high): Hit-and-run; vehicle mounted sidewalk; age 63 matches https://globalnews.ca/news/3786789/woman-dead-hit-and-run-york-mills-and-don-mills
+2017_7001803207,Single Vehicle,N,agent research (high): Hit-and-run; vehicle mounted sidewalk; age 63 matches https://globalnews.ca/news/3786789/woman-dead-hit-and-run-york-mills-and-don-mills
+2017_7001794171,Gender,Female,agent research (high): Age 24 Global vs 25 CP24; minivan struck https://globalnews.ca/news/3786201/york-university-graduate-student-latest-pedestrian-killed-in-toronto
+2017_7001794171,Mobility Scooter,N,agent research (high): Age 24 Global vs 25 CP24; minivan struck https://globalnews.ca/news/3786201/york-university-graduate-student-latest-pedestrian-killed-in-toronto
+2017_7001794171,Single Vehicle,N,agent research (high): Age 24 Global vs 25 CP24; minivan struck https://globalnews.ca/news/3786201/york-university-graduate-student-latest-pedestrian-killed-in-toronto
+2017_7001762491,Gender,Male,agent research (medium): Man struck on Birchmount; age 56 per Global https://globalnews.ca/news/3775829/scarborough-pedestrian-fatalities-toronto-traffic
+2017_7001762491,Mobility Scooter,N,agent research (medium): Man struck on Birchmount; age 56 per Global https://globalnews.ca/news/3775829/scarborough-pedestrian-fatalities-toronto-traffic
+2017_7001762491,Single Vehicle,N,agent research (medium): Man struck on Birchmount; age 56 per Global https://globalnews.ca/news/3775829/scarborough-pedestrian-fatalities-toronto-traffic
+2017_7001764156,Gender,Male,agent research (medium): Man struck on McCowan south of Steeles; age not confirmed https://globalnews.ca/news/3775829/scarborough-pedestrian-fatalities-toronto-traffic
+2017_7001764156,Mobility Scooter,N,agent research (medium): Man struck on McCowan south of Steeles; age not confirmed https://globalnews.ca/news/3775829/scarborough-pedestrian-fatalities-toronto-traffic
+2017_7001764156,Single Vehicle,N,agent research (medium): Man struck on McCowan south of Steeles; age not confirmed https://globalnews.ca/news/3775829/scarborough-pedestrian-fatalities-toronto-traffic
+2017_7001757365,Gender,"Female, Female",agent research (high): Mother and 5-year-old daughter; ages order assumed child first https://globalnews.ca/news/3773540/warden-avenue-continental-place-scarborough-collision
+2017_7001757365,Mobility Scooter,N,agent research (high): Mother and 5-year-old daughter; ages order assumed child first https://globalnews.ca/news/3773540/warden-avenue-continental-place-scarborough-collision
+2017_7001757365,Single Vehicle,N,agent research (high): Mother and 5-year-old daughter; ages order assumed child first https://globalnews.ca/news/3773540/warden-avenue-continental-place-scarborough-collision
+2017_7000178103,Gender,Male,agent research (medium): Story says man in his 20s; age 19 in data https://globalnews.ca/news/3212291/male-pedestrian-struck-killed-by-vehicle-on-eastbound-gardiner
+2017_7000178103,Mobility Scooter,N,agent research (medium): Story says man in his 20s; age 19 in data https://globalnews.ca/news/3212291/male-pedestrian-struck-killed-by-vehicle-on-eastbound-gardiner
+2017_7000178103,Single Vehicle,N,agent research (medium): Story says man in his 20s; age 19 in data https://globalnews.ca/news/3212291/male-pedestrian-struck-killed-by-vehicle-on-eastbound-gardiner
+2017_7000155315,Gender,Male,agent research (high): Driver died in hospital after multi-vehicle crash https://www.cp24.com/news/man-86-dies-in-hospital-after-multi-vehicle-collision-in-west-end-1.3290389
+2017_7000155315,Mobility Scooter,N,agent research (high): Driver died in hospital after multi-vehicle crash https://www.cp24.com/news/man-86-dies-in-hospital-after-multi-vehicle-collision-in-west-end-1.3290389
+2017_7000155315,Single Vehicle,N,agent research (high): Driver died in hospital after multi-vehicle crash https://www.cp24.com/news/man-86-dies-in-hospital-after-multi-vehicle-collision-in-west-end-1.3290389
+2017_7000125598,Gender,Male,agent research (high): Van hit retaining wall; man in his 20s https://globalnews.ca/news/3196696/man-killed-in-single-vehicle-crash-in-etobicoke/
+2017_7000125598,Mobility Scooter,N,agent research (high): Van hit retaining wall; man in his 20s https://globalnews.ca/news/3196696/man-killed-in-single-vehicle-crash-in-etobicoke/
+2017_7000125598,Single Vehicle,Y,agent research (high): Van hit retaining wall; man in his 20s https://globalnews.ca/news/3196696/man-killed-in-single-vehicle-crash-in-etobicoke/
+2017_7000045777,Gender,Female,agent research (high): Hit by Elantra; time 6:30pm matches https://toronto.ctvnews.ca/elderly-woman-struck-by-vehicle-in-dorset-park-dies-of-injuries-1.3239885
+2017_7000045777,Mobility Scooter,N,agent research (high): Hit by Elantra; time 6:30pm matches https://toronto.ctvnews.ca/elderly-woman-struck-by-vehicle-in-dorset-park-dies-of-injuries-1.3239885
+2017_7000045777,Single Vehicle,N,agent research (high): Hit by Elantra; time 6:30pm matches https://toronto.ctvnews.ca/elderly-woman-struck-by-vehicle-in-dorset-park-dies-of-injuries-1.3239885
+2016_6002160952,Gender,Female,agent research (medium): 87-year-old woman North York Tuesday; exact location unconfirmed https://globalnews.ca/video/3109494/toronto-police-reconstruct-scene-of-fatal-pedestrian-collision-in-north-york/amp/
+2016_6002160952,Mobility Scooter,N,agent research (medium): 87-year-old woman North York Tuesday; exact location unconfirmed https://globalnews.ca/video/3109494/toronto-police-reconstruct-scene-of-fatal-pedestrian-collision-in-north-york/amp/
+2016_6002160952,Single Vehicle,N,agent research (medium): 87-year-old woman North York Tuesday; exact location unconfirmed https://globalnews.ca/video/3109494/toronto-police-reconstruct-scene-of-fatal-pedestrian-collision-in-north-york/amp/
+2016_6002131954,Gender,Female,agent research (high): Woman 69 struck by pickup at Cosburn/Cedarvale https://torontoobserver.ca/2016/12/06/east-yorkers-call-intersection-a-danger-to-pedestrians/
+2016_6002131954,Mobility Scooter,N,agent research (high): Woman 69 struck by pickup at Cosburn/Cedarvale https://torontoobserver.ca/2016/12/06/east-yorkers-call-intersection-a-danger-to-pedestrians/
+2016_6002131954,Single Vehicle,N,agent research (high): Woman 69 struck by pickup at Cosburn/Cedarvale https://torontoobserver.ca/2016/12/06/east-yorkers-call-intersection-a-danger-to-pedestrians/
+2016_6002114627,Gender,Male,agent research (medium): Honda Civic left road; 25-year-old male passenger died; date inferred https://toronto.ctvnews.ca/man-charged-with-impaired-driving-after-crash-near-st-james-town-1.3181303
+2016_6002114627,Mobility Scooter,N,agent research (medium): Honda Civic left road; 25-year-old male passenger died; date inferred https://toronto.ctvnews.ca/man-charged-with-impaired-driving-after-crash-near-st-james-town-1.3181303
+2016_6002114627,Single Vehicle,Y,agent research (medium): Honda Civic left road; 25-year-old male passenger died; date inferred https://toronto.ctvnews.ca/man-charged-with-impaired-driving-after-crash-near-st-james-town-1.3181303
+2016_6001932941,Gender,Female,agent research (high): Car hit barriers; woman 25; about 3am Oct 31 https://globalnews.ca/news/3035085/woman-killed-in-single-vehicle-crash-on-gardiner-expressway/amp
+2016_6001932941,Mobility Scooter,N,agent research (high): Car hit barriers; woman 25; about 3am Oct 31 https://globalnews.ca/news/3035085/woman-killed-in-single-vehicle-crash-on-gardiner-expressway/amp
+2016_6001932941,Single Vehicle,Y,agent research (high): Car hit barriers; woman 25; about 3am Oct 31 https://globalnews.ca/news/3035085/woman-killed-in-single-vehicle-crash-on-gardiner-expressway/amp
+2016_6000942671,Gender,Male,agent research (medium): 73yo man https://www.cp24.com/news/man-73-dead-after-collision-on-dvp-1.2925364
+2016_6000942671,Mobility Scooter,N,agent research (medium): 73yo man https://www.cp24.com/news/man-73-dead-after-collision-on-dvp-1.2925364
+2016_6000942671,Single Vehicle,N,agent research (medium): 73yo man https://www.cp24.com/news/man-73-dead-after-collision-on-dvp-1.2925364
+2016_6000746605,Gender,Male,agent research (medium): Man struck Avenue Rd near Felbrigg 8:40pm; no age/date in snippet https://toronto.ctvnews.ca/man-fatally-struck-by-vehicle-on-avenue-road-1.2883044
+2016_6000746605,Mobility Scooter,N,agent research (medium): Man struck Avenue Rd near Felbrigg 8:40pm; no age/date in snippet https://toronto.ctvnews.ca/man-fatally-struck-by-vehicle-on-avenue-road-1.2883044
+2016_6000746605,Single Vehicle,N,agent research (medium): Man struck Avenue Rd near Felbrigg 8:40pm; no age/date in snippet https://toronto.ctvnews.ca/man-fatally-struck-by-vehicle-on-avenue-road-1.2883044
+2016_6000607400,Gender,"Male, Female, Male",agent research (medium): Police: woman 21 https://globalnews.ca/news/2629400/3-young-people-killed-in-horrific-high-speed-crash-in-toronto
+2016_6000607400,Mobility Scooter,N,agent research (medium): Police: woman 21 https://globalnews.ca/news/2629400/3-young-people-killed-in-horrific-high-speed-crash-in-toronto
+2016_6000607400,Single Vehicle,N,agent research (medium): Police: woman 21 https://globalnews.ca/news/2629400/3-young-people-killed-in-horrific-high-speed-crash-in-toronto
+2016_6000414700,Gender,Male,agent research (high): 28yo motorcyclist Steeles near Islington; struck another vehicle https://globalnews.ca/news/2569132/man-killed-in-north-york-motorcycle-crash
+2016_6000414700,Mobility Scooter,N,agent research (high): 28yo motorcyclist Steeles near Islington; struck another vehicle https://globalnews.ca/news/2569132/man-killed-in-north-york-motorcycle-crash
+2016_6000414700,Single Vehicle,N,agent research (high): 28yo motorcyclist Steeles near Islington; struck another vehicle https://globalnews.ca/news/2569132/man-killed-in-north-york-motorcycle-crash
+2016_6000381883,Gender,Female,agent research (medium): Woman hit by dump truck Queen/Jarvis 2:15pm; reported in her 40s vs age 30 https://globalnews.ca/news/2558404/woman-dead-after-struck-by-vehicle-at-downtown-toronto-intersection
+2016_6000381883,Mobility Scooter,N,agent research (medium): Woman hit by dump truck Queen/Jarvis 2:15pm; reported in her 40s vs age 30 https://globalnews.ca/news/2558404/woman-dead-after-struck-by-vehicle-at-downtown-toronto-intersection
+2016_6000381883,Single Vehicle,N,agent research (medium): Woman hit by dump truck Queen/Jarvis 2:15pm; reported in her 40s vs age 30 https://globalnews.ca/news/2558404/woman-dead-after-struck-by-vehicle-at-downtown-toronto-intersection
+2016_6000179020,Gender,Female,agent research (medium): 90yo woman struck Dufferin/Armstrong Saturday before 6pm; year inferred https://toronto.ctvnews.ca/elderly-woman-dies-after-being-struck-by-vehicle-1.2758818
+2016_6000179020,Mobility Scooter,N,agent research (medium): 90yo woman struck Dufferin/Armstrong Saturday before 6pm; year inferred https://toronto.ctvnews.ca/elderly-woman-dies-after-being-struck-by-vehicle-1.2758818
+2016_6000179020,Single Vehicle,N,agent research (medium): 90yo woman struck Dufferin/Armstrong Saturday before 6pm; year inferred https://toronto.ctvnews.ca/elderly-woman-dies-after-being-struck-by-vehicle-1.2758818
+2026_6001265150,Gender,Male,agent research (high): 90-year-old driver hit tree near Bathurst/Danby; no other vehicle https://www.tps.ca/media-centre/news-releases/66252/
+2026_6001265150,Mobility Scooter,N,agent research (high): 90-year-old driver hit tree near Bathurst/Danby; no other vehicle https://www.tps.ca/media-centre/news-releases/66252/
+2026_6001265150,Single Vehicle,Y,agent research (high): 90-year-old driver hit tree near Bathurst/Danby; no other vehicle https://www.tps.ca/media-centre/news-releases/66252/
+2026_6001133854,Gender,Male,agent research (high): 63-year-old driver hit parked dump truck on Shorncliffe https://www.cp24.com/local/toronto/2026/06/02/man-killed-in-torontos-latest-road-collision-mourned-as-police-sound-alarm-on-spike-in-traffic-fatalities/
+2026_6001133854,Mobility Scooter,N,agent research (high): 63-year-old driver hit parked dump truck on Shorncliffe https://www.cp24.com/local/toronto/2026/06/02/man-killed-in-torontos-latest-road-collision-mourned-as-police-sound-alarm-on-spike-in-traffic-fatalities/
+2026_6001133854,Single Vehicle,N,agent research (high): 63-year-old driver hit parked dump truck on Shorncliffe https://www.cp24.com/local/toronto/2026/06/02/man-killed-in-torontos-latest-road-collision-mourned-as-police-sound-alarm-on-spike-in-traffic-fatalities/
+2026_6001121140,Gender,Male,agent research (high): Pedestrian struck by Honda Accord at Eglinton/Old Park https://www.cp24.com/local/toronto/2026/06/23/66-year-old-man-identified-as-pedestrian-killed-while-crossing-road-in-torontos-west-end/
+2026_6001121140,Mobility Scooter,N,agent research (high): Pedestrian struck by Honda Accord at Eglinton/Old Park https://www.cp24.com/local/toronto/2026/06/23/66-year-old-man-identified-as-pedestrian-killed-while-crossing-road-in-torontos-west-end/
+2026_6001121140,Single Vehicle,N,agent research (high): Pedestrian struck by Honda Accord at Eglinton/Old Park https://www.cp24.com/local/toronto/2026/06/23/66-year-old-man-identified-as-pedestrian-killed-while-crossing-road-in-torontos-west-end/
+2026_6001081218,Gender,Male,agent research (high): Motorcyclist crossed centre line hit Honda CR-V near Bayview/Pottery https://www.tps.ca/media-centre/news-releases/66023/
+2026_6001081218,Mobility Scooter,N,agent research (high): Motorcyclist crossed centre line hit Honda CR-V near Bayview/Pottery https://www.tps.ca/media-centre/news-releases/66023/
+2026_6001081218,Single Vehicle,N,agent research (high): Motorcyclist crossed centre line hit Honda CR-V near Bayview/Pottery https://www.tps.ca/media-centre/news-releases/66023/
+2026_6001077076,Gender,Male,agent research (high): Motorcyclist hit by Ford Fusion; third vehicle struck on Nugget Ave https://www.tps.ca/media-centre/news-releases/66022/
+2026_6001077076,Mobility Scooter,N,agent research (high): Motorcyclist hit by Ford Fusion; third vehicle struck on Nugget Ave https://www.tps.ca/media-centre/news-releases/66022/
+2026_6001077076,Single Vehicle,N,agent research (high): Motorcyclist hit by Ford Fusion; third vehicle struck on Nugget Ave https://www.tps.ca/media-centre/news-releases/66022/
+2026_6001054686,Gender,Female,agent research (medium): Woman struck by cement truck; CP24 says 39 not 38 https://www.cp24.com/local/toronto/2026/05/22/39-year-old-woman-dead-after-being-struck-by-truck-in-toronto/
+2026_6001054686,Mobility Scooter,N,agent research (medium): Woman struck by cement truck; CP24 says 39 not 38 https://www.cp24.com/local/toronto/2026/05/22/39-year-old-woman-dead-after-being-struck-by-truck-in-toronto/
+2026_6001054686,Single Vehicle,N,agent research (medium): Woman struck by cement truck; CP24 says 39 not 38 https://www.cp24.com/local/toronto/2026/05/22/39-year-old-woman-dead-after-being-struck-by-truck-in-toronto/
+2026_6001050956,Gender,Male,agent research (medium): Head-on Nissan/Jetta near Vandorf; 42-year-old male passenger died https://www.tps.ca/media-centre/news-releases/65994/
+2026_6001050956,Mobility Scooter,N,agent research (medium): Head-on Nissan/Jetta near Vandorf; 42-year-old male passenger died https://www.tps.ca/media-centre/news-releases/65994/
+2026_6001050956,Single Vehicle,N,agent research (medium): Head-on Nissan/Jetta near Vandorf; 42-year-old male passenger died https://www.tps.ca/media-centre/news-releases/65994/
+2026_6000965171,Gender,Male,agent research (high): Motorcyclist and RAV4 collided on Orton Park Rd https://www.tps.ca/media-centre/news-releases/65891/
+2026_6000965171,Mobility Scooter,N,agent research (high): Motorcyclist and RAV4 collided on Orton Park Rd https://www.tps.ca/media-centre/news-releases/65891/
+2026_6000965171,Single Vehicle,N,agent research (high): Motorcyclist and RAV4 collided on Orton Park Rd https://www.tps.ca/media-centre/news-releases/65891/
+2026_6000926263,Gender,Male,agent research (high): Motorcycle hit BMW SUV; police say rider in his 20s https://www.tps.ca/media-centre/news-releases/65848/
+2026_6000926263,Mobility Scooter,N,agent research (high): Motorcycle hit BMW SUV; police say rider in his 20s https://www.tps.ca/media-centre/news-releases/65848/
+2026_6000926263,Single Vehicle,N,agent research (high): Motorcycle hit BMW SUV; police say rider in his 20s https://www.tps.ca/media-centre/news-releases/65848/
+2026_6000861635,Gender,Female,agent research (medium): Motorcyclist hit minivan turning left on Birchmount; CityNews says female https://www.cp24.com/local/toronto/2026/04/27/motorcyclist-dead-after-crash-in-torontos-east-end/
+2026_6000861635,Mobility Scooter,N,agent research (medium): Motorcyclist hit minivan turning left on Birchmount; CityNews says female https://www.cp24.com/local/toronto/2026/04/27/motorcyclist-dead-after-crash-in-torontos-east-end/
+2026_6000861635,Single Vehicle,N,agent research (medium): Motorcyclist hit minivan turning left on Birchmount; CityNews says female https://www.cp24.com/local/toronto/2026/04/27/motorcyclist-dead-after-crash-in-torontos-east-end/
+2026_6000753475,Gender,Female,agent research (medium): 80-year-old woman hit by backing SUV at Avenue/Prince Arthur; law-firm blog only https://stlawyers.ca/blog-news/crash-near-yorkville-village-toronto-april-2026/
+2026_6000753475,Mobility Scooter,N,agent research (medium): 80-year-old woman hit by backing SUV at Avenue/Prince Arthur; law-firm blog only https://stlawyers.ca/blog-news/crash-near-yorkville-village-toronto-april-2026/
+2026_6000753475,Single Vehicle,N,agent research (medium): 80-year-old woman hit by backing SUV at Avenue/Prince Arthur; law-firm blog only https://stlawyers.ca/blog-news/crash-near-yorkville-village-toronto-april-2026/
+2026_6000700795,Gender,Male,agent research (high): Motorcyclist 21 and Toyota Highlander collided at Danforth/Byng https://www.cp24.com/local/toronto/2026/04/05/motorcyclist-dead-after-collision-in-scarborough/
+2026_6000700795,Mobility Scooter,N,agent research (high): Motorcyclist 21 and Toyota Highlander collided at Danforth/Byng https://www.cp24.com/local/toronto/2026/04/05/motorcyclist-dead-after-collision-in-scarborough/
+2026_6000700795,Single Vehicle,N,agent research (high): Motorcyclist 21 and Toyota Highlander collided at Danforth/Byng https://www.cp24.com/local/toronto/2026/04/05/motorcyclist-dead-after-collision-in-scarborough/
+2026_6000480791,Mobility Scooter,N,agent research (medium): Two-vehicle crash; pole fell on pedestrian; victim gender not stated https://www.cp24.com/local/toronto/2026/03/07/pedestrian-dead-after-being-hit-by-pole-knocked-down-by-vehicle-in-north-york/
+2026_6000480791,Single Vehicle,N,agent research (medium): Two-vehicle crash; pole fell on pedestrian; victim gender not stated https://www.cp24.com/local/toronto/2026/03/07/pedestrian-dead-after-being-hit-by-pole-knocked-down-by-vehicle-in-north-york/
+2026_6000246478,Gender,Male,agent research (high): 30-year-old man struck by tractor-trailer at Steeles/Petrolia https://www.cp24.com/local/toronto/2026/02/03/pedestrian-fatally-struck-by-truck-in-north-york/
+2026_6000246478,Mobility Scooter,N,agent research (high): 30-year-old man struck by tractor-trailer at Steeles/Petrolia https://www.cp24.com/local/toronto/2026/02/03/pedestrian-fatally-struck-by-truck-in-north-york/
+2026_6000246478,Single Vehicle,N,agent research (high): 30-year-old man struck by tractor-trailer at Steeles/Petrolia https://www.cp24.com/local/toronto/2026/02/03/pedestrian-fatally-struck-by-truck-in-north-york/
+2026_6000251229,Gender,Male,agent research (high): 28-year-old man struck by RAV4 at Dundas/Acorn https://www.cp24.com/local/toronto/2026/02/09/driver-charged-after-pedestrian-struck-and-killed-in-etobicoke/
+2026_6000251229,Mobility Scooter,N,agent research (high): 28-year-old man struck by RAV4 at Dundas/Acorn https://www.cp24.com/local/toronto/2026/02/09/driver-charged-after-pedestrian-struck-and-killed-in-etobicoke/
+2026_6000251229,Single Vehicle,N,agent research (high): 28-year-old man struck by RAV4 at Dundas/Acorn https://www.cp24.com/local/toronto/2026/02/09/driver-charged-after-pedestrian-struck-and-killed-in-etobicoke/
+2026_6000052216,Gender,Female,agent research (high): 35-year-old woman struck by truck at Islington/Dixon https://www.cp24.com/local/toronto/2026/01/08/pedestrian-dead-after-being-hit-by-driver-of-vehicle-in-etobicoke/
+2026_6000052216,Mobility Scooter,N,agent research (high): 35-year-old woman struck by truck at Islington/Dixon https://www.cp24.com/local/toronto/2026/01/08/pedestrian-dead-after-being-hit-by-driver-of-vehicle-in-etobicoke/
+2026_6000052216,Single Vehicle,N,agent research (high): 35-year-old woman struck by truck at Islington/Dixon https://www.cp24.com/local/toronto/2026/01/08/pedestrian-dead-after-being-hit-by-driver-of-vehicle-in-etobicoke/
+2026_6000039154,Gender,Female,agent research (high): 80-year-old woman struck by backing pickup at Kingston/Midland https://www.cp24.com/local/toronto/2026/01/06/woman-dead-after-being-struck-by-vehicle-in-scarborough/
+2026_6000039154,Mobility Scooter,N,agent research (high): 80-year-old woman struck by backing pickup at Kingston/Midland https://www.cp24.com/local/toronto/2026/01/06/woman-dead-after-being-struck-by-vehicle-in-scarborough/
+2026_6000039154,Single Vehicle,N,agent research (high): 80-year-old woman struck by backing pickup at Kingston/Midland https://www.cp24.com/local/toronto/2026/01/06/woman-dead-after-being-struck-by-vehicle-in-scarborough/
+2025_5002723792,Gender,Female,agent research (high): Woman 70 hit by two vehicles; hit-and-run on Eglinton near Dunfield https://www.cp24.com/local/toronto/2025/12/31/female-pedestrian-dead-after-hit-and-run-in-midtown-toronto-police/
+2025_5002723792,Mobility Scooter,N,agent research (high): Woman 70 hit by two vehicles; hit-and-run on Eglinton near Dunfield https://www.cp24.com/local/toronto/2025/12/31/female-pedestrian-dead-after-hit-and-run-in-midtown-toronto-police/
+2025_5002723792,Single Vehicle,N,agent research (high): Woman 70 hit by two vehicles; hit-and-run on Eglinton near Dunfield https://www.cp24.com/local/toronto/2025/12/31/female-pedestrian-dead-after-hit-and-run-in-midtown-toronto-police/
+2025_5002660392,Gender,Female,agent research (high): Woman 60 missed turn at DVP ramp; struck by another vehicle https://www.cp24.com/local/toronto/2025/12/22/woman-killed-in-collision-on-eglinton-avenue-near-the-don-valley-parkway/
+2025_5002660392,Mobility Scooter,N,agent research (high): Woman 60 missed turn at DVP ramp; struck by another vehicle https://www.cp24.com/local/toronto/2025/12/22/woman-killed-in-collision-on-eglinton-avenue-near-the-don-valley-parkway/
+2025_5002660392,Single Vehicle,N,agent research (high): Woman 60 missed turn at DVP ramp; struck by another vehicle https://www.cp24.com/local/toronto/2025/12/22/woman-killed-in-collision-on-eglinton-avenue-near-the-don-valley-parkway/
+2025_5002582520,Gender,Female,agent research (high): Woman in 70s struck by vehicle at Coronation/Homestead 8:22am https://www.cp24.com/local/toronto/2025/12/11/woman-in-her-70s-dies-after-being-struck-by-vehicle-in-scarborough/
+2025_5002582520,Mobility Scooter,N,agent research (high): Woman in 70s struck by vehicle at Coronation/Homestead 8:22am https://www.cp24.com/local/toronto/2025/12/11/woman-in-her-70s-dies-after-being-struck-by-vehicle-in-scarborough/
+2025_5002582520,Single Vehicle,N,agent research (high): Woman in 70s struck by vehicle at Coronation/Homestead 8:22am https://www.cp24.com/local/toronto/2025/12/11/woman-in-her-70s-dies-after-being-struck-by-vehicle-in-scarborough/
+2025_5002336114,Gender,Male,agent research (high): Driver 40 rear-ended backhoe tractor on Weston Rd; died Nov 10 https://www.seekyoursounds.com/news/toronto/north-york-crash-man-dies-tractor-backhoe-collision
+2025_5002336114,Mobility Scooter,N,agent research (high): Driver 40 rear-ended backhoe tractor on Weston Rd; died Nov 10 https://www.seekyoursounds.com/news/toronto/north-york-crash-man-dies-tractor-backhoe-collision
+2025_5002336114,Single Vehicle,N,agent research (high): Driver 40 rear-ended backhoe tractor on Weston Rd; died Nov 10 https://www.seekyoursounds.com/news/toronto/north-york-crash-man-dies-tractor-backhoe-collision
+2025_5002187046,Gender,Female,agent research (medium): Car hit pole 2am; woman died; age 29 not stated https://www.cp24.com/local/toronto/2025/10/18/woman-dead-man-injured-after-car-crashes-into-pole-on-eglinton-avenue-west/
+2025_5002187046,Mobility Scooter,N,agent research (medium): Car hit pole 2am; woman died; age 29 not stated https://www.cp24.com/local/toronto/2025/10/18/woman-dead-man-injured-after-car-crashes-into-pole-on-eglinton-avenue-west/
+2025_5002187046,Single Vehicle,Y,agent research (medium): Car hit pole 2am; woman died; age 29 not stated https://www.cp24.com/local/toronto/2025/10/18/woman-dead-man-injured-after-car-crashes-into-pole-on-eglinton-avenue-west/
+2025_5002132958,Gender,Female,agent research (medium): Woman in her 70s struck by turning van in crosswalk https://www.cp24.com/local/toronto/2025/10/10/woman-in-her-70s-dead-after-being-struck-by-vehicle-in-torontos-west-end/
+2025_5002132958,Mobility Scooter,N,agent research (medium): Woman in her 70s struck by turning van in crosswalk https://www.cp24.com/local/toronto/2025/10/10/woman-in-her-70s-dead-after-being-struck-by-vehicle-in-torontos-west-end/
+2025_5002132958,Single Vehicle,N,agent research (medium): Woman in her 70s struck by turning van in crosswalk https://www.cp24.com/local/toronto/2025/10/10/woman-in-her-70s-dead-after-being-struck-by-vehicle-in-torontos-west-end/
+2025_5002053441,Mobility Scooter,N,agent research (high): Motorcycle hit by left-turning SUV; rider gender not stated https://www.cp24.com/local/toronto/2025/09/30/motorcyclist-dead-after-colliding-with-suv-in-scarborough/
+2025_5002053441,Single Vehicle,N,agent research (high): Motorcycle hit by left-turning SUV; rider gender not stated https://www.cp24.com/local/toronto/2025/09/30/motorcyclist-dead-after-colliding-with-suv-in-scarborough/
+2025_5002021131,Gender,Male,agent research (high): Man 62 struck by pickup crossing Lawrence; hit and run https://www.cbc.ca/lite/story/1.7644346
+2025_5002021131,Mobility Scooter,N,agent research (high): Man 62 struck by pickup crossing Lawrence; hit and run https://www.cbc.ca/lite/story/1.7644346
+2025_5002021131,Single Vehicle,N,agent research (high): Man 62 struck by pickup crossing Lawrence; hit and run https://www.cbc.ca/lite/story/1.7644346
+2025_5001953487,Gender,Male,agent research (high): Man 28 struck by Ford Fusion at Sherbourne and Shuter https://www.cbc.ca/lite/story/1.7635857
+2025_5001953487,Mobility Scooter,N,agent research (high): Man 28 struck by Ford Fusion at Sherbourne and Shuter https://www.cbc.ca/lite/story/1.7635857
+2025_5001953487,Single Vehicle,N,agent research (high): Man 28 struck by Ford Fusion at Sherbourne and Shuter https://www.cbc.ca/lite/story/1.7635857
+2025_5001019765,Gender,Female,agent research (high): TPS release: woman 32 struck by Hyundai; driver fled https://weeklyvoice.com/tps-fatal-collision-14-2025-sheppard-avenue-east-and-bridlewood-boulevard-area/
+2025_5001019765,Mobility Scooter,N,agent research (high): TPS release: woman 32 struck by Hyundai; driver fled https://weeklyvoice.com/tps-fatal-collision-14-2025-sheppard-avenue-east-and-bridlewood-boulevard-area/
+2025_5001019765,Single Vehicle,N,agent research (high): TPS release: woman 32 struck by Hyundai; driver fled https://weeklyvoice.com/tps-fatal-collision-14-2025-sheppard-avenue-east-and-bridlewood-boulevard-area/
+2025_5001010866,Gender,"Male, Male",agent research (high): Father and son on motorcycle hit by left-turning Nissan https://www.cp24.com/local/toronto/2025/05/16/father-11-year-old-son-dead-after-motorcycle-and-car-collided-in-scarborough
+2025_5001010866,Mobility Scooter,N,agent research (high): Father and son on motorcycle hit by left-turning Nissan https://www.cp24.com/local/toronto/2025/05/16/father-11-year-old-son-dead-after-motorcycle-and-car-collided-in-scarborough
+2025_5001010866,Single Vehicle,N,agent research (high): Father and son on motorcycle hit by left-turning Nissan https://www.cp24.com/local/toronto/2025/05/16/father-11-year-old-son-dead-after-motorcycle-and-car-collided-in-scarborough
+2025_5000885791,Gender,Male,agent research (medium): Driver 30 died in crash with TTC bus; secondary source only https://stlawyers.ca/blog-news/man-dead-ttc-bus-crash-scarborough-april-2025/
+2025_5000885791,Mobility Scooter,N,agent research (medium): Driver 30 died in crash with TTC bus; secondary source only https://stlawyers.ca/blog-news/man-dead-ttc-bus-crash-scarborough-april-2025/
+2025_5000885791,Single Vehicle,N,agent research (medium): Driver 30 died in crash with TTC bus; secondary source only https://stlawyers.ca/blog-news/man-dead-ttc-bus-crash-scarborough-april-2025/
+2025_5000791651,Gender,Male,agent research (high): Car hit curb and hydro pole alone; driver 24 died https://www.cp24.com/news/2025/04/17/24-year-old-driver-dies-after-horrific-crash-on-lake-shore-boulevard-police-say/
+2025_5000791651,Mobility Scooter,N,agent research (high): Car hit curb and hydro pole alone; driver 24 died https://www.cp24.com/news/2025/04/17/24-year-old-driver-dies-after-horrific-crash-on-lake-shore-boulevard-police-say/
+2025_5000791651,Single Vehicle,Y,agent research (high): Car hit curb and hydro pole alone; driver 24 died https://www.cp24.com/news/2025/04/17/24-year-old-driver-dies-after-horrific-crash-on-lake-shore-boulevard-police-say/
+2025_5000685876,Gender,Male,agent research (high): Man 60 died in two-vehicle crash at Kipling and Genthorn https://ctvnews.ca/toronto/local/article/man-60-dead-following-2-vehicle-crash-in-rexdale
+2025_5000685876,Mobility Scooter,N,agent research (high): Man 60 died in two-vehicle crash at Kipling and Genthorn https://ctvnews.ca/toronto/local/article/man-60-dead-following-2-vehicle-crash-in-rexdale
+2025_5000685876,Single Vehicle,N,agent research (high): Man 60 died in two-vehicle crash at Kipling and Genthorn https://ctvnews.ca/toronto/local/article/man-60-dead-following-2-vehicle-crash-in-rexdale
+2025_5000628985,Gender,Female,agent research (high): Girl 15 struck in crosswalk by left-turning SUV https://cp24.com/news/2025/03/26/girl-15-struck-and-killed-in-scarborough
+2025_5000628985,Mobility Scooter,N,agent research (high): Girl 15 struck in crosswalk by left-turning SUV https://cp24.com/news/2025/03/26/girl-15-struck-and-killed-in-scarborough
+2025_5000628985,Single Vehicle,N,agent research (high): Girl 15 struck in crosswalk by left-turning SUV https://cp24.com/news/2025/03/26/girl-15-struck-and-killed-in-scarborough
+2025_5000594457,Gender,Female,agent research (high): 94-year-old woman hit by pickup truck at King/Massey https://www.ctvnews.ca/toronto/article/woman-94-dies-after-being-hit-by-pickup-truck-in-toronto-police-say/
+2025_5000594457,Mobility Scooter,N,agent research (high): 94-year-old woman hit by pickup truck at King/Massey https://www.ctvnews.ca/toronto/article/woman-94-dies-after-being-hit-by-pickup-truck-in-toronto-police-say/
+2025_5000594457,Single Vehicle,N,agent research (high): 94-year-old woman hit by pickup truck at King/Massey https://www.ctvnews.ca/toronto/article/woman-94-dies-after-being-hit-by-pickup-truck-in-toronto-police-say/
+2025_5000308970,Gender,Female,agent research (high): 81-year-old woman hit by dump truck at 401 off-ramp; 10:45 https://amp.cbc.ca/news/canada/toronto/pedestrian-dies-struck-by-dump-truck-1.7456066
+2025_5000308970,Mobility Scooter,N,agent research (high): 81-year-old woman hit by dump truck at 401 off-ramp; 10:45 https://amp.cbc.ca/news/canada/toronto/pedestrian-dies-struck-by-dump-truck-1.7456066
+2025_5000308970,Single Vehicle,N,agent research (high): 81-year-old woman hit by dump truck at 401 off-ramp; 10:45 https://amp.cbc.ca/news/canada/toronto/pedestrian-dies-struck-by-dump-truck-1.7456066
+2025_5000209670,Gender,Female,agent research (medium): Woman in her 70s hit by Honda Odyssey; exact age unconfirmed https://www.cp24.com/local/toronto/2025/01/29/senior-dead-after-being-struck-by-driver-in-north-york
+2025_5000209670,Mobility Scooter,N,agent research (medium): Woman in her 70s hit by Honda Odyssey; exact age unconfirmed https://www.cp24.com/local/toronto/2025/01/29/senior-dead-after-being-struck-by-driver-in-north-york
+2025_5000209670,Single Vehicle,N,agent research (medium): Woman in her 70s hit by Honda Odyssey; exact age unconfirmed https://www.cp24.com/local/toronto/2025/01/29/senior-dead-after-being-struck-by-driver-in-north-york
+2024_4002675153,Gender,Male,agent research (high): 55-year-old man hit by TTC bus at Bloor/Ossington https://toronto.ctvnews.ca/pedestrian-struck-and-killed-by-ttc-bus-after-exiting-subway-station-1.7141227
+2024_4002675153,Mobility Scooter,N,agent research (high): 55-year-old man hit by TTC bus at Bloor/Ossington https://toronto.ctvnews.ca/pedestrian-struck-and-killed-by-ttc-bus-after-exiting-subway-station-1.7141227
+2024_4002675153,Single Vehicle,N,agent research (high): 55-year-old man hit by TTC bus at Bloor/Ossington https://toronto.ctvnews.ca/pedestrian-struck-and-killed-by-ttc-bus-after-exiting-subway-station-1.7141227
+2024_4002643089,Gender,Male,agent research (high): 51-year-old man killed in two-vehicle collision; 11:45 https://cp24.com/local/toronto/2024/12/06/1-dead-2-in-hospital-after-collision-in-etobicoke
+2024_4002643089,Mobility Scooter,N,agent research (high): 51-year-old man killed in two-vehicle collision; 11:45 https://cp24.com/local/toronto/2024/12/06/1-dead-2-in-hospital-after-collision-in-etobicoke
+2024_4002643089,Single Vehicle,N,agent research (high): 51-year-old man killed in two-vehicle collision; 11:45 https://cp24.com/local/toronto/2024/12/06/1-dead-2-in-hospital-after-collision-in-etobicoke
+2024_4002537551,Gender,Male,agent research (high): 71-year-old man hit by turning Cadillac Escalade; near midnight https://toronto.ctvnews.ca/police-investigating-after-senior-killed-in-cadillac-collision-in-toronto-1.7121478
+2024_4002537551,Mobility Scooter,N,agent research (high): 71-year-old man hit by turning Cadillac Escalade; near midnight https://toronto.ctvnews.ca/police-investigating-after-senior-killed-in-cadillac-collision-in-toronto-1.7121478
+2024_4002537551,Single Vehicle,N,agent research (high): 71-year-old man hit by turning Cadillac Escalade; near midnight https://toronto.ctvnews.ca/police-investigating-after-senior-killed-in-cadillac-collision-in-toronto-1.7121478
+2024_4002499365,Gender,Male,agent research (medium): Man struck Sheppard/Palmdale 5:34pm; reported age 64 vs 68 https://toronto.ctvnews.ca/police-seeking-witnesses-after-man-64-fatally-struck-in-scarborough-1.7113394
+2024_4002499365,Mobility Scooter,N,agent research (medium): Man struck Sheppard/Palmdale 5:34pm; reported age 64 vs 68 https://toronto.ctvnews.ca/police-seeking-witnesses-after-man-64-fatally-struck-in-scarborough-1.7113394
+2024_4002499365,Single Vehicle,N,agent research (medium): Man struck Sheppard/Palmdale 5:34pm; reported age 64 vs 68 https://toronto.ctvnews.ca/police-seeking-witnesses-after-man-64-fatally-struck-in-scarborough-1.7113394
+2024_4002431236,Gender,Male,agent research (medium): Male pedestrian hit by Tundra on DVP; age not stated https://toronto.ctvnews.ca/richmond-eastern-ramp-closed-as-police-investigate-fatal-dvp-collision-1.7101927
+2024_4002431236,Mobility Scooter,N,agent research (medium): Male pedestrian hit by Tundra on DVP; age not stated https://toronto.ctvnews.ca/richmond-eastern-ramp-closed-as-police-investigate-fatal-dvp-collision-1.7101927
+2024_4002431236,Single Vehicle,N,agent research (medium): Male pedestrian hit by Tundra on DVP; age not stated https://toronto.ctvnews.ca/richmond-eastern-ramp-closed-as-police-investigate-fatal-dvp-collision-1.7101927
+2024_4002322227,Mobility Scooter,N,agent research (medium): Tesla hit pillar near Cherry St; four dead; genders not given https://www.cp24.com/local/toronto/2024/10/24/four-people-dead-after-vehicle-crashes-into-guardrail-in-downtown-toronto/
+2024_4002322227,Single Vehicle,Y,agent research (medium): Tesla hit pillar near Cherry St; four dead; genders not given https://www.cp24.com/local/toronto/2024/10/24/four-people-dead-after-vehicle-crashes-into-guardrail-in-downtown-toronto/
+2024_4002214492,Gender,Female,agent research (high): School bus struck 22-year-old woman pedestrian at Kingston/Kingswood https://www.cp24.com/news/2025/01/24/school-bus-driver-charged-in-east-end-collision-that-killed-22-year-old-woman
+2024_4002214492,Mobility Scooter,N,agent research (high): School bus struck 22-year-old woman pedestrian at Kingston/Kingswood https://www.cp24.com/news/2025/01/24/school-bus-driver-charged-in-east-end-collision-that-killed-22-year-old-woman
+2024_4002214492,Single Vehicle,N,agent research (high): School bus struck 22-year-old woman pedestrian at Kingston/Kingswood https://www.cp24.com/news/2025/01/24/school-bus-driver-charged-in-east-end-collision-that-killed-22-year-old-woman
+2024_4002193432,Gender,Male,agent research (medium): Two-vehicle crash; reports say man aged 68 not 65 https://toronto.ctvnews.ca/man-dead-following-two-vehicle-collision-in-north-york-1.7064350
+2024_4002193432,Mobility Scooter,N,agent research (medium): Two-vehicle crash; reports say man aged 68 not 65 https://toronto.ctvnews.ca/man-dead-following-two-vehicle-collision-in-north-york-1.7064350
+2024_4002193432,Single Vehicle,N,agent research (medium): Two-vehicle crash; reports say man aged 68 not 65 https://toronto.ctvnews.ca/man-dead-following-two-vehicle-collision-in-north-york-1.7064350
+2024_4002090851,Gender,Female,agent research (high): Pedestrian Julia Cleveland 46 killed in two-vehicle crash https://www.cp24.com/news/2024/09/24/one-pedestrian-dead-another-injured-following-2-vehicle-collision-in-torontos-west-end/
+2024_4002090851,Mobility Scooter,N,agent research (high): Pedestrian Julia Cleveland 46 killed in two-vehicle crash https://www.cp24.com/news/2024/09/24/one-pedestrian-dead-another-injured-following-2-vehicle-collision-in-torontos-west-end/
+2024_4002090851,Single Vehicle,N,agent research (high): Pedestrian Julia Cleveland 46 killed in two-vehicle crash https://www.cp24.com/news/2024/09/24/one-pedestrian-dead-another-injured-following-2-vehicle-collision-in-torontos-west-end/
+2024_4002021930,Gender,Male,agent research (medium): Male pedestrian struck by Mitsubishi; age not stated in snippet https://toronto.ctvnews.ca/pedestrian-dies-week-after-being-hit-by-car-in-scarborough-police-1.7052044
+2024_4002021930,Mobility Scooter,N,agent research (medium): Male pedestrian struck by Mitsubishi; age not stated in snippet https://toronto.ctvnews.ca/pedestrian-dies-week-after-being-hit-by-car-in-scarborough-police-1.7052044
+2024_4002021930,Single Vehicle,N,agent research (medium): Male pedestrian struck by Mitsubishi; age not stated in snippet https://toronto.ctvnews.ca/pedestrian-dies-week-after-being-hit-by-car-in-scarborough-police-1.7052044
+2024_4001974620,Gender,Male,agent research (high): 51-year-old man pedestrian struck by driver at 6:13am https://toronto.ctvnews.ca/investigation-underway-after-pedestrian-struck-killed-in-north-york-police-1.7030323
+2024_4001974620,Mobility Scooter,N,agent research (high): 51-year-old man pedestrian struck by driver at 6:13am https://toronto.ctvnews.ca/investigation-underway-after-pedestrian-struck-killed-in-north-york-police-1.7030323
+2024_4001974620,Single Vehicle,N,agent research (high): 51-year-old man pedestrian struck by driver at 6:13am https://toronto.ctvnews.ca/investigation-underway-after-pedestrian-struck-killed-in-north-york-police-1.7030323
+2024_4001856017,Gender,Female,agent research (high): 26-year-old woman cyclist hit by Jetta; died week later https://toronto.ctvnews.ca/cyclist-dies-in-hospital-a-week-after-being-struck-by-driver-in-etobicoke-1.7021633
+2024_4001856017,Mobility Scooter,N,agent research (high): 26-year-old woman cyclist hit by Jetta; died week later https://toronto.ctvnews.ca/cyclist-dies-in-hospital-a-week-after-being-struck-by-driver-in-etobicoke-1.7021633
+2024_4001856017,Single Vehicle,N,agent research (high): 26-year-old woman cyclist hit by Jetta; died week later https://toronto.ctvnews.ca/cyclist-dies-in-hospital-a-week-after-being-struck-by-driver-in-etobicoke-1.7021633
+2024_4001689430,Gender,Male,agent research (high): 32-year-old motorcyclist collided with turning Honda Civic https://cp24.com/news/motorcyclist-dead-following-collision-in-corso-italia-1.6988366
+2024_4001689430,Mobility Scooter,N,agent research (high): 32-year-old motorcyclist collided with turning Honda Civic https://cp24.com/news/motorcyclist-dead-following-collision-in-corso-italia-1.6988366
+2024_4001689430,Single Vehicle,N,agent research (high): 32-year-old motorcyclist collided with turning Honda Civic https://cp24.com/news/motorcyclist-dead-following-collision-in-corso-italia-1.6988366
+2024_4001619827,Gender,Female,agent research (high): Woman cyclist 24 struck by dump truck on Bloor https://www.cbc.ca/lite/story/1.7274898
+2024_4001619827,Mobility Scooter,N,agent research (high): Woman cyclist 24 struck by dump truck on Bloor https://www.cbc.ca/lite/story/1.7274898
+2024_4001619827,Single Vehicle,N,agent research (high): Woman cyclist 24 struck by dump truck on Bloor https://www.cbc.ca/lite/story/1.7274898
+2024_4001624331,Gender,Male,agent research (medium): Man in 40s; two vehicles; date not stated in snippet https://toronto.ctvnews.ca/scarborough-collision-leaves-motorcyclist-dead-1.6978266
+2024_4001624331,Mobility Scooter,N,agent research (medium): Man in 40s; two vehicles; date not stated in snippet https://toronto.ctvnews.ca/scarborough-collision-leaves-motorcyclist-dead-1.6978266
+2024_4001624331,Single Vehicle,N,agent research (medium): Man in 40s; two vehicles; date not stated in snippet https://toronto.ctvnews.ca/scarborough-collision-leaves-motorcyclist-dead-1.6978266
+2024_4001586268,Gender,Male,agent research (medium): Motorcycle hit tree; reports say age 28 not 27 https://cp24.com/news/2024/07/21/man-dies-after-motorcycle-crashes-into-tree-in-scarborough
+2024_4001586268,Mobility Scooter,N,agent research (medium): Motorcycle hit tree; reports say age 28 not 27 https://cp24.com/news/2024/07/21/man-dies-after-motorcycle-crashes-into-tree-in-scarborough
+2024_4001586268,Single Vehicle,Y,agent research (medium): Motorcycle hit tree; reports say age 28 not 27 https://cp24.com/news/2024/07/21/man-dies-after-motorcycle-crashes-into-tree-in-scarborough
+2024_4001569684,Gender,"NA, Female",agent research (high): Pregnant woman 42 struck by Cadillac; infant died; infant sex not stated https://toronto.ctvnews.ca/baby-dies-after-pregnant-woman-fatally-struck-by-vehicle-in-downtown-toronto-1.6971792
+2024_4001569684,Mobility Scooter,N,agent research (high): Pregnant woman 42 struck by Cadillac; infant died; infant sex not stated https://toronto.ctvnews.ca/baby-dies-after-pregnant-woman-fatally-struck-by-vehicle-in-downtown-toronto-1.6971792
+2024_4001569684,Single Vehicle,N,agent research (high): Pregnant woman 42 struck by Cadillac; infant died; infant sex not stated https://toronto.ctvnews.ca/baby-dies-after-pregnant-woman-fatally-struck-by-vehicle-in-downtown-toronto-1.6971792
+2024_4001478967,Gender,Male,agent research (high): 22-year-old motorcyclist died in crash with SUV https://globalnews.ca/news/10609038/brimley-road-port-royal-trail-scarborough-crash
+2024_4001478967,Mobility Scooter,N,agent research (high): 22-year-old motorcyclist died in crash with SUV https://globalnews.ca/news/10609038/brimley-road-port-royal-trail-scarborough-crash
+2024_4001478967,Single Vehicle,N,agent research (high): 22-year-old motorcyclist died in crash with SUV https://globalnews.ca/news/10609038/brimley-road-port-royal-trail-scarborough-crash
+2024_4001454862,Gender,Female,agent research (medium): Woman killed Audi rear-ended Kia; age not stated https://toronto.ctvnews.ca/police-say-driver-in-fatal-gardiner-hit-and-run-may-have-taken-ride-share-home-1.6950905
+2024_4001454862,Mobility Scooter,N,agent research (medium): Woman killed Audi rear-ended Kia; age not stated https://toronto.ctvnews.ca/police-say-driver-in-fatal-gardiner-hit-and-run-may-have-taken-ride-share-home-1.6950905
+2024_4001454862,Single Vehicle,N,agent research (medium): Woman killed Audi rear-ended Kia; age not stated https://toronto.ctvnews.ca/police-say-driver-in-fatal-gardiner-hit-and-run-may-have-taken-ride-share-home-1.6950905
+2024_4000431448,Gender,Male,agent research (high): 47-year-old cyclist struck by two drivers https://toronto.ctvnews.ca/cyclist-struck-by-2-drivers-in-scarborough-dies-in-hospital-1.6784474
+2024_4000431448,Mobility Scooter,N,agent research (high): 47-year-old cyclist struck by two drivers https://toronto.ctvnews.ca/cyclist-struck-by-2-drivers-in-scarborough-dies-in-hospital-1.6784474
+2024_4000431448,Single Vehicle,N,agent research (high): 47-year-old cyclist struck by two drivers https://toronto.ctvnews.ca/cyclist-struck-by-2-drivers-in-scarborough-dies-in-hospital-1.6784474
+2024_4000307046,Gender,Male,agent research (high): 66-year-old man pedestrian struck by southbound driver https://toronto.ctvnews.ca/pedestrian-struck-by-vehicle-in-scarborough-friday-evening-pronounced-dead-police-1.6763759
+2024_4000307046,Mobility Scooter,N,agent research (high): 66-year-old man pedestrian struck by southbound driver https://toronto.ctvnews.ca/pedestrian-struck-by-vehicle-in-scarborough-friday-evening-pronounced-dead-police-1.6763759
+2024_4000307046,Single Vehicle,N,agent research (high): 66-year-old man pedestrian struck by southbound driver https://toronto.ctvnews.ca/pedestrian-struck-by-vehicle-in-scarborough-friday-evening-pronounced-dead-police-1.6763759
+2024_4000146970,Gender,Male,agent research (high): 18-year-old Jeep driver struck Ford F150 then entered Keating Channel https://toronto.ctvnews.ca/driver-pulled-from-icy-waters-of-toronto-s-keating-channel-dies-in-hospital-police-say-1.6734951
+2024_4000146970,Mobility Scooter,N,agent research (high): 18-year-old Jeep driver struck Ford F150 then entered Keating Channel https://toronto.ctvnews.ca/driver-pulled-from-icy-waters-of-toronto-s-keating-channel-dies-in-hospital-police-say-1.6734951
+2024_4000146970,Single Vehicle,N,agent research (high): 18-year-old Jeep driver struck Ford F150 then entered Keating Channel https://toronto.ctvnews.ca/driver-pulled-from-icy-waters-of-toronto-s-keating-channel-dies-in-hospital-police-say-1.6734951
+2023_3002743496,Gender,Female,agent research (medium): 75-year-old woman hit by box truck at Yonge/Soudan; Tuesday 10:25 https://www.cp24.com/news/elderly-woman-in-hospital-with-life-threatening-injuries-following-midtown-collision-1.6666206
+2023_3002743496,Mobility Scooter,N,agent research (medium): 75-year-old woman hit by box truck at Yonge/Soudan; Tuesday 10:25 https://www.cp24.com/news/elderly-woman-in-hospital-with-life-threatening-injuries-following-midtown-collision-1.6666206
+2023_3002743496,Single Vehicle,N,agent research (medium): 75-year-old woman hit by box truck at Yonge/Soudan; Tuesday 10:25 https://www.cp24.com/news/elderly-woman-in-hospital-with-life-threatening-injuries-following-midtown-collision-1.6666206
+2023_3002626902,Gender,Male,agent research (medium): 53-year-old man struck by turning dump truck; date not shown in snippet https://toronto.ctvnews.ca/man-dies-of-injuries-after-being-struck-by-dump-truck-at-busy-midtown-toronto-intersection-1.6642874
+2023_3002626902,Mobility Scooter,N,agent research (medium): 53-year-old man struck by turning dump truck; date not shown in snippet https://toronto.ctvnews.ca/man-dies-of-injuries-after-being-struck-by-dump-truck-at-busy-midtown-toronto-intersection-1.6642874
+2023_3002626902,Single Vehicle,N,agent research (medium): 53-year-old man struck by turning dump truck; date not shown in snippet https://toronto.ctvnews.ca/man-dies-of-injuries-after-being-struck-by-dump-truck-at-busy-midtown-toronto-intersection-1.6642874
+2023_3002628249,Gender,Male,agent research (medium): Adult male motorcyclist hit by vehicle; age and death not confirmed https://toronto.ctvnews.ca/motorcyclist-rushed-to-the-hospital-following-collision-with-driver-in-scarborough-1.6643335
+2023_3002628249,Mobility Scooter,N,agent research (medium): Adult male motorcyclist hit by vehicle; age and death not confirmed https://toronto.ctvnews.ca/motorcyclist-rushed-to-the-hospital-following-collision-with-driver-in-scarborough-1.6643335
+2023_3002628249,Single Vehicle,N,agent research (medium): Adult male motorcyclist hit by vehicle; age and death not confirmed https://toronto.ctvnews.ca/motorcyclist-rushed-to-the-hospital-following-collision-with-driver-in-scarborough-1.6643335
+2023_3002578946,Gender,Male,agent research (high): Male pedestrian struck by Kia 6:18am Nov 7; age not stated https://globalnews.ca/news/10075636/kipling-avenue-ronson-drive-toronto-pedestrian-collision
+2023_3002578946,Mobility Scooter,N,agent research (high): Male pedestrian struck by Kia 6:18am Nov 7; age not stated https://globalnews.ca/news/10075636/kipling-avenue-ronson-drive-toronto-pedestrian-collision
+2023_3002578946,Single Vehicle,N,agent research (high): Male pedestrian struck by Kia 6:18am Nov 7; age not stated https://globalnews.ca/news/10075636/kipling-avenue-ronson-drive-toronto-pedestrian-collision
+2023_3002403703,Gender,Female,agent research (medium): Woman struck by dump truck; first said mobility scooter then walker; age not given https://globalnews.ca/news/10027460/scooter-dump-truck-crash-davisville-mount-pleasant-toronto
+2023_3002403703,Single Vehicle,N,agent research (medium): Woman struck by dump truck; first said mobility scooter then walker; age not given https://globalnews.ca/news/10027460/scooter-dump-truck-crash-davisville-mount-pleasant-toronto
+2023_3002371012,Gender,Female,agent research (medium): Elderly woman struck by Honda CR-V on Steeles; age not stated https://globalnews.ca/news/10019607/steeles-kennedy-woman-dead-toronto
+2023_3002371012,Mobility Scooter,N,agent research (medium): Elderly woman struck by Honda CR-V on Steeles; age not stated https://globalnews.ca/news/10019607/steeles-kennedy-woman-dead-toronto
+2023_3002371012,Single Vehicle,N,agent research (medium): Elderly woman struck by Honda CR-V on Steeles; age not stated https://globalnews.ca/news/10019607/steeles-kennedy-woman-dead-toronto
+2023_3002326104,Gender,Male,agent research (high): 25-year-old man crossing Burnhamthorpe struck by Honda https://globalnews.ca/news/10009156/west-mall-burnhamthorpe-pedestrian-killed-toronto
+2023_3002326104,Mobility Scooter,N,agent research (high): 25-year-old man crossing Burnhamthorpe struck by Honda https://globalnews.ca/news/10009156/west-mall-burnhamthorpe-pedestrian-killed-toronto
+2023_3002326104,Single Vehicle,N,agent research (high): 25-year-old man crossing Burnhamthorpe struck by Honda https://globalnews.ca/news/10009156/west-mall-burnhamthorpe-pedestrian-killed-toronto
+2023_3002330153,Gender,Female,agent research (high): 21-year-old woman struck midblock by Passat https://globalnews.ca/news/10017020/pedestrian-dies-browns-line-jellicoe-etobicoke
+2023_3002330153,Mobility Scooter,N,agent research (high): 21-year-old woman struck midblock by Passat https://globalnews.ca/news/10017020/pedestrian-dies-browns-line-jellicoe-etobicoke
+2023_3002330153,Single Vehicle,N,agent research (high): 21-year-old woman struck midblock by Passat https://globalnews.ca/news/10017020/pedestrian-dies-browns-line-jellicoe-etobicoke
+2023_3002195156,Gender,Male,agent research (medium): Motorcyclist struck by westbound driver; reported age 35 and seriously hurt https://globalnews.ca/news/9973152/crash-kingston-brimley-scarborough
+2023_3002195156,Mobility Scooter,N,agent research (medium): Motorcyclist struck by westbound driver; reported age 35 and seriously hurt https://globalnews.ca/news/9973152/crash-kingston-brimley-scarborough
+2023_3002195156,Single Vehicle,N,agent research (medium): Motorcyclist struck by westbound driver; reported age 35 and seriously hurt https://globalnews.ca/news/9973152/crash-kingston-brimley-scarborough
+2023_3001816584,Gender,Female,agent research (medium): Woman hit by pickup turning at 6:48pm; age not stated https://globalnews.ca/news/9879104/toronto-pedestrian-struck-vaughan-rd
+2023_3001816584,Mobility Scooter,N,agent research (medium): Woman hit by pickup turning at 6:48pm; age not stated https://globalnews.ca/news/9879104/toronto-pedestrian-struck-vaughan-rd
+2023_3001816584,Single Vehicle,N,agent research (medium): Woman hit by pickup turning at 6:48pm; age not stated https://globalnews.ca/news/9879104/toronto-pedestrian-struck-vaughan-rd
+2023_3001764047,Mobility Scooter,N,agent research (medium): SIU: stolen vehicle single-vehicle crash and fire; gender and age not given https://siu.on.ca/en/directors_report_details.php?drid=2717
+2023_3001764047,Single Vehicle,Y,agent research (medium): SIU: stolen vehicle single-vehicle crash and fire; gender and age not given https://siu.on.ca/en/directors_report_details.php?drid=2717
+2023_3001759851,Mobility Scooter,N,agent research (high): Pedestrian killed 10:20pm Warden/Ellesmere; gender and age not stated https://globalnews.ca/news/9865171/warden-avenue-ellesmere-road-collision-pedestrian-killed/
+2023_3001759851,Single Vehicle,N,agent research (high): Pedestrian killed 10:20pm Warden/Ellesmere; gender and age not stated https://globalnews.ca/news/9865171/warden-avenue-ellesmere-road-collision-pedestrian-killed/
+2023_3001623085,Gender,Female,agent research (high): 72-year-old woman driver crashed BMW into tree Spadina Rd https://globalnews.ca/news/9831502/woman-dead-after-crashing-into-tree-toronto-forrest-hill
+2023_3001623085,Mobility Scooter,N,agent research (high): 72-year-old woman driver crashed BMW into tree Spadina Rd https://globalnews.ca/news/9831502/woman-dead-after-crashing-into-tree-toronto-forrest-hill
+2023_3001623085,Single Vehicle,Y,agent research (high): 72-year-old woman driver crashed BMW into tree Spadina Rd https://globalnews.ca/news/9831502/woman-dead-after-crashing-into-tree-toronto-forrest-hill
+2023_3001611724,Gender,Female,agent research (medium): 69-year-old woman in crosswalk struck by pickup; death not confirmed in snippet https://globalnews.ca/news/9827221/pedestrian-collision-thirtieth-horner-etobicoke
+2023_3001611724,Mobility Scooter,N,agent research (medium): 69-year-old woman in crosswalk struck by pickup; death not confirmed in snippet https://globalnews.ca/news/9827221/pedestrian-collision-thirtieth-horner-etobicoke
+2023_3001611724,Single Vehicle,N,agent research (medium): 69-year-old woman in crosswalk struck by pickup; death not confirmed in snippet https://globalnews.ca/news/9827221/pedestrian-collision-thirtieth-horner-etobicoke
+2023_3001559884,Gender,Female,agent research (high): Girl 6 struck by SUV at Dundas/High Park https://toronto.ctvnews.ca/6-year-old-girl-dies-days-after-being-struck-by-suv-in-toronto-s-junction-neighbourhood-1.6473731
+2023_3001559884,Mobility Scooter,N,agent research (high): Girl 6 struck by SUV at Dundas/High Park https://toronto.ctvnews.ca/6-year-old-girl-dies-days-after-being-struck-by-suv-in-toronto-s-junction-neighbourhood-1.6473731
+2023_3001559884,Single Vehicle,N,agent research (high): Girl 6 struck by SUV at Dundas/High Park https://toronto.ctvnews.ca/6-year-old-girl-dies-days-after-being-struck-by-suv-in-toronto-s-junction-neighbourhood-1.6473731
+2023_3001535064,Mobility Scooter,N,agent research (medium): Pickup hit pedestrian ~12:15am; age/gender not in snippet https://globalnews.ca/news/9808424/morningside-avenue-trail-collision/
+2023_3001535064,Single Vehicle,N,agent research (medium): Pickup hit pedestrian ~12:15am; age/gender not in snippet https://globalnews.ca/news/9808424/morningside-avenue-trail-collision/
+2023_3000188867,Mobility Scooter,N,agent research (medium): Tuesday ~11:58pm pedestrian struck; age/gender not stated https://globalnews.ca/news/9434858/pedestrian-struck-wincott-west-way
+2023_3000188867,Single Vehicle,N,agent research (medium): Tuesday ~11:58pm pedestrian struck; age/gender not stated https://globalnews.ca/news/9434858/pedestrian-struck-wincott-west-way
+2023_3000042197,Gender,Female,agent research (medium): Truck knocked light pole onto woman 71; no vehicle struck her https://narcity.com/toronto/a-71-year-old-woman-died-after-a-light-pole-fell-on-her-toronto-police-need-your-help
+2023_3000042197,Mobility Scooter,N,agent research (medium): Truck knocked light pole onto woman 71; no vehicle struck her https://narcity.com/toronto/a-71-year-old-woman-died-after-a-light-pole-fell-on-her-toronto-police-need-your-help
+2023_3000027148,Gender,Male,agent research (high): Pickup turning right struck man 59; hit-and-run https://globalnews.ca/news/9414427/toronto-hit-and-run-charge-second-street
+2023_3000027148,Mobility Scooter,N,agent research (high): Pickup turning right struck man 59; hit-and-run https://globalnews.ca/news/9414427/toronto-hit-and-run-charge-second-street
+2023_3000027148,Single Vehicle,N,agent research (high): Pickup turning right struck man 59; hit-and-run https://globalnews.ca/news/9414427/toronto-hit-and-run-charge-second-street
+2022_2002424464,Gender,Female,agent research (high): TTC van turning right struck woman 73 in crosswalk https://globalnews.ca/news/9342494/fatal-pedestrian-struck-toronto
+2022_2002424464,Mobility Scooter,N,agent research (high): TTC van turning right struck woman 73 in crosswalk https://globalnews.ca/news/9342494/fatal-pedestrian-struck-toronto
+2022_2002424464,Single Vehicle,N,agent research (high): TTC van turning right struck woman 73 in crosswalk https://globalnews.ca/news/9342494/fatal-pedestrian-struck-toronto
+2022_2002282330,Gender,Male,agent research (high): Jaguar rolled over; 19-year-old ejected; passengers in same vehicle https://toronto.ctvnews.ca/teen-dead-two-others-seriously-injured-after-collision-in-scarborough-1.6164992
+2022_2002282330,Mobility Scooter,N,agent research (high): Jaguar rolled over; 19-year-old ejected; passengers in same vehicle https://toronto.ctvnews.ca/teen-dead-two-others-seriously-injured-after-collision-in-scarborough-1.6164992
+2022_2002282330,Single Vehicle,Y,agent research (high): Jaguar rolled over; 19-year-old ejected; passengers in same vehicle https://toronto.ctvnews.ca/teen-dead-two-others-seriously-injured-after-collision-in-scarborough-1.6164992
+2022_2002286735,Gender,Male,agent research (high): Cyclist 20 killed by turning pickup truck https://toronto.ctvnews.ca/police-investigating-after-20-year-old-cyclist-killed-by-truck-in-toronto-crosswalk-1.6166784
+2022_2002286735,Mobility Scooter,N,agent research (high): Cyclist 20 killed by turning pickup truck https://toronto.ctvnews.ca/police-investigating-after-20-year-old-cyclist-killed-by-truck-in-toronto-crosswalk-1.6166784
+2022_2002286735,Single Vehicle,N,agent research (high): Cyclist 20 killed by turning pickup truck https://toronto.ctvnews.ca/police-investigating-after-20-year-old-cyclist-killed-by-truck-in-toronto-crosswalk-1.6166784
+2022_2002229988,Mobility Scooter,N,agent research (medium): 79-year-old driver rear-ended stopped vehicle on Don Mills; gender not stated https://toronto.ctvnews.ca/79-year-old-driver-dies-following-car-accident-in-east-toronto-1.6157855
+2022_2002229988,Single Vehicle,N,agent research (medium): 79-year-old driver rear-ended stopped vehicle on Don Mills; gender not stated https://toronto.ctvnews.ca/79-year-old-driver-dies-following-car-accident-in-east-toronto-1.6157855
+2022_2002129087,Gender,Male,agent research (high): Motorcyclist 19 collided with another vehicle https://globalnews.ca/news/9243163/toronto-collision-eastpark-boulevard-markham-road
+2022_2002129087,Mobility Scooter,N,agent research (high): Motorcyclist 19 collided with another vehicle https://globalnews.ca/news/9243163/toronto-collision-eastpark-boulevard-markham-road
+2022_2002129087,Single Vehicle,N,agent research (high): Motorcyclist 19 collided with another vehicle https://globalnews.ca/news/9243163/toronto-collision-eastpark-boulevard-markham-road
+2022_2001898372,Gender,Male,agent research (medium): Motorcycle and another vehicle; age not confirmed https://globalnews.ca/news/9167203/motorcycle-crash-skyway-dixon-toronto/
+2022_2001898372,Mobility Scooter,N,agent research (medium): Motorcycle and another vehicle; age not confirmed https://globalnews.ca/news/9167203/motorcycle-crash-skyway-dixon-toronto/
+2022_2001898372,Single Vehicle,N,agent research (medium): Motorcycle and another vehicle; age not confirmed https://globalnews.ca/news/9167203/motorcycle-crash-skyway-dixon-toronto/
+2022_2001712442,Gender,Male,agent research (high): 44-year-old e-bike rider hit by van https://globalnews.ca/news/9105598/toronto-e-bike-collision-death
+2022_2001712442,Mobility Scooter,N,agent research (high): 44-year-old e-bike rider hit by van https://globalnews.ca/news/9105598/toronto-e-bike-collision-death
+2022_2001712442,Single Vehicle,N,agent research (high): 44-year-old e-bike rider hit by van https://globalnews.ca/news/9105598/toronto-e-bike-collision-death
+2022_2001624731,Gender,Male,agent research (high): Echo driver collided with Caravan at Weston/Starview https://globalnews.ca/news/9078595/crash-weston-starview-toronto/
+2022_2001624731,Mobility Scooter,N,agent research (high): Echo driver collided with Caravan at Weston/Starview https://globalnews.ca/news/9078595/crash-weston-starview-toronto/
+2022_2001624731,Single Vehicle,N,agent research (high): Echo driver collided with Caravan at Weston/Starview https://globalnews.ca/news/9078595/crash-weston-starview-toronto/
+2022_2001549410,Gender,Male,agent research (high): Head-on crash Gerry Fitzgerald Dr; Corolla driver 57 died https://globalnews.ca/news/9055330/crash-dufferin-steeles-toronto/amp
+2022_2001549410,Mobility Scooter,N,agent research (high): Head-on crash Gerry Fitzgerald Dr; Corolla driver 57 died https://globalnews.ca/news/9055330/crash-dufferin-steeles-toronto/amp
+2022_2001549410,Single Vehicle,N,agent research (high): Head-on crash Gerry Fitzgerald Dr; Corolla driver 57 died https://globalnews.ca/news/9055330/crash-dufferin-steeles-toronto/amp
+2022_2001527997,Mobility Scooter,N,agent research (medium): Two-car crash Steeles/Bathurst; passenger died; age and gender not released https://globalnews.ca/news/9046850/fatal-crash-bathurst-steeles-toronto
+2022_2001527997,Single Vehicle,N,agent research (medium): Two-car crash Steeles/Bathurst; passenger died; age and gender not released https://globalnews.ca/news/9046850/fatal-crash-bathurst-steeles-toronto
+2022_2001503800,Gender,Female,agent research (high): 86-year-old Corolla passenger; two-vehicle crash https://toronto.ctvnews.ca/elderly-woman-dies-in-hospital-after-collision-in-scarborough-1.6016198
+2022_2001503800,Mobility Scooter,N,agent research (high): 86-year-old Corolla passenger; two-vehicle crash https://toronto.ctvnews.ca/elderly-woman-dies-in-hospital-after-collision-in-scarborough-1.6016198
+2022_2001503800,Single Vehicle,N,agent research (high): 86-year-old Corolla passenger; two-vehicle crash https://toronto.ctvnews.ca/elderly-woman-dies-in-hospital-after-collision-in-scarborough-1.6016198
+2022_2001490698,Gender,Female,agent research (high): 89-year-old pedestrian struck by turning car; died Aug 9 https://globalnews.ca/news/9052024/royal-york-road-stanely-avenue-pedestrian-fatal
+2022_2001490698,Mobility Scooter,N,agent research (high): 89-year-old pedestrian struck by turning car; died Aug 9 https://globalnews.ca/news/9052024/royal-york-road-stanely-avenue-pedestrian-fatal
+2022_2001490698,Single Vehicle,N,agent research (high): 89-year-old pedestrian struck by turning car; died Aug 9 https://globalnews.ca/news/9052024/royal-york-road-stanely-avenue-pedestrian-fatal
+2022_2001464726,Gender,Male,agent research (high): 39-year-old motorcyclist hit turning Sonata at Kennedy/Transway https://globalnews.ca/news/9027823/kennedy-road-eglinton-avenue-toronto-police-motorbike-collision
+2022_2001464726,Mobility Scooter,N,agent research (high): 39-year-old motorcyclist hit turning Sonata at Kennedy/Transway https://globalnews.ca/news/9027823/kennedy-road-eglinton-avenue-toronto-police-motorbike-collision
+2022_2001464726,Single Vehicle,N,agent research (high): 39-year-old motorcyclist hit turning Sonata at Kennedy/Transway https://globalnews.ca/news/9027823/kennedy-road-eglinton-avenue-toronto-police-motorbike-collision
+2022_2001458223,Gender,Male,agent research (high): 22-year-old pedestrian killed in hit-and-run by Navigator https://globalnews.ca/news/9029524/wilson-avenue-clayson-avenue-hit-run-toronto-police/
+2022_2001458223,Mobility Scooter,N,agent research (high): 22-year-old pedestrian killed in hit-and-run by Navigator https://globalnews.ca/news/9029524/wilson-avenue-clayson-avenue-hit-run-toronto-police/
+2022_2001458223,Single Vehicle,N,agent research (high): 22-year-old pedestrian killed in hit-and-run by Navigator https://globalnews.ca/news/9029524/wilson-avenue-clayson-avenue-hit-run-toronto-police/
+2022_2001414066,Gender,Male,agent research (medium): 37-year-old rider hit light pole; no other vehicle mentioned https://globalnews.ca/news/9011844/brimley-road-waterfield-drive-scarborough-toronto-police/
+2022_2001414066,Mobility Scooter,N,agent research (medium): 37-year-old rider hit light pole; no other vehicle mentioned https://globalnews.ca/news/9011844/brimley-road-waterfield-drive-scarborough-toronto-police/
+2022_2001414066,Single Vehicle,Y,agent research (medium): 37-year-old rider hit light pole; no other vehicle mentioned https://globalnews.ca/news/9011844/brimley-road-waterfield-drive-scarborough-toronto-police/
+2022_2001395408,Gender,Male,agent research (high): 38-year-old man struck by vehicles at corner; two-vehicle collision https://globalnews.ca/news/9006962/pedestrian-struck-toronto-warden-avenue-comstock-road
+2022_2001395408,Mobility Scooter,N,agent research (high): 38-year-old man struck by vehicles at corner; two-vehicle collision https://globalnews.ca/news/9006962/pedestrian-struck-toronto-warden-avenue-comstock-road
+2022_2001395408,Single Vehicle,N,agent research (high): 38-year-old man struck by vehicles at corner; two-vehicle collision https://globalnews.ca/news/9006962/pedestrian-struck-toronto-warden-avenue-comstock-road
+2022_2001361814,Gender,Male,agent research (high): Motorcyclist 45 hit guardrail and pole; no other vehicle https://globalnews.ca/news/8996314/queen-street-north-manstor-road-motorcycle-collision
+2022_2001361814,Mobility Scooter,N,agent research (high): Motorcyclist 45 hit guardrail and pole; no other vehicle https://globalnews.ca/news/8996314/queen-street-north-manstor-road-motorcycle-collision
+2022_2001361814,Single Vehicle,Y,agent research (high): Motorcyclist 45 hit guardrail and pole; no other vehicle https://globalnews.ca/news/8996314/queen-street-north-manstor-road-motorcycle-collision
+2022_2001265655,Gender,Male,agent research (medium): Warden/St Clair 3-vehicle crash; man died; age not stated https://globalnews.ca/news/8964899/crash-warden-st-clair-avenue-crash
+2022_2001265655,Mobility Scooter,N,agent research (medium): Warden/St Clair 3-vehicle crash; man died; age not stated https://globalnews.ca/news/8964899/crash-warden-st-clair-avenue-crash
+2022_2001265655,Single Vehicle,N,agent research (medium): Warden/St Clair 3-vehicle crash; man died; age not stated https://globalnews.ca/news/8964899/crash-warden-st-clair-avenue-crash
+2022_2001252821,Gender,Male,agent research (high): Gregory Girgis 26 pedestrian; multi-vehicle impaired crash https://toronto.ctvnews.ca/26-year-old-pedestrian-struck-and-killed-by-alleged-drunk-driver-in-downtown-toronto-identified-1.5971750
+2022_2001252821,Mobility Scooter,N,agent research (high): Gregory Girgis 26 pedestrian; multi-vehicle impaired crash https://toronto.ctvnews.ca/26-year-old-pedestrian-struck-and-killed-by-alleged-drunk-driver-in-downtown-toronto-identified-1.5971750
+2022_2001252821,Single Vehicle,N,agent research (high): Gregory Girgis 26 pedestrian; multi-vehicle impaired crash https://toronto.ctvnews.ca/26-year-old-pedestrian-struck-and-killed-by-alleged-drunk-driver-in-downtown-toronto-identified-1.5971750
+2022_2001202991,Mobility Scooter,N,agent research (medium): Motorcyclist died; another vehicle involved; gender/age not stated https://globalnews.ca/news/8947736/motorcycle-albion-road-westmore-drive-toronto-police/
+2022_2001202991,Single Vehicle,N,agent research (medium): Motorcyclist died; another vehicle involved; gender/age not stated https://globalnews.ca/news/8947736/motorcycle-albion-road-westmore-drive-toronto-police/
+2022_2001175617,Gender,Female,agent research (high): 85-year-old woman struck by street sweeper on Tremont Cres https://globalnews.ca/news/8935846/leslie-street-lawrence-avenue-street-sweeper-collision
+2022_2001175617,Mobility Scooter,N,agent research (high): 85-year-old woman struck by street sweeper on Tremont Cres https://globalnews.ca/news/8935846/leslie-street-lawrence-avenue-street-sweeper-collision
+2022_2001175617,Single Vehicle,N,agent research (high): 85-year-old woman struck by street sweeper on Tremont Cres https://globalnews.ca/news/8935846/leslie-street-lawrence-avenue-street-sweeper-collision
+2022_2001166978,Gender,Male,agent research (high): 32-year-old man pedestrian struck by TTC bus https://globalnews.ca/news/8932899/toronto-pedestrian-ttc-collision-markham-road
+2022_2001166978,Mobility Scooter,N,agent research (high): 32-year-old man pedestrian struck by TTC bus https://globalnews.ca/news/8932899/toronto-pedestrian-ttc-collision-markham-road
+2022_2001166978,Single Vehicle,N,agent research (high): 32-year-old man pedestrian struck by TTC bus https://globalnews.ca/news/8932899/toronto-pedestrian-ttc-collision-markham-road
+2022_2001122186,Gender,Male,agent research (high): Male 38 motorcyclist; Audi turning left collided https://globalnews.ca/news/8917838/motorcycle-collision-sheppard-avenue-west-sentinel-road
+2022_2001122186,Mobility Scooter,N,agent research (high): Male 38 motorcyclist; Audi turning left collided https://globalnews.ca/news/8917838/motorcycle-collision-sheppard-avenue-west-sentinel-road
+2022_2001122186,Single Vehicle,N,agent research (high): Male 38 motorcyclist; Audi turning left collided https://globalnews.ca/news/8917838/motorcycle-collision-sheppard-avenue-west-sentinel-road
+2022_2000963706,Gender,Male,agent research (medium): Man 68 F150 hit garage near Kingswood; date not seen https://globalnews.ca/news/8863147/queen-street-kingswood-road-crash/
+2022_2000963706,Mobility Scooter,N,agent research (medium): Man 68 F150 hit garage near Kingswood; date not seen https://globalnews.ca/news/8863147/queen-street-kingswood-road-crash/
+2022_2000963706,Single Vehicle,Y,agent research (medium): Man 68 F150 hit garage near Kingswood; date not seen https://globalnews.ca/news/8863147/queen-street-kingswood-road-crash/
+2022_2000184133,Gender,Male,agent research (high): 84-year-old man pedestrian struck by Kia leaving driveway https://torontonewswire.com/senior-hit-and-killed-by-car-while-walking-along-the-queensway/
+2022_2000184133,Mobility Scooter,N,agent research (high): 84-year-old man pedestrian struck by Kia leaving driveway https://torontonewswire.com/senior-hit-and-killed-by-car-while-walking-along-the-queensway/
+2022_2000184133,Single Vehicle,N,agent research (high): 84-year-old man pedestrian struck by Kia leaving driveway https://torontonewswire.com/senior-hit-and-killed-by-car-while-walking-along-the-queensway/
+2022_2000145218,Gender,Male,agent research (high): 52-year-old male pedestrian; BMW hit-and-run Weston Rd https://insauga.com/pedestrian-killed-in-suspected-hit-and-run-late-saturday-in-torontos-west-end
+2022_2000145218,Mobility Scooter,N,agent research (high): 52-year-old male pedestrian; BMW hit-and-run Weston Rd https://insauga.com/pedestrian-killed-in-suspected-hit-and-run-late-saturday-in-torontos-west-end
+2022_2000145218,Single Vehicle,N,agent research (high): 52-year-old male pedestrian; BMW hit-and-run Weston Rd https://insauga.com/pedestrian-killed-in-suspected-hit-and-run-late-saturday-in-torontos-west-end
+2022_2000036960,Gender,Male,agent research (high): 78-year-old man pedestrian hit-and-run near Brockley Dr https://globalnews.ca/news/8494702/lawrence-midland-collision-toronto
+2022_2000036960,Mobility Scooter,N,agent research (high): 78-year-old man pedestrian hit-and-run near Brockley Dr https://globalnews.ca/news/8494702/lawrence-midland-collision-toronto
+2022_2000036960,Single Vehicle,N,agent research (high): 78-year-old man pedestrian hit-and-run near Brockley Dr https://globalnews.ca/news/8494702/lawrence-midland-collision-toronto
+2021_1002386733,Gender,Male,agent research (medium): Date/place/time match; age not stated; man struck by vehicle https://globalnews.ca/news/8443351/fatal-collision-pedestrian-struck-toronto
+2021_1002386733,Mobility Scooter,N,agent research (medium): Date/place/time match; age not stated; man struck by vehicle https://globalnews.ca/news/8443351/fatal-collision-pedestrian-struck-toronto
+2021_1002386733,Single Vehicle,N,agent research (medium): Date/place/time match; age not stated; man struck by vehicle https://globalnews.ca/news/8443351/fatal-collision-pedestrian-struck-toronto
+2021_1002221731,Gender,Female,agent research (high): Woman 59 in wheelchair hit by cement truck; wheelchair type unstated https://cplc-51division.blogspot.com/2021/11/fatal-collision-532021-sherbourne.html
+2021_1002221731,Single Vehicle,N,agent research (high): Woman 59 in wheelchair hit by cement truck; wheelchair type unstated https://cplc-51division.blogspot.com/2021/11/fatal-collision-532021-sherbourne.html
+2021_1002190393,Gender,Female,agent research (high): Woman 22 driving Acura hit two poles; passenger injured https://toronto.ctvnews.ca/toronto-crash-leaves-woman-dead-another-seriously-injured-1.5665431
+2021_1002190393,Mobility Scooter,N,agent research (high): Woman 22 driving Acura hit two poles; passenger injured https://toronto.ctvnews.ca/toronto-crash-leaves-woman-dead-another-seriously-injured-1.5665431
+2021_1002190393,Single Vehicle,Y,agent research (high): Woman 22 driving Acura hit two poles; passenger injured https://toronto.ctvnews.ca/toronto-crash-leaves-woman-dead-another-seriously-injured-1.5665431
+2021_1002190676,Gender,Female,agent research (high): Girl 5 passenger; car hit tree on Renforth https://www.cp24.com/news/5-year-old-girl-dies-after-car-crashes-into-tree-in-etobicoke-1.5665448
+2021_1002190676,Mobility Scooter,N,agent research (high): Girl 5 passenger; car hit tree on Renforth https://www.cp24.com/news/5-year-old-girl-dies-after-car-crashes-into-tree-in-etobicoke-1.5665448
+2021_1002190676,Single Vehicle,Y,agent research (high): Girl 5 passenger; car hit tree on Renforth https://www.cp24.com/news/5-year-old-girl-dies-after-car-crashes-into-tree-in-etobicoke-1.5665448
+2021_1002183788,Gender,Male,agent research (medium): Man struck on DVP near Dundas 8:30pm Friday; age not stated https://globalnews.ca/news/8371630/don-valley-pedestrian-struck-fatal
+2021_1002183788,Mobility Scooter,N,agent research (medium): Man struck on DVP near Dundas 8:30pm Friday; age not stated https://globalnews.ca/news/8371630/don-valley-pedestrian-struck-fatal
+2021_1002183788,Single Vehicle,N,agent research (medium): Man struck on DVP near Dundas 8:30pm Friday; age not stated https://globalnews.ca/news/8371630/don-valley-pedestrian-struck-fatal
+2021_1002090164,Gender,Male,agent research (medium): Man struck Kennedy/Lawrence; CTV says 70s; Global says 65; Oct 31 dated https://toronto.ctvnews.ca/man-dies-after-being-struck-by-vehicle-in-scarborough-1.5645593
+2021_1002090164,Mobility Scooter,N,agent research (medium): Man struck Kennedy/Lawrence; CTV says 70s; Global says 65; Oct 31 dated https://toronto.ctvnews.ca/man-dies-after-being-struck-by-vehicle-in-scarborough-1.5645593
+2021_1002090164,Single Vehicle,N,agent research (medium): Man struck Kennedy/Lawrence; CTV says 70s; Global says 65; Oct 31 dated https://toronto.ctvnews.ca/man-dies-after-being-struck-by-vehicle-in-scarborough-1.5645593
+2021_1002009493,Gender,Female,agent research (high): Girl 17 hit by turning vehicle at Danforth/Birchmount https://globalnews.ca/news/8277756/pedestrian-struck-danforth-birchmount-toronto
+2021_1002009493,Mobility Scooter,N,agent research (high): Girl 17 hit by turning vehicle at Danforth/Birchmount https://globalnews.ca/news/8277756/pedestrian-struck-danforth-birchmount-toronto
+2021_1002009493,Single Vehicle,N,agent research (high): Girl 17 hit by turning vehicle at Danforth/Birchmount https://globalnews.ca/news/8277756/pedestrian-struck-danforth-birchmount-toronto
+2021_1001982074,Gender,Male,agent research (high): Man 59 driving CRV hit by van; multi-vehicle https://globalnews.ca/news/8284382/man-charged-burnhamthorpe-shaver-avenue-crash
+2021_1001982074,Mobility Scooter,N,agent research (high): Man 59 driving CRV hit by van; multi-vehicle https://globalnews.ca/news/8284382/man-charged-burnhamthorpe-shaver-avenue-crash
+2021_1001982074,Single Vehicle,N,agent research (high): Man 59 driving CRV hit by van; multi-vehicle https://globalnews.ca/news/8284382/man-charged-burnhamthorpe-shaver-avenue-crash
+2021_1001970214,Gender,Female,agent research (high): Woman 61 pedestrian struck at Don Mills/Donway; driver stayed https://globalnews.ca/news/8264475/don-mills-the-donway-pedestrian-struck
+2021_1001970214,Mobility Scooter,N,agent research (high): Woman 61 pedestrian struck at Don Mills/Donway; driver stayed https://globalnews.ca/news/8264475/don-mills-the-donway-pedestrian-struck
+2021_1001970214,Single Vehicle,N,agent research (high): Woman 61 pedestrian struck at Don Mills/Donway; driver stayed https://globalnews.ca/news/8264475/don-mills-the-donway-pedestrian-struck
+2021_1001961568,Gender,"Female, Male",agent research (high): 69F and 71M died; BMW hit Toyota near High Park https://www.cbc.ca/1.6208720
+2021_1001961568,Mobility Scooter,N,agent research (high): 69F and 71M died; BMW hit Toyota near High Park https://www.cbc.ca/1.6208720
+2021_1001961568,Single Vehicle,N,agent research (high): 69F and 71M died; BMW hit Toyota near High Park https://www.cbc.ca/1.6208720
+2021_1001896382,Gender,Female,agent research (medium): Two-vehicle Gardiner crash; woman age reported 58 or 60s https://globalnews.ca/news/8239558/toronto-police-gardiner-expressway-fatal-collision
+2021_1001896382,Mobility Scooter,N,agent research (medium): Two-vehicle Gardiner crash; woman age reported 58 or 60s https://globalnews.ca/news/8239558/toronto-police-gardiner-expressway-fatal-collision
+2021_1001896382,Single Vehicle,N,agent research (medium): Two-vehicle Gardiner crash; woman age reported 58 or 60s https://globalnews.ca/news/8239558/toronto-police-gardiner-expressway-fatal-collision
+2021_1001888393,Gender,Male,agent research (medium): Man in 40s struck at Midland/Eglinton; exact age not stated https://globalnews.ca/news/8238126/midland-eglinton-pedestrian-struck
+2021_1001888393,Mobility Scooter,N,agent research (medium): Man in 40s struck at Midland/Eglinton; exact age not stated https://globalnews.ca/news/8238126/midland-eglinton-pedestrian-struck
+2021_1001888393,Single Vehicle,N,agent research (medium): Man in 40s struck at Midland/Eglinton; exact age not stated https://globalnews.ca/news/8238126/midland-eglinton-pedestrian-struck
+2021_1001791905,Gender,Male,agent research (medium): Motorcycle vs FedEx van turning left; age 50 vs 49 https://www.cp24.com/news/motorcyclist-killed-in-collision-in-city-s-weston-neighbourhood-1.5590955
+2021_1001791905,Mobility Scooter,N,agent research (medium): Motorcycle vs FedEx van turning left; age 50 vs 49 https://www.cp24.com/news/motorcyclist-killed-in-collision-in-city-s-weston-neighbourhood-1.5590955
+2021_1001791905,Single Vehicle,N,agent research (medium): Motorcycle vs FedEx van turning left; age 50 vs 49 https://www.cp24.com/news/motorcyclist-killed-in-collision-in-city-s-weston-neighbourhood-1.5590955
+2021_1001685952,Gender,Male,agent research (high): 24M motorcyclist collided with police cruiser; SIU case 21-TVD-289 https://globalnews.ca/news/8168022/motorcyclist-dead-university-avenue-college-street-crash
+2021_1001685952,Mobility Scooter,N,agent research (high): 24M motorcyclist collided with police cruiser; SIU case 21-TVD-289 https://globalnews.ca/news/8168022/motorcyclist-dead-university-avenue-college-street-crash
+2021_1001685952,Single Vehicle,N,agent research (high): 24M motorcyclist collided with police cruiser; SIU case 21-TVD-289 https://globalnews.ca/news/8168022/motorcyclist-dead-university-avenue-college-street-crash
+2021_1001633249,Gender,Male,agent research (high): 89M pedestrian hit by pickup turning right https://globalnews.ca/news/8148590/bathurst-street-queens-quay-fatal-collision
+2021_1001633249,Mobility Scooter,N,agent research (high): 89M pedestrian hit by pickup turning right https://globalnews.ca/news/8148590/bathurst-street-queens-quay-fatal-collision
+2021_1001633249,Single Vehicle,N,agent research (high): 89M pedestrian hit by pickup turning right https://globalnews.ca/news/8148590/bathurst-street-queens-quay-fatal-collision
+2021_1001622645,Mobility Scooter,N,agent research (medium): Jeep hit pedestrian 3:30am; victim age and gender not given https://globalnews.ca/news/8142225/pedestrian-struck-killed-york-queens-quay-toronto
+2021_1001622645,Single Vehicle,N,agent research (medium): Jeep hit pedestrian 3:30am; victim age and gender not given https://globalnews.ca/news/8142225/pedestrian-struck-killed-york-queens-quay-toronto
+2021_1001608912,Gender,Female,agent research (medium): Woman aged 86 (vs 87) hit by car mounting curb; scooter not mentioned https://globalnews.ca/news/8136529/pedestrian-dead-don-mills-fairview-mall-toronto-traffic
+2021_1001608912,Mobility Scooter,N,agent research (medium): Woman aged 86 (vs 87) hit by car mounting curb; scooter not mentioned https://globalnews.ca/news/8136529/pedestrian-dead-don-mills-fairview-mall-toronto-traffic
+2021_1001608912,Single Vehicle,N,agent research (medium): Woman aged 86 (vs 87) hit by car mounting curb; scooter not mentioned https://globalnews.ca/news/8136529/pedestrian-dead-don-mills-fairview-mall-toronto-traffic
+2021_1001597350,Gender,Male,agent research (high): 39M motorcyclist hit Toyota turning left into Lotherton https://globalnews.ca/news/8132679/caledonia-road-glengrove-avenue-crash
+2021_1001597350,Mobility Scooter,N,agent research (high): 39M motorcyclist hit Toyota turning left into Lotherton https://globalnews.ca/news/8132679/caledonia-road-glengrove-avenue-crash
+2021_1001597350,Single Vehicle,N,agent research (high): 39M motorcyclist hit Toyota turning left into Lotherton https://globalnews.ca/news/8132679/caledonia-road-glengrove-avenue-crash
+2021_1001585997,Gender,Male,agent research (medium): Man hit by car while lying on road; age not stated https://globalnews.ca/news/8132227/neilson-road-oakmeadow-boulevard-collision
+2021_1001585997,Mobility Scooter,N,agent research (medium): Man hit by car while lying on road; age not stated https://globalnews.ca/news/8132227/neilson-road-oakmeadow-boulevard-collision
+2021_1001585997,Single Vehicle,N,agent research (medium): Man hit by car while lying on road; age not stated https://globalnews.ca/news/8132227/neilson-road-oakmeadow-boulevard-collision
+2021_1001570554,Gender,Male,agent research (high): 18M cyclist killed by cement truck on Avenue Rd https://globalnews.ca/news/8125503/miguel-joshua-escanan-cycling-collision-avenue-bloor-toronto
+2021_1001570554,Mobility Scooter,N,agent research (high): 18M cyclist killed by cement truck on Avenue Rd https://globalnews.ca/news/8125503/miguel-joshua-escanan-cycling-collision-avenue-bloor-toronto
+2021_1001570554,Single Vehicle,N,agent research (high): 18M cyclist killed by cement truck on Avenue Rd https://globalnews.ca/news/8125503/miguel-joshua-escanan-cycling-collision-avenue-bloor-toronto
+2019_9002389784,Gender,Female,agent research (high): Woman in her 70s died; three-vehicle crash at Rexdale/Queens Plate https://globalnews.ca/news/6286445/fatal-crash-queens-plate-rexdale-etobicoke
+2019_9002389784,Mobility Scooter,N,agent research (high): Woman in her 70s died; three-vehicle crash at Rexdale/Queens Plate https://globalnews.ca/news/6286445/fatal-crash-queens-plate-rexdale-etobicoke
+2019_9002389784,Single Vehicle,N,agent research (high): Woman in her 70s died; three-vehicle crash at Rexdale/Queens Plate https://globalnews.ca/news/6286445/fatal-crash-queens-plate-rexdale-etobicoke
+2019_9002294353,Gender,Female,agent research (high): 77-year-old woman pedestrian killed in hit-and-run by SUV https://www.zoomerradio.ca/news/latest-news/2019/11/29/identified-pasquina-lapadula-77-year-old-woman-killed-torontos-latest-hit-run/
+2019_9002294353,Mobility Scooter,N,agent research (high): 77-year-old woman pedestrian killed in hit-and-run by SUV https://www.zoomerradio.ca/news/latest-news/2019/11/29/identified-pasquina-lapadula-77-year-old-woman-killed-torontos-latest-hit-run/
+2019_9002294353,Single Vehicle,N,agent research (high): 77-year-old woman pedestrian killed in hit-and-run by SUV https://www.zoomerradio.ca/news/latest-news/2019/11/29/identified-pasquina-lapadula-77-year-old-woman-killed-torontos-latest-hit-run/
+2019_9002255296,Gender,Male,agent research (high): 91-year-old man struck by Nissan Pathfinder; died days later https://globalnews.ca/news/6224508/toronto-pedestrian-91-dies-collision
+2019_9002255296,Mobility Scooter,N,agent research (high): 91-year-old man struck by Nissan Pathfinder; died days later https://globalnews.ca/news/6224508/toronto-pedestrian-91-dies-collision
+2019_9002255296,Single Vehicle,N,agent research (high): 91-year-old man struck by Nissan Pathfinder; died days later https://globalnews.ca/news/6224508/toronto-pedestrian-91-dies-collision
+2019_9002099223,Single Vehicle,N,agent research (medium): Pedestrian struck on Howden Rd Oct 30 evening; age and gender not stated https://globalnews.ca/news/6105620/pedestrians-struck-toronto
+2019_9002079433,Gender,Male,agent research (high): 74-year-old man hit by right-turning Toyota https://globalnews.ca/news/6090934/pedestrian-hit-don-mills-eglinton-toronto
+2019_9002079433,Mobility Scooter,N,agent research (high): 74-year-old man hit by right-turning Toyota https://globalnews.ca/news/6090934/pedestrian-hit-don-mills-eglinton-toronto
+2019_9002079433,Single Vehicle,N,agent research (high): 74-year-old man hit by right-turning Toyota https://globalnews.ca/news/6090934/pedestrian-hit-don-mills-eglinton-toronto
+2019_9002080634,Gender,Female,agent research (high): 83-year-old woman killed by turning van; second woman injured https://globalnews.ca/news/6091690/pedestrians-women-hit-st-clair-runnymede-toronto/
+2019_9002080634,Mobility Scooter,N,agent research (high): 83-year-old woman killed by turning van; second woman injured https://globalnews.ca/news/6091690/pedestrians-women-hit-st-clair-runnymede-toronto/
+2019_9002080634,Single Vehicle,N,agent research (high): 83-year-old woman killed by turning van; second woman injured https://globalnews.ca/news/6091690/pedestrians-women-hit-st-clair-runnymede-toronto/
+2019_9001878764,Gender,Male,agent research (high): 58-year-old man crossing Kipling struck by northbound BMW https://www.cp24.com/news/58-year-old-man-dead-after-being-struck-by-vehicle-in-etobicoke-1.4616249
+2019_9001878764,Mobility Scooter,N,agent research (high): 58-year-old man crossing Kipling struck by northbound BMW https://www.cp24.com/news/58-year-old-man-dead-after-being-struck-by-vehicle-in-etobicoke-1.4616249
+2019_9001878764,Single Vehicle,N,agent research (high): 58-year-old man crossing Kipling struck by northbound BMW https://www.cp24.com/news/58-year-old-man-dead-after-being-struck-by-vehicle-in-etobicoke-1.4616249
+2019_9001734593,Gender,Female,agent research (high): Evangeline Lauroza 54 struck by cement truck at Yonge/Erskine https://www.cbc.ca/lite/story/1.5277522
+2019_9001734593,Mobility Scooter,N,agent research (high): Evangeline Lauroza 54 struck by cement truck at Yonge/Erskine https://www.cbc.ca/lite/story/1.5277522
+2019_9001734593,Single Vehicle,N,agent research (high): Evangeline Lauroza 54 struck by cement truck at Yonge/Erskine https://www.cbc.ca/lite/story/1.5277522
+2019_9001711653,Gender,Male,agent research (medium): Two-vehicle crash Lawrence/Underhill; age not stated; time 12:20-12:34am https://globalnews.ca/news/5870005/motorcyclist-dead-north-york
+2019_9001711653,Mobility Scooter,N,agent research (medium): Two-vehicle crash Lawrence/Underhill; age not stated; time 12:20-12:34am https://globalnews.ca/news/5870005/motorcyclist-dead-north-york
+2019_9001711653,Single Vehicle,N,agent research (medium): Two-vehicle crash Lawrence/Underhill; age not stated; time 12:20-12:34am https://globalnews.ca/news/5870005/motorcyclist-dead-north-york
+2019_9001704678,Gender,Male,agent research (high): Pedestrian struck by Honda Civic; age 96 per paramedics (later 97) https://www.cbc.ca/1.5295065
+2019_9001704678,Mobility Scooter,N,agent research (high): Pedestrian struck by Honda Civic; age 96 per paramedics (later 97) https://www.cbc.ca/1.5295065
+2019_9001704678,Single Vehicle,N,agent research (high): Pedestrian struck by Honda Civic; age 96 per paramedics (later 97) https://www.cbc.ca/1.5295065
+2019_9001708503,Gender,Female,agent research (medium): 75-year-old woman hit crossing Dixon about 4:20pm; date unverified https://toronto.ctvnews.ca/elderly-woman-dies-in-hospital-after-being-hit-by-car-in-etobicoke-1.4584875
+2019_9001708503,Mobility Scooter,N,agent research (medium): 75-year-old woman hit crossing Dixon about 4:20pm; date unverified https://toronto.ctvnews.ca/elderly-woman-dies-in-hospital-after-being-hit-by-car-in-etobicoke-1.4584875
+2019_9001708503,Single Vehicle,N,agent research (medium): 75-year-old woman hit crossing Dixon about 4:20pm; date unverified https://toronto.ctvnews.ca/elderly-woman-dies-in-hospital-after-being-hit-by-car-in-etobicoke-1.4584875
+2019_9001623743,Gender,Male,agent research (high): 72-year-old man hit by Camry crossing Kingston Rd https://toronto.ctvnews.ca/man-72-fatally-struck-by-car-in-scarborough-1.4564725
+2019_9001623743,Mobility Scooter,N,agent research (high): 72-year-old man hit by Camry crossing Kingston Rd https://toronto.ctvnews.ca/man-72-fatally-struck-by-car-in-scarborough-1.4564725
+2019_9001623743,Single Vehicle,N,agent research (high): 72-year-old man hit by Camry crossing Kingston Rd https://toronto.ctvnews.ca/man-72-fatally-struck-by-car-in-scarborough-1.4564725
+2019_9001591969,Gender,Female,agent research (high): 76-year-old woman hit by truck crossing Midland at Sheppard; hit-and-run https://amp.cbc.ca/lite/story/1.5255971
+2019_9001591969,Mobility Scooter,N,agent research (high): 76-year-old woman hit by truck crossing Midland at Sheppard; hit-and-run https://amp.cbc.ca/lite/story/1.5255971
+2019_9001591969,Single Vehicle,N,agent research (high): 76-year-old woman hit by truck crossing Midland at Sheppard; hit-and-run https://amp.cbc.ca/lite/story/1.5255971
+2019_9001588399,Gender,Male,agent research (medium): Male pedestrian struck at Laureleaf/Steeles 9:12pm; age not stated https://www.cbc.ca/1.5254208
+2019_9001588399,Mobility Scooter,N,agent research (medium): Male pedestrian struck at Laureleaf/Steeles 9:12pm; age not stated https://www.cbc.ca/1.5254208
+2019_9001588399,Single Vehicle,N,agent research (medium): Male pedestrian struck at Laureleaf/Steeles 9:12pm; age not stated https://www.cbc.ca/1.5254208
+2019_9001534741,Gender,Male,agent research (high): Motorcyclist 42 hit by left-turning car at Steeles/McCowan https://www.cp24.com/news/motorcycle-rider-dead-after-scarborough-collision-1.4548226
+2019_9001534741,Mobility Scooter,N,agent research (high): Motorcyclist 42 hit by left-turning car at Steeles/McCowan https://www.cp24.com/news/motorcycle-rider-dead-after-scarborough-collision-1.4548226
+2019_9001534741,Single Vehicle,N,agent research (high): Motorcyclist 42 hit by left-turning car at Steeles/McCowan https://www.cp24.com/news/motorcycle-rider-dead-after-scarborough-collision-1.4548226
+2019_9001504654,Mobility Scooter,N,agent research (medium): Pedestrian struck Finch/Doris ~10am; age and gender not stated https://globalnews.ca/news/5746270/pedestrian-fatal-struck-north-york-finch-ave
+2019_9001504654,Single Vehicle,N,agent research (medium): Pedestrian struck Finch/Doris ~10am; age and gender not stated https://globalnews.ca/news/5746270/pedestrian-fatal-struck-north-york-finch-ave
+2019_9000047172,Gender,Female,agent research (medium): Date/location match; age not stated in story. https://www.cp24.com/news/female-struck-by-vehicle-in-east-york-dies-in-hospital-1.4257658
+2019_9000047172,Mobility Scooter,N,agent research (medium): Date/location match; age not stated in story. https://www.cp24.com/news/female-struck-by-vehicle-in-east-york-dies-in-hospital-1.4257658
+2019_9000047172,Single Vehicle,N,agent research (medium): Date/location match; age not stated in story. https://www.cp24.com/news/female-struck-by-vehicle-in-east-york-dies-in-hospital-1.4257658
+2019_9000040914,Gender,Male,agent research (medium): Man 60 on personal mobility device hit by turning Mazda; device type unspecified. https://toronto.ctvnews.ca/man-60-succumbs-to-injuries-after-being-struck-by-vehicle-in-parkdale-1.4248644
+2019_9000040914,Single Vehicle,N,agent research (medium): Man 60 on personal mobility device hit by turning Mazda; device type unspecified. https://toronto.ctvnews.ca/man-60-succumbs-to-injuries-after-being-struck-by-vehicle-in-parkdale-1.4248644
+2018_8002249590,Gender,Female,agent research (medium): Female pedestrian struck by vehicle at Wayside/Finch 6:30pm; age not stated. https://globalnews.ca/news/4742855/pedestrian-struck-wayside-finch-toronto
+2018_8002249590,Mobility Scooter,N,agent research (medium): Female pedestrian struck by vehicle at Wayside/Finch 6:30pm; age not stated. https://globalnews.ca/news/4742855/pedestrian-struck-wayside-finch-toronto
+2018_8002249590,Single Vehicle,N,agent research (medium): Female pedestrian struck by vehicle at Wayside/Finch 6:30pm; age not stated. https://globalnews.ca/news/4742855/pedestrian-struck-wayside-finch-toronto
+2018_8002229899,Gender,Male,agent research (medium): Man pedestrian killed at Midland/Dorcot; reported in 60s vs 57. https://globalnews.ca/news/4729897/pedestrians-struck-killed-toronto-mississauga
+2018_8002229899,Mobility Scooter,N,agent research (medium): Man pedestrian killed at Midland/Dorcot; reported in 60s vs 57. https://globalnews.ca/news/4729897/pedestrians-struck-killed-toronto-mississauga
+2018_8002229899,Single Vehicle,N,agent research (medium): Man pedestrian killed at Midland/Dorcot; reported in 60s vs 57. https://globalnews.ca/news/4729897/pedestrians-struck-killed-toronto-mississauga
+2018_8002171142,Gender,Male,agent research (high): 80-year-old man crossing hit by Buick; matches date/time. https://globalnews.ca/news/4724249/elder-pedestrian-struck-east-end
+2018_8002171142,Mobility Scooter,N,agent research (high): 80-year-old man crossing hit by Buick; matches date/time. https://globalnews.ca/news/4724249/elder-pedestrian-struck-east-end
+2018_8002171142,Single Vehicle,N,agent research (high): 80-year-old man crossing hit by Buick; matches date/time. https://globalnews.ca/news/4724249/elder-pedestrian-struck-east-end
+2018_8002088211,Gender,Female,agent research (medium): Female pedestrian hit by SUV Monday evening; age not stated. https://globalnews.ca/news/4656951/pedestrian-dead-ellesmere-neilson-scarborough/
+2018_8002088211,Mobility Scooter,N,agent research (medium): Female pedestrian hit by SUV Monday evening; age not stated. https://globalnews.ca/news/4656951/pedestrian-dead-ellesmere-neilson-scarborough/
+2018_8002088211,Single Vehicle,N,agent research (medium): Female pedestrian hit by SUV Monday evening; age not stated. https://globalnews.ca/news/4656951/pedestrian-dead-ellesmere-neilson-scarborough/
+2018_8002065935,Gender,Female,agent research (high): 59-year-old woman killed by SUV mounting sidewalk; second pedestrian injured. https://dailyhive.com/toronto/pedestrian-killed-car-scarborough-november-2018
+2018_8002065935,Mobility Scooter,N,agent research (high): 59-year-old woman killed by SUV mounting sidewalk; second pedestrian injured. https://dailyhive.com/toronto/pedestrian-killed-car-scarborough-november-2018
+2018_8002065935,Single Vehicle,N,agent research (high): 59-year-old woman killed by SUV mounting sidewalk; second pedestrian injured. https://dailyhive.com/toronto/pedestrian-killed-car-scarborough-november-2018
+2018_8001923925,Gender,Male,agent research (medium): Man on scooter hit by BMW; story says age 90 not 96; mobility unspecified. https://globalnews.ca/news/4612124/pedestrian-fatal-collision-ossington-northumberland-toronto/
+2018_8001923925,Single Vehicle,N,agent research (medium): Man on scooter hit by BMW; story says age 90 not 96; mobility unspecified. https://globalnews.ca/news/4612124/pedestrian-fatal-collision-ossington-northumberland-toronto/
+2018_8001860748,Gender,Male,agent research (medium): Man 61 pinned under streetcar Queen E/Broadview; police said pedestrian not cyclist https://globalnews.ca/news/4528142/pedestrian-fatal-streetcar-toronto/
+2018_8001860748,Mobility Scooter,N,agent research (medium): Man 61 pinned under streetcar Queen E/Broadview; police said pedestrian not cyclist https://globalnews.ca/news/4528142/pedestrian-fatal-streetcar-toronto/
+2018_8001860748,Single Vehicle,N,agent research (medium): Man 61 pinned under streetcar Queen E/Broadview; police said pedestrian not cyclist https://globalnews.ca/news/4528142/pedestrian-fatal-streetcar-toronto/
+2018_8001843657,Gender,Male,agent research (medium): Motorcyclist and car collided Scarlett Rd; age only 'in 40s' https://toronto.ctvnews.ca/motorcycle-rider-pronounced-dead-after-etobicoke-collision-police-1.4123672
+2018_8001843657,Mobility Scooter,N,agent research (medium): Motorcyclist and car collided Scarlett Rd; age only 'in 40s' https://toronto.ctvnews.ca/motorcycle-rider-pronounced-dead-after-etobicoke-collision-police-1.4123672
+2018_8001843657,Single Vehicle,N,agent research (medium): Motorcyclist and car collided Scarlett Rd; age only 'in 40s' https://toronto.ctvnews.ca/motorcycle-rider-pronounced-dead-after-etobicoke-collision-police-1.4123672
+2018_8001473575,Gender,Male,agent research (high): Motorcyclist 71 struck by truck at Bellamy/Brimorton; driver fled https://globalnews.ca/news/4382416/bellamy-brimorton-fatal-hit-and-run-scarborough/
+2018_8001473575,Mobility Scooter,N,agent research (high): Motorcyclist 71 struck by truck at Bellamy/Brimorton; driver fled https://globalnews.ca/news/4382416/bellamy-brimorton-fatal-hit-and-run-scarborough/
+2018_8001473575,Single Vehicle,N,agent research (high): Motorcyclist 71 struck by truck at Bellamy/Brimorton; driver fled https://globalnews.ca/news/4382416/bellamy-brimorton-fatal-hit-and-run-scarborough/
+2018_8000877104,Gender,Male,agent research (high): Cyclist 36 struck at Colborne Lodge; died June 7 https://amp.cbc.ca/news/canada/toronto/female-cyclist-hit-by-truck-1.4702602
+2018_8000877104,Mobility Scooter,N,agent research (high): Cyclist 36 struck at Colborne Lodge; died June 7 https://amp.cbc.ca/news/canada/toronto/female-cyclist-hit-by-truck-1.4702602
+2018_8000877104,Single Vehicle,N,agent research (high): Cyclist 36 struck at Colborne Lodge; died June 7 https://amp.cbc.ca/news/canada/toronto/female-cyclist-hit-by-truck-1.4702602
+2018_8000560882,Gender,Male,agent research (medium): Motorcycle head-on with SUV; age not stated https://globalnews.ca/news/4111882/mount-pleasant-carstowe-crash-toronto
+2018_8000560882,Mobility Scooter,N,agent research (medium): Motorcycle head-on with SUV; age not stated https://globalnews.ca/news/4111882/mount-pleasant-carstowe-crash-toronto
+2018_8000560882,Single Vehicle,N,agent research (medium): Motorcycle head-on with SUV; age not stated https://globalnews.ca/news/4111882/mount-pleasant-carstowe-crash-toronto
+2018_8000392366,Gender,Male,agent research (medium): Male pedestrian struck Daphne/Greencedar Friday 7pm; age not stated https://globalnews.ca/news/4060444/pedestrian-fatally-struck-scarborough
+2018_8000392366,Mobility Scooter,N,agent research (medium): Male pedestrian struck Daphne/Greencedar Friday 7pm; age not stated https://globalnews.ca/news/4060444/pedestrian-fatally-struck-scarborough
+2018_8000392366,Single Vehicle,N,agent research (medium): Male pedestrian struck Daphne/Greencedar Friday 7pm; age not stated https://globalnews.ca/news/4060444/pedestrian-fatally-struck-scarborough
+2018_8000370625,Gender,Male,agent research (high): Boy 11 (Duncan Xu) struck on Canongate Trail 3:30pm https://globalnews.ca/news/4051442/child-pedestrian-struck-scarborough/
+2018_8000370625,Mobility Scooter,N,agent research (high): Boy 11 (Duncan Xu) struck on Canongate Trail 3:30pm https://globalnews.ca/news/4051442/child-pedestrian-struck-scarborough/
+2018_8000370625,Single Vehicle,N,agent research (high): Boy 11 (Duncan Xu) struck on Canongate Trail 3:30pm https://globalnews.ca/news/4051442/child-pedestrian-struck-scarborough/
+2018_8000090859,Gender,Female,agent research (high): Girl pinned by rolling unoccupied vehicle near school https://globalnews.ca/news/3966325/ianhall-road-collision-toronto
+2018_8000090859,Mobility Scooter,N,agent research (high): Girl pinned by rolling unoccupied vehicle near school https://globalnews.ca/news/3966325/ianhall-road-collision-toronto
+2018_8000090859,Single Vehicle,N,agent research (high): Girl pinned by rolling unoccupied vehicle near school https://globalnews.ca/news/3966325/ianhall-road-collision-toronto
+2018_8000053420,Gender,Female,"agent research (medium): 74-year-old woman hit by Canada Post truck, Eglinton E west of Rosemount; date inferred https://amp.cbc.ca/lite/story/1.4480141"
+2018_8000053420,Mobility Scooter,N,"agent research (medium): 74-year-old woman hit by Canada Post truck, Eglinton E west of Rosemount; date inferred https://amp.cbc.ca/lite/story/1.4480141"
+2018_8000053420,Single Vehicle,N,"agent research (medium): 74-year-old woman hit by Canada Post truck, Eglinton E west of Rosemount; date inferred https://amp.cbc.ca/lite/story/1.4480141"
+2018_8000040229,Gender,Female,agent research (high): Head-on two-vehicle crash; impaired driver charged https://globalnews.ca/news/3951585/driver-charged-impaired-driving-fatal
+2018_8000040229,Mobility Scooter,N,agent research (high): Head-on two-vehicle crash; impaired driver charged https://globalnews.ca/news/3951585/driver-charged-impaired-driving-fatal
+2018_8000040229,Single Vehicle,N,agent research (high): Head-on two-vehicle crash; impaired driver charged https://globalnews.ca/news/3951585/driver-charged-impaired-driving-fatal
+2018_8000041197,Gender,Female,agent research (high): TPS fatal collision; woman 21 crossing; Chevrolet Uplander https://ca.marketscreener.com/news/latest/Toronto-Police-Service-Fatal-Collision-4-2018-Steeles-Avenue-East-East-Of-Eastvale-Drive-25775478
+2018_8000041197,Mobility Scooter,N,agent research (high): TPS fatal collision; woman 21 crossing; Chevrolet Uplander https://ca.marketscreener.com/news/latest/Toronto-Police-Service-Fatal-Collision-4-2018-Steeles-Avenue-East-East-Of-Eastvale-Drive-25775478
+2018_8000041197,Single Vehicle,N,agent research (high): TPS fatal collision; woman 21 crossing; Chevrolet Uplander https://ca.marketscreener.com/news/latest/Toronto-Police-Service-Fatal-Collision-4-2018-Steeles-Avenue-East-East-Of-Eastvale-Drive-25775478
+2017_7003241293,Gender,Female,agent research (high): Woman 40 killed in hit-and-run at Kingston/Warden https://www.cbc.ca/1.4462455
+2017_7003241293,Mobility Scooter,N,agent research (high): Woman 40 killed in hit-and-run at Kingston/Warden https://www.cbc.ca/1.4462455
+2017_7003241293,Single Vehicle,N,agent research (high): Woman 40 killed in hit-and-run at Kingston/Warden https://www.cbc.ca/1.4462455
+2017_7003233329,Gender,Male,agent research (medium): Cyclist fell and contacted truck; date and age not shown https://www.cp24.com/news/cyclist-struck-by-vehicle-in-little-italy-dies-in-hospital-1.3729720
+2017_7003233329,Mobility Scooter,N,agent research (medium): Cyclist fell and contacted truck; date and age not shown https://www.cp24.com/news/cyclist-struck-by-vehicle-in-little-italy-dies-in-hospital-1.3729720
+2017_7003233329,Single Vehicle,N,agent research (medium): Cyclist fell and contacted truck; date and age not shown https://www.cp24.com/news/cyclist-struck-by-vehicle-in-little-italy-dies-in-hospital-1.3729720
+2017_7001671435,Gender,Male,agent research (medium): Three-vehicle crash Steeles/Hwy 27; man in 50s; exact age unconfirmed https://globalnews.ca/news/3746314/fatal-crash-north-etobicoke
+2017_7001671435,Mobility Scooter,N,agent research (medium): Three-vehicle crash Steeles/Hwy 27; man in 50s; exact age unconfirmed https://globalnews.ca/news/3746314/fatal-crash-north-etobicoke
+2017_7001671435,Single Vehicle,N,agent research (medium): Three-vehicle crash Steeles/Hwy 27; man in 50s; exact age unconfirmed https://globalnews.ca/news/3746314/fatal-crash-north-etobicoke
+2017_7001609405,Gender,Female,agent research (medium): Woman 73 struck Tuesday 6:30pm near Bathurst Manor; year unconfirmed https://globalnews.ca/news/3720412/woman-dies-struck-by-vehicle-north-end/amp/
+2017_7001609405,Mobility Scooter,N,agent research (medium): Woman 73 struck Tuesday 6:30pm near Bathurst Manor; year unconfirmed https://globalnews.ca/news/3720412/woman-dies-struck-by-vehicle-north-end/amp/
+2017_7001609405,Single Vehicle,N,agent research (medium): Woman 73 struck Tuesday 6:30pm near Bathurst Manor; year unconfirmed https://globalnews.ca/news/3720412/woman-dies-struck-by-vehicle-north-end/amp/
+2020_0001343123,Gender,Male,agent research (medium): Date/place/time match; victim age not stated; two-vehicle crash https://globalnews.ca/news/7195322/scarborough-crash-1-dead-police
+2020_0001343123,Mobility Scooter,N,agent research (medium): Date/place/time match; victim age not stated; two-vehicle crash https://globalnews.ca/news/7195322/scarborough-crash-1-dead-police
+2020_0001343123,Single Vehicle,N,agent research (medium): Date/place/time match; victim age not stated; two-vehicle crash https://globalnews.ca/news/7195322/scarborough-crash-1-dead-police
+2020_0001045060,Gender,Female,agent research (high): 17-year-old girl struck by SUV; hit and run https://globalnews.ca/news/7036532/hit-and-run-keele-calvington-north-york
+2020_0001045060,Mobility Scooter,N,agent research (high): 17-year-old girl struck by SUV; hit and run https://globalnews.ca/news/7036532/hit-and-run-keele-calvington-north-york
+2020_0001045060,Single Vehicle,N,agent research (high): 17-year-old girl struck by SUV; hit and run https://globalnews.ca/news/7036532/hit-and-run-keele-calvington-north-york
+2020_0001010606,Gender,Male,agent research (high): Motorcycle collided with Toyota; Glencairn vs Glengrove street name discrepancy https://globalnews.ca/news/7014451/motorcycle-crash-bathurst-glencairn-toronto
+2020_0001010606,Mobility Scooter,N,agent research (high): Motorcycle collided with Toyota; Glencairn vs Glengrove street name discrepancy https://globalnews.ca/news/7014451/motorcycle-crash-bathurst-glencairn-toronto
+2020_0001010606,Single Vehicle,N,agent research (high): Motorcycle collided with Toyota; Glencairn vs Glengrove street name discrepancy https://globalnews.ca/news/7014451/motorcycle-crash-bathurst-glencairn-toronto
+2020_0000923881,Gender,Male,agent research (high): Two Hondas collided; man 59 died later in hospital https://www.cp24.com/news/man-dies-in-hospital-weeks-after-scarborough-collision-1.4969303
+2020_0000923881,Mobility Scooter,N,agent research (high): Two Hondas collided; man 59 died later in hospital https://www.cp24.com/news/man-dies-in-hospital-weeks-after-scarborough-collision-1.4969303
+2020_0000923881,Single Vehicle,N,agent research (high): Two Hondas collided; man 59 died later in hospital https://www.cp24.com/news/man-dies-in-hospital-weeks-after-scarborough-collision-1.4969303
+2020_0000927087,Gender,Male,agent research (high): Harley rider lost control and hit pole; year inferred from weekday https://globalnews.ca/news/6962457/motorcycle-crash-burnhamthorpe-toronto/
+2020_0000927087,Mobility Scooter,N,agent research (high): Harley rider lost control and hit pole; year inferred from weekday https://globalnews.ca/news/6962457/motorcycle-crash-burnhamthorpe-toronto/
+2020_0000927087,Single Vehicle,Y,agent research (high): Harley rider lost control and hit pole; year inferred from weekday https://globalnews.ca/news/6962457/motorcycle-crash-burnhamthorpe-toronto/
+2020_0000886175,Gender,Male,agent research (medium): Man died; age and other vehicles not stated https://www.ctvnews.ca/toronto/article/man-dies-after-malvern-motorcycle-collision
+2020_0000886175,Mobility Scooter,N,agent research (medium): Man died; age and other vehicles not stated https://www.ctvnews.ca/toronto/article/man-dies-after-malvern-motorcycle-collision
+2020_0000656670,Gender,Male,agent research (high): Driver 28 u-turned; struck by two vehicles; multi-vehicle https://globalnews.ca/news/6778501/west-end-toronto-fatal-crash/
+2020_0000656670,Mobility Scooter,N,agent research (high): Driver 28 u-turned; struck by two vehicles; multi-vehicle https://globalnews.ca/news/6778501/west-end-toronto-fatal-crash/
+2020_0000656670,Single Vehicle,N,agent research (high): Driver 28 u-turned; struck by two vehicles; multi-vehicle https://globalnews.ca/news/6778501/west-end-toronto-fatal-crash/
+2020_0000385373,Gender,Female,agent research (medium): 79-year-old woman hit by turning driver; reported time 5:10pm vs 16:55 https://dailyhive.com/toronto/car-kills-pedestrian-scarborough-toronto
+2020_0000385373,Mobility Scooter,N,agent research (medium): 79-year-old woman hit by turning driver; reported time 5:10pm vs 16:55 https://dailyhive.com/toronto/car-kills-pedestrian-scarborough-toronto
+2020_0000385373,Single Vehicle,N,agent research (medium): 79-year-old woman hit by turning driver; reported time 5:10pm vs 16:55 https://dailyhive.com/toronto/car-kills-pedestrian-scarborough-toronto
+2020_0000202070,Gender,Male,agent research (high): Man believed 63 struck by vehicle; driver stayed https://globalnews.ca/news/6480196/pedestrian-struck-lawrence-avenue-east/
+2020_0000202070,Mobility Scooter,N,agent research (high): Man believed 63 struck by vehicle; driver stayed https://globalnews.ca/news/6480196/pedestrian-struck-lawrence-avenue-east/
+2020_0000202070,Single Vehicle,N,agent research (high): Man believed 63 struck by vehicle; driver stayed https://globalnews.ca/news/6480196/pedestrian-struck-lawrence-avenue-east/
+2020_0000188526,Gender,Male,agent research (medium): 76-year-old man struck crossing Dundas near Scarlett; hospital death https://globalnews.ca/news/6472242/pedestrians-hit-toronto
+2020_0000188526,Mobility Scooter,N,agent research (medium): 76-year-old man struck crossing Dundas near Scarlett; hospital death https://globalnews.ca/news/6472242/pedestrians-hit-toronto
+2020_0000188526,Single Vehicle,N,agent research (medium): 76-year-old man struck crossing Dundas near Scarlett; hospital death https://globalnews.ca/news/6472242/pedestrians-hit-toronto
+2020_0000139578,Gender,Female,agent research (high): Woman 26 struck by tractor-trailer turning right https://globalnews.ca/news/6440586/pedestrian-struck-alness-steeles-toronto
+2020_0000139578,Mobility Scooter,N,agent research (high): Woman 26 struck by tractor-trailer turning right https://globalnews.ca/news/6440586/pedestrian-struck-alness-steeles-toronto
+2020_0000139578,Single Vehicle,N,agent research (high): Woman 26 struck by tractor-trailer turning right https://globalnews.ca/news/6440586/pedestrian-struck-alness-steeles-toronto
+2020_0000026294,Gender,Male,agent research (high): 65-year-old man; hit-and-run driver fled; first pedestrian death 2020 https://globalnews.ca/news/6368492/fatal-hit-and-run-downtown-toronto
+2020_0000026294,Mobility Scooter,N,agent research (high): 65-year-old man; hit-and-run driver fled; first pedestrian death 2020 https://globalnews.ca/news/6368492/fatal-hit-and-run-downtown-toronto
+2020_0000026294,Single Vehicle,N,agent research (high): 65-year-old man; hit-and-run driver fled; first pedestrian death 2020 https://globalnews.ca/news/6368492/fatal-hit-and-run-downtown-toronto
+2019_9002413050,Gender,Male,agent research (high): 78-year-old man hit crossing midblock by Audi https://globalnews.ca/news/6298670/pedestrian-dead-lawrence-avenue-east-scarborough/
+2019_9002413050,Mobility Scooter,N,agent research (high): 78-year-old man hit crossing midblock by Audi https://globalnews.ca/news/6298670/pedestrian-dead-lawrence-avenue-east-scarborough/
+2019_9002413050,Single Vehicle,N,agent research (high): 78-year-old man hit crossing midblock by Audi https://globalnews.ca/news/6298670/pedestrian-dead-lawrence-avenue-east-scarborough/
+2019_9000115545,Gender,Male,agent research (high): 20-year-old male driver hit railway bridge support; died Jan 21 https://globalnews.ca/news/4873968/fatal-crash-toronto-laird-millwood
+2019_9000115545,Mobility Scooter,N,agent research (high): 20-year-old male driver hit railway bridge support; died Jan 21 https://globalnews.ca/news/4873968/fatal-crash-toronto-laird-millwood
+2019_9000115545,Single Vehicle,Y,agent research (high): 20-year-old male driver hit railway bridge support; died Jan 21 https://globalnews.ca/news/4873968/fatal-crash-toronto-laird-millwood
+2019_9000107139,Gender,Male,agent research (high): Man in 60s struck by garbage truck at Bathurst/Lennox https://globalnews.ca/news/4861601/fail-to-remain-bathurst-lennox-toronto/
+2019_9000107139,Mobility Scooter,N,agent research (high): Man in 60s struck by garbage truck at Bathurst/Lennox https://globalnews.ca/news/4861601/fail-to-remain-bathurst-lennox-toronto/
+2019_9000107139,Single Vehicle,N,agent research (high): Man in 60s struck by garbage truck at Bathurst/Lennox https://globalnews.ca/news/4861601/fail-to-remain-bathurst-lennox-toronto/
+2019_9000097480,Gender,Male,agent research (high): 40-year-old pedestrian struck by dump truck Lawrence/Allen https://www.cp24.com/news/man-40-dies-after-being-hit-by-dump-truck-in-lawrence-heights-1.4256238
+2019_9000097480,Mobility Scooter,N,agent research (high): 40-year-old pedestrian struck by dump truck Lawrence/Allen https://www.cp24.com/news/man-40-dies-after-being-hit-by-dump-truck-in-lawrence-heights-1.4256238
+2019_9000097480,Single Vehicle,N,agent research (high): 40-year-old pedestrian struck by dump truck Lawrence/Allen https://www.cp24.com/news/man-40-dies-after-being-hit-by-dump-truck-in-lawrence-heights-1.4256238
+2017_7001470435,Gender,Female,agent research (high): 45-year-old woman struck by SUV Aug 15; died Aug 17 https://www.newstalk1010.com/news/update-police-search-for-vehicle-after-fatal-hit-and-run-on-dundas-near-sherbourne-1.3206073.html
+2017_7001470435,Mobility Scooter,N,agent research (high): 45-year-old woman struck by SUV Aug 15; died Aug 17 https://www.newstalk1010.com/news/update-police-search-for-vehicle-after-fatal-hit-and-run-on-dundas-near-sherbourne-1.3206073.html
+2017_7001470435,Single Vehicle,N,agent research (high): 45-year-old woman struck by SUV Aug 15; died Aug 17 https://www.newstalk1010.com/news/update-police-search-for-vehicle-after-fatal-hit-and-run-on-dundas-near-sherbourne-1.3206073.html
+2017_7001372973,Gender,Male,agent research (high): Car mounted sidewalk at Dundas/Sherbourne; struck two pedestrians https://globalnews.ca/news/3638545/toronto-driver-charged-pedestrian-death-cabbagetown
+2017_7001372973,Mobility Scooter,N,agent research (high): Car mounted sidewalk at Dundas/Sherbourne; struck two pedestrians https://globalnews.ca/news/3638545/toronto-driver-charged-pedestrian-death-cabbagetown
+2017_7001372973,Single Vehicle,N,agent research (high): Car mounted sidewalk at Dundas/Sherbourne; struck two pedestrians https://globalnews.ca/news/3638545/toronto-driver-charged-pedestrian-death-cabbagetown
+2017_7001319124,Gender,Male,agent research (high): Honda Civic struck 83-year-old man; 11 p.m. Saturday https://toronto.ctvnews.ca/elderly-man-dead-after-being-struck-by-vehicle-in-scarborough-1.3518002
+2017_7001319124,Mobility Scooter,N,agent research (high): Honda Civic struck 83-year-old man; 11 p.m. Saturday https://toronto.ctvnews.ca/elderly-man-dead-after-being-struck-by-vehicle-in-scarborough-1.3518002
+2017_7001319124,Single Vehicle,N,agent research (high): Honda Civic struck 83-year-old man; 11 p.m. Saturday https://toronto.ctvnews.ca/elderly-man-dead-after-being-struck-by-vehicle-in-scarborough-1.3518002
+2017_7001289449,Gender,Male,agent research (high): Motorcyclist 70 hit by dump truck at Bloor/Jane https://globalnews.ca/news/3607914/motorcyclist-70-dies-following-collision-with-dump-truck-in-torontos-west-end
+2017_7001289449,Mobility Scooter,N,agent research (high): Motorcyclist 70 hit by dump truck at Bloor/Jane https://globalnews.ca/news/3607914/motorcyclist-70-dies-following-collision-with-dump-truck-in-torontos-west-end
+2017_7001289449,Single Vehicle,N,agent research (high): Motorcyclist 70 hit by dump truck at Bloor/Jane https://globalnews.ca/news/3607914/motorcyclist-70-dies-following-collision-with-dump-truck-in-torontos-west-end
+2017_7001169974,Gender,Male,agent research (medium): Cyclist struck by van near Alliance/Jane June 30; died July 2 https://toronto.ctvnews.ca/driver-charged-in-crash-that-killed-70-year-old-cyclist-1.3499640
+2017_7001169974,Mobility Scooter,N,agent research (medium): Cyclist struck by van near Alliance/Jane June 30; died July 2 https://toronto.ctvnews.ca/driver-charged-in-crash-that-killed-70-year-old-cyclist-1.3499640
+2017_7001169974,Single Vehicle,N,agent research (medium): Cyclist struck by van near Alliance/Jane June 30; died July 2 https://toronto.ctvnews.ca/driver-charged-in-crash-that-killed-70-year-old-cyclist-1.3499640
+2017_7000983227,Gender,Female,agent research (high): Pedestrian 70 hit by left-turning Camry at Kingston/Ridgemoor https://toronto.ctvnews.ca/man-facing-charges-after-scarborough-collision-left-one-dead-1.3541981
+2017_7000983227,Mobility Scooter,N,agent research (high): Pedestrian 70 hit by left-turning Camry at Kingston/Ridgemoor https://toronto.ctvnews.ca/man-facing-charges-after-scarborough-collision-left-one-dead-1.3541981
+2017_7000983227,Single Vehicle,N,agent research (high): Pedestrian 70 hit by left-turning Camry at Kingston/Ridgemoor https://toronto.ctvnews.ca/man-facing-charges-after-scarborough-collision-left-one-dead-1.3541981
+2017_7000917334,Gender,Male,agent research (high): Boy 5 cyclist fell onto Lake Shore; struck by Camry https://globalnews.ca/news/3476628/boy-5-dies-after-being-struck-by-car-near-lake-shore-and-jameson/
+2017_7000917334,Mobility Scooter,N,agent research (high): Boy 5 cyclist fell onto Lake Shore; struck by Camry https://globalnews.ca/news/3476628/boy-5-dies-after-being-struck-by-car-near-lake-shore-and-jameson/
+2017_7000917334,Single Vehicle,N,agent research (high): Boy 5 cyclist fell onto Lake Shore; struck by Camry https://globalnews.ca/news/3476628/boy-5-dies-after-being-struck-by-car-near-lake-shore-and-jameson/
+2017_7000811654,Gender,Male,"agent research (medium): Motorcyclist hit by SUV at Wilson/Wilson Heights; police said 30s, not 26 https://toronto.ctvnews.ca/motorcyclist-struck-by-suv-in-north-york-dies-in-hospital-1.3404349"
+2017_7000811654,Mobility Scooter,N,"agent research (medium): Motorcyclist hit by SUV at Wilson/Wilson Heights; police said 30s, not 26 https://toronto.ctvnews.ca/motorcyclist-struck-by-suv-in-north-york-dies-in-hospital-1.3404349"
+2017_7000811654,Single Vehicle,N,"agent research (medium): Motorcyclist hit by SUV at Wilson/Wilson Heights; police said 30s, not 26 https://toronto.ctvnews.ca/motorcyclist-struck-by-suv-in-north-york-dies-in-hospital-1.3404349"
+2017_7000734516,Gender,Male,agent research (high): Off-duty firefighter 30 on motorcycle hit by Jeep at Leslie/Corning https://toronto.ctvnews.ca/motorcyclist-killed-in-north-york-crash-was-off-duty-firefighter-1.3387156
+2017_7000734516,Mobility Scooter,N,agent research (high): Off-duty firefighter 30 on motorcycle hit by Jeep at Leslie/Corning https://toronto.ctvnews.ca/motorcyclist-killed-in-north-york-crash-was-off-duty-firefighter-1.3387156
+2017_7000734516,Single Vehicle,N,agent research (high): Off-duty firefighter 30 on motorcycle hit by Jeep at Leslie/Corning https://toronto.ctvnews.ca/motorcyclist-killed-in-north-york-crash-was-off-duty-firefighter-1.3387156
+2017_7000659290,Mobility Scooter,N,agent research (medium): Pedestrian killed by streetcar Spadina/Sullivan Apr 14 6pm; age and gender not released https://globalnews.ca/news/3380677/pedestrian-dies-after-being-struck-by-streetcar-in-chinatown/amp
+2017_7000659290,Single Vehicle,N,agent research (medium): Pedestrian killed by streetcar Spadina/Sullivan Apr 14 6pm; age and gender not released https://globalnews.ca/news/3380677/pedestrian-dies-after-being-struck-by-streetcar-in-chinatown/amp
+2017_7000337302,Gender,Female,agent research (high): 79-year-old woman hit by turning pickup at Bay/Adelaide Thursday 10:30am; died https://globalnews.ca/news/3274070/pedestrian-dies-in-hospital-after-being-struck-by-pickup-truck-downtown-toronto-police/
+2017_7000337302,Mobility Scooter,N,agent research (high): 79-year-old woman hit by turning pickup at Bay/Adelaide Thursday 10:30am; died https://globalnews.ca/news/3274070/pedestrian-dies-in-hospital-after-being-struck-by-pickup-truck-downtown-toronto-police/
+2017_7000337302,Single Vehicle,N,agent research (high): 79-year-old woman hit by turning pickup at Bay/Adelaide Thursday 10:30am; died https://globalnews.ca/news/3274070/pedestrian-dies-in-hospital-after-being-struck-by-pickup-truck-downtown-toronto-police/
+2017_7000303904,Gender,Male,agent research (high): 34-year-old man; pickup hit bridge support Kipling/New Toronto Saturday 12:30am https://www.cp24.com/news/man-34-dies-in-hospital-after-weekend-crash-in-etobicoke-1.3296104
+2017_7000303904,Mobility Scooter,N,agent research (high): 34-year-old man; pickup hit bridge support Kipling/New Toronto Saturday 12:30am https://www.cp24.com/news/man-34-dies-in-hospital-after-weekend-crash-in-etobicoke-1.3296104
+2017_7000303904,Single Vehicle,Y,agent research (high): 34-year-old man; pickup hit bridge support Kipling/New Toronto Saturday 12:30am https://www.cp24.com/news/man-34-dies-in-hospital-after-weekend-crash-in-etobicoke-1.3296104
+2016_6001868616,Gender,Female,agent research (high): Woman 63 struck by SUV at Eglinton/Hanna https://globalnews.ca/news/3017502/female-pedestrian-struck-and-killed-in-leaside
+2016_6001868616,Mobility Scooter,N,agent research (high): Woman 63 struck by SUV at Eglinton/Hanna https://globalnews.ca/news/3017502/female-pedestrian-struck-and-killed-in-leaside
+2016_6001868616,Single Vehicle,N,agent research (high): Woman 63 struck by SUV at Eglinton/Hanna https://globalnews.ca/news/3017502/female-pedestrian-struck-and-killed-in-leaside
+2016_6001813950,Gender,Male,agent research (high): 41-year-old man struck by BMW fleeing police; SIU report https://www.siu.on.ca/en/directors_report_details.php?drid=3342
+2016_6001813950,Mobility Scooter,N,agent research (high): 41-year-old man struck by BMW fleeing police; SIU report https://www.siu.on.ca/en/directors_report_details.php?drid=3342
+2016_6001813950,Single Vehicle,N,agent research (high): 41-year-old man struck by BMW fleeing police; SIU report https://www.siu.on.ca/en/directors_report_details.php?drid=3342
+2016_6001535813,Gender,Male,agent research (high): 26-year-old passenger killed when mother's car rear-ended TTC bus https://toronto.ctvnews.ca/man-killed-parents-injured-in-collision-with-ttc-bus-in-l-amoreaux-1.3049960
+2016_6001535813,Mobility Scooter,N,agent research (high): 26-year-old passenger killed when mother's car rear-ended TTC bus https://toronto.ctvnews.ca/man-killed-parents-injured-in-collision-with-ttc-bus-in-l-amoreaux-1.3049960
+2016_6001535813,Single Vehicle,N,agent research (high): 26-year-old passenger killed when mother's car rear-ended TTC bus https://toronto.ctvnews.ca/man-killed-parents-injured-in-collision-with-ttc-bus-in-l-amoreaux-1.3049960
+2016_6001376721,Gender,Female,agent research (medium): Woman pedestrian struck at Finch/Talbot 12:20pm Aug 5; CP24 says 84 not 83 https://globalnews.ca/news/2867221/woman-in-70s-dead-after-struck-by-car-in-north-toronto/
+2016_6001376721,Mobility Scooter,N,agent research (medium): Woman pedestrian struck at Finch/Talbot 12:20pm Aug 5; CP24 says 84 not 83 https://globalnews.ca/news/2867221/woman-in-70s-dead-after-struck-by-car-in-north-toronto/
+2016_6001376721,Single Vehicle,N,agent research (medium): Woman pedestrian struck at Finch/Talbot 12:20pm Aug 5; CP24 says 84 not 83 https://globalnews.ca/news/2867221/woman-in-70s-dead-after-struck-by-car-in-north-toronto/
+2016_6001334259,Gender,Male,agent research (medium): 61-year-old man struck by SUV clipped by TTC bus; cross street unnamed https://globalnews.ca/video/2857214/61-year-old-pedestrian-killed-another-in-critical-condition-after-suv-involved-in-collision-with-ttc-bus-strikes-pair/amp/
+2016_6001334259,Mobility Scooter,N,agent research (medium): 61-year-old man struck by SUV clipped by TTC bus; cross street unnamed https://globalnews.ca/video/2857214/61-year-old-pedestrian-killed-another-in-critical-condition-after-suv-involved-in-collision-with-ttc-bus-strikes-pair/amp/
+2016_6001334259,Single Vehicle,N,agent research (medium): 61-year-old man struck by SUV clipped by TTC bus; cross street unnamed https://globalnews.ca/video/2857214/61-year-old-pedestrian-killed-another-in-critical-condition-after-suv-involved-in-collision-with-ttc-bus-strikes-pair/amp/
+2016_6001326720,Gender,Male,agent research (high): 82-year-old man struck by dump truck crossing Parliament at Shuter https://globalnews.ca/news/2860643/elderly-man-dies-in-hospital-after-being-struck-by-dump-truck-in-east-end/
+2016_6001326720,Mobility Scooter,N,agent research (high): 82-year-old man struck by dump truck crossing Parliament at Shuter https://globalnews.ca/news/2860643/elderly-man-dies-in-hospital-after-being-struck-by-dump-truck-in-east-end/
+2016_6001326720,Single Vehicle,N,agent research (high): 82-year-old man struck by dump truck crossing Parliament at Shuter https://globalnews.ca/news/2860643/elderly-man-dies-in-hospital-after-being-struck-by-dump-truck-in-east-end/
+2016_6001174210,Gender,Male,agent research (high): 55-year-old pedestrian hit by Honda Civic on Albion near Islington; died later https://globalnews.ca/news/2822021/man-55-struck-by-car-in-north-etobicoke-last-week-dies-in-hospital-police/
+2016_6001174210,Mobility Scooter,N,agent research (high): 55-year-old pedestrian hit by Honda Civic on Albion near Islington; died later https://globalnews.ca/news/2822021/man-55-struck-by-car-in-north-etobicoke-last-week-dies-in-hospital-police/
+2016_6001174210,Single Vehicle,N,agent research (high): 55-year-old pedestrian hit by Honda Civic on Albion near Islington; died later https://globalnews.ca/news/2822021/man-55-struck-by-car-in-north-etobicoke-last-week-dies-in-hospital-police/
+2016_6001157650,Gender,Female,agent research (high): 35-year-old passenger died after Porsche hit building at 200 Queens Quay E https://toronto.ctvnews.ca/driver-charged-after-passenger-killed-in-east-bayfront-area-collision-1.2993175
+2016_6001157650,Mobility Scooter,N,agent research (high): 35-year-old passenger died after Porsche hit building at 200 Queens Quay E https://toronto.ctvnews.ca/driver-charged-after-passenger-killed-in-east-bayfront-area-collision-1.2993175
+2016_6001157650,Single Vehicle,Y,agent research (high): 35-year-old passenger died after Porsche hit building at 200 Queens Quay E https://toronto.ctvnews.ca/driver-charged-after-passenger-killed-in-east-bayfront-area-collision-1.2993175
