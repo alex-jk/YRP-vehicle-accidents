@@ -45,7 +45,7 @@ ID,Search,Done
 2025_5002582520,"12/11/2025,8:22,Coronation Dr,Homestead Dr, 74 fatal",done
 2025_5002516331,"12/2/2025,8:34,32 Middleport Cres,, 66 fatal",done
 2025_5002336114,"11/7/2025,2:48,Weston Rd,Fenmar Dr, 40 fatal",done
-2025_5002326626,"11/5/2025,18:44,2275 Markham Rd,, 34 fatal",partial
+2025_5002326626,"11/5/2025,18:44,2275 Markham Rd,, 34 fatal",done
 2025_5002187046,"10/18/2025,2:00,Eglinton Ave W,Bicknell Ave, 29 fatal",done
 2025_5002132958,"10/10/2025,15:52,Lansdowne Ave,Lappin Ave, 70 fatal",done
 2025_5002063567,"10/1/2025,13:24,The Westway Wy,Wincott Dr, 69 fatal",done
@@ -101,7 +101,7 @@ ID,Search,Done
 2024_4001569684,"7/18/2024,17:50,Queen St E,Sackville St, 0, 42 fatal",done
 2024_4001478967,"7/7/2024,0:59,Brimley Rd,Port Royal Trl, 22 fatal",done
 2024_4001454862,"7/4/2024,2:04,F G Gardiner Xy E,Dufferin St, 40 fatal",done
-2024_4001450896,"7/3/2024,15:39,Queen St W,Fuller Ave, 52 fatal",partial
+2024_4001450896,"7/3/2024,15:39,Queen St W,Fuller Ave, 52 fatal",done
 2024_4001323901,"6/18/2024,10:09,Albion Rd,Claireport Cres, 38 fatal",done
 2024_4001308528,"6/16/2024,11:59,Leaside Bdge,Don Valley Parkway N, 76 fatal",done
 2024_4001308802,"6/16/2024,12:42,Bicknell Ave,Rogers Rd, 69 fatal",done
@@ -216,12 +216,12 @@ ID,Search,Done
 2022_2000145218,"1/22/2022,23:06,Weston Rd,Dee Ave, 52 fatal",done
 2022_2000036960,"1/6/2022,19:42,Lawrence Ave E,Brockley Dr, 78 fatal",done
 2021_1002486085,"12/26/2021,14:02,Yonge St,Richmond St E, 18 fatal",done
-2021_1002462552,"12/22/2021,13:53,Mccowan Rd,Alton Towers Crcl, 65 fatal",partial
-2021_1002433478,"12/18/2021,0:10,Lawrence Ave E,Pharmacy Ave, 57 fatal",partial
+2021_1002462552,"12/22/2021,13:53,Mccowan Rd,Alton Towers Crcl, 65 fatal",done
+2021_1002433478,"12/18/2021,0:10,Lawrence Ave E,Pharmacy Ave, 57 fatal",done
 2021_1002396112,"12/12/2021,19:30,3805 Sheppard Ave E,, 80 fatal",done
 2021_1002386733,"12/11/2021,11:32,Midland Ave,Broadbent Ave, 69 fatal",done
 2021_1002384384,"12/10/2021,23:45,Lake Shore Blvd E,Lower Jarvis St, 35 fatal",done
-2021_1002330287,"12/3/2021,13:25,Tower Dr,Brian Ave, 81 fatal",partial
+2021_1002330287,"12/3/2021,13:25,Tower Dr,Brian Ave, 81 fatal",done
 2021_1002221731,"11/18/2021,9:59,Sherbourne St,Dundas St E, 59 fatal",done
 2021_1002190393,"11/13/2021,20:12,The Queensway,High St, 22 fatal",done
 2021_1002190676,"11/13/2021,21:00,Renforth Dr,Centennial Park Gt, 5 fatal",done
@@ -499,7 +499,7 @@ ID,Search,Done
 2017_7000303904,"2/18/2017,0:29,Kipling Ave,New Toronto St, 34 fatal",done
 2017_7000203536,"2/2/2017,2:19,Brimley Rd,Elgar Ave, 26 fatal",done
 2017_7000178103,"1/29/2017,1:10,F G Gardiner Xy E,Spadina Ave, 19 fatal",done
-2017_7000178684,"1/29/2017,3:45,F G Gardiner Xy W,South Kingsway Ramp, 24 fatal",partial
+2017_7000178684,"1/29/2017,3:45,F G Gardiner Xy W,South Kingsway Ramp, 24 fatal",done
 2017_7000155315,"1/25/2017,14:40,Finch Ave W,Weston Rd, 86 fatal",done
 2017_7000125598,"1/21/2017,0:40,Browns Line,Lakeshore W Browns Li Ramp, 24 fatal",done
 2017_7000045777,"1/8/2017,18:29,Ellesmere Rd,Mondeo Dr, 77 fatal",done
@@ -514,7 +514,7 @@ ID,Search,Done
 2016_6001974222,"11/6/2016,11:55,Bloor St W,Grenview Blvd N, 95 fatal",done
 2016_6001951366,"11/2/2016,19:48,486 College St,, 69 fatal",done
 2016_6001932941,"10/31/2016,2:57,F G Gardiner Xy E,Jameson Ave, 25 fatal",done
-2016_6001927266,"10/30/2016,2:27,Pharmacy Ave,Eglinton Ave E, 33 fatal",partial
+2016_6001927266,"10/30/2016,2:27,Pharmacy Ave,Eglinton Ave E, 33 fatal",done
 2016_6001911469,"10/27/2016,15:49,Cherry St,Polson St, 54 fatal",done
 2016_6001868616,"10/20/2016,19:22,Eglinton Ave E,Hanna Rd, 63 fatal",done
 2016_6001813893,"10/12/2016,11:09,Davenport Rd,Ossington Ave, 98 fatal",done
@@ -556,7 +556,7 @@ ID,Search,Done
 2016_6000746605,"5/1/2016,20:33,Avenue Rd,Felbrigge Ave, 92 fatal",done
 2016_6000707918,"4/25/2016,21:39,Eglinton Ave E,Beachell St, 62 fatal",done
 2016_6000691297,"4/23/2016,3:56,Jane St,Humberview Rd, 23 fatal",partial
-2016_6000688444,"4/22/2016,17:27,Victoria Park Ave,Patrick Blvd, 58 fatal",partial
+2016_6000688444,"4/22/2016,17:27,Victoria Park Ave,Patrick Blvd, 58 fatal",done
 2016_6000607400,"4/10/2016,3:26,Jane St,Sheppard Ave W, 19, 21, 23 fatal",done
 2016_6000605777,"4/9/2016,21:11,Cummer Ave,Willowdale Ave, 33 fatal",partial
 2016_6000595012,"4/8/2016,9:02,St Clements Ave,Caldow Rd, 36 fatal",done
