@@ -992,7 +992,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2024_4002193432,10/6/2024,20:34,Don Mills Rd,Havenbrook Blvd,Henry Farm,Y,N,68,Male,N,N,N,Y,N
 2024_4002214492,10/9/2024,16:02,Kingston Rd,Kindswood Rd,East End-Danforth,Y,N,22,Female,N,Y,N,N,N
 2024_4002288272,10/19/2024,15:02,Lawrence Ave E,Marcos Blvd,Bendale South,N,N,53,Female,N,Y,N,N,N
-2024_4002322227,10/24/2024,0:13,Lakeshore Blvd E,Don Rdwy,St Lawrence-East Bayfront-The Islands,N,N,"30, 32, 29, 26","NA, NA, NA, NA",N,N,Y,Y,N
+2024_4002322227,10/24/2024,0:13,Lakeshore Blvd E,Don Rdwy,St Lawrence-East Bayfront-The Islands,N,N,"30, 32, 29, 26","Female, Male, Male, Male",N,N,Y,Y,N
 2024_4002431236,11/7/2024,11:07,Don Valley Pkwy S,Richmond Off Ramp,South Riverdale,N,N,29,Male,N,Y,N,N,N
 2024_4002466842,11/12/2024,9:00,Danforth Ave,Linnsmore Cres,Greenwood-Coxwell,Y,N,90,Female,N,Y,N,N,N
 2024_4002499237,11/16/2024,17:13,3850 Sheppard Ave E,,Tam O'Shanter-Sullivan,N,N,94,NA,NA,Y,N,Y,N
@@ -1014,7 +1014,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2025_5000957782,5/8/2025,21:29,670 Birchmount Rd,Anaconda Ave,Kennedy Park,N,N,27,Female,N,Y,N,Y,N
 2025_5001010866,5/15/2025,18:22,Kingston Rd,Manse Rd,West Hill,Y,Y,"11, 47","Male, Male",N,N,N,N,N
 2025_5001019765,5/16/2025,21:07,Sheppard Ave E,Bridlewood Blvd,Tam O'Shanter-Sullivan,N,N,32,Female,N,Y,N,Y,N
-2025_5001027926,5/18/2025,0:32,Hwy 401 Eb Off Ramp Ramp E,Renforth Dr,Eringate-Centennial-West Deane,Y,N,"13, 6, 15","NA, NA, NA",N,N,N,Y,N
+2025_5001027926,5/18/2025,0:32,Hwy 401 Eb Off Ramp Ramp E,Renforth Dr,Eringate-Centennial-West Deane,Y,N,"13, 6, 15","Male, Female, Male",N,N,N,Y,N
 2025_5001131644,5/31/2025,21:56,Eglinton Ave E,Torrance Rd,Eglinton East,N,N,65,Male,N,Y,N,Y,N
 2025_5001208906,6/10/2025,19:06,Kipling Ave,Steeles Ave W,Mount Olive-Silverstone-Jamestown,N,Y,29,Male,N,N,N,N,N
 2025_5001286160,6/20/2025,19:41,Gardiner Expy E,Islington Ave,Mimico-Queensway,N,Y,24,Male,N,N,N,N,N
