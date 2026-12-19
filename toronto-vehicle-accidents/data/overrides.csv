@@ -1750,3 +1750,53 @@ ID,Field,Value,Note
 2023_3000276853,Age,50,"User instruction (use news age): Global/CTV say woman in her 50s; city data 49"
 2023_3002925553,Gender,Male,"Google summary (user-supplied): male driver died after single-vehicle crash into tree, Cummer Ave near Snowcrest (closed at Fleming Dr), Dec 21 2023"
 2024_4002499237,Gender,Female,"Google summary (user-supplied): 94-year-old woman crossing Sheppard Ave E near 3850 Sheppard E (east of Kennedy) struck by westbound Honda Fit, Nov 16 2024 ~5:13pm"
+2026_6002337240,Gender,Male,"TPS Fatal #45/2026/CTV/Beach Metro: man, 79, crossing O'Connor Dr near Coxwell struck Nov 5, died Nov 15 2026"
+2026_6002337240,Mobility Scooter,N,"CTV: pedestrian crossing on foot, no mobility device mentioned"
+2026_6002337240,Single Vehicle,N,"Pedestrian struck by one vehicle"
+2026_6002387577,Gender,Male,"TPS Fatal #47/2026/CBC/CTV: 83-year-old man crossing Morningside Ave struck Nov 11, died Nov 24 2026"
+2026_6002387577,Mobility Scooter,N,"CTV: pedestrian crossing, no mobility device mentioned"
+2026_6002387577,Single Vehicle,N,"Pedestrian struck by one vehicle"
+2026_6002461872,Gender,Male,"TPS Fatal #44/2026/CBC: man, 61, in crosswalk struck by left-turning Toyota C-HR at Finch E & McCowan, Nov 21 2026"
+2026_6002461872,Mobility Scooter,N,"CBC: pedestrian in crosswalk, no mobility device mentioned"
+2026_6002461872,Single Vehicle,N,"Pedestrian struck by one vehicle"
+2026_6002487598,Gender,Male,"CTV/CP24/TorontoToday: 18-year-old male cyclist struck by school bus at Dundas W & University, Nov 25 2026"
+2026_6002487598,Mobility Scooter,N,"CTV: cyclist on a Bike Share bicycle"
+2026_6002487598,Single Vehicle,N,"Cyclist struck by school bus"
+2026_6002500174,Gender,Female,"CP24/Red FM: woman, 65, driver of Dodge Caravan hit pole on Kennedy Rd near Progress Ave, Nov 26 2026"
+2026_6002500174,Mobility Scooter,N,"CP24: victim was the driver"
+2026_6002500174,Single Vehicle,Y,"CP24: single-vehicle crash into pole, lone occupant"
+2026_6002510293,Gender,Female,"CP24/Yahoo: woman (70) walking across St Clair Ave W at Weston Rd struck by westbound TTC streetcar, Nov 28 2026"
+2026_6002510293,Age,70,"Yahoo News Canada headline: Woman, 70, dies after being struck by TTC streetcar; city data 73"
+2026_6002510293,Mobility Scooter,N,"CP24: pedestrian walking, no mobility device mentioned"
+2026_6002510293,Single Vehicle,N,"Pedestrian struck by streetcar"
+2016_6000607400,Age,"19, 21, 23",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2017_7001757365,Age,"5, 33",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2019_9002465950,Age,"19, 19",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2021_1001364901,Age,"65, 65",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2021_1001961568,Age,"69, 71",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2022_2000598961,Age,"36, 75, 43",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2024_4002322227,Age,"30, 32, 29, 26",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2025_5001010866,Age,"11, 47",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2025_5001027926,Age,"13, 6, 15",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2026_6001430081,Age,"64, 61",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2026_6001864527,Age,"39, 42",Pin victim order to match Gender order (city reorders multi-victim ages between refreshes)
+2025_5002516331,Pedestrian,Y,"CP24: driver was out of his truck, on foot, when it rolled away and struck him (city changed to N in Dec 2026 refresh) https://www.cp24.com/local/toronto/2025/12/02/garbage-truck-driver-struck-and-killed-in-scarborough-toronto-police/"
+2026_6002513552,Gender,Female,"Toronto Star via UL Lawyers: woman, 47, driving a white Honda east on Steeles Ave E, struck by left-turning Mazda at Kennedy Rd 6:03pm; died Dec 12. Police date Nov 26 vs city Nov 28 (same time and place), left as city date https://www.ullaw.ca/news/scarborough-fatal-crash-steeles-kennedy"
+2026_6002513552,Mobility Scooter,N,"Toronto Star via UL Lawyers: victim was a driver"
+2026_6002513552,Single Vehicle,N,"Toronto Star via UL Lawyers: two-vehicle collision (Honda and Mazda)"
+2026_6002625700,Gender,Female,"CP24 Dec 13/14: adult woman pedestrian struck ~5:22pm near Forest Manor Rd / Parkway Forest Dr, died in hospital; second pedestrian minor injuries https://www.cp24.com/local/toronto/2026/12/14/pedestrian-hit-in-north-york-has-died-toronto-police/"
+2026_6002625700,Mobility Scooter,N,"CP24: pedestrian, no mobility device mentioned"
+2026_6002625700,Single Vehicle,N,"CP24: vehicle struck two pedestrians, not a vehicle-only crash"
+2016_6000014911,Mobility Scooter,N,"Google summary (user-supplied): man on foot struck by SUV, no mobility device mentioned"
+2016_6001039195,Mobility Scooter,N,"TPS release: man pedestrian, no mobility device mentioned"
+2017_7000396718,Mobility Scooter,N,"Google summary (user-supplied): man pedestrian struck by Jeep, no mobility device mentioned"
+2019_9000088115,Mobility Scooter,N,"CTV/CBC: woman on foot struck by reversing garbage truck, no mobility device mentioned"
+2024_4002499237,Mobility Scooter,N,"Google summary (user-supplied): woman crossing Sheppard Ave E on foot, no mobility device mentioned"
+2016_6001648005,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2016_6001750735,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2018_8001440552,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2018_8001685122,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2018_8001923925,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2019_9000040914,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2021_1000772458,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"
+2021_1000934827,Pedestrian,N,"Mobility device user, not a pedestrian (user rule; police code them as pedestrians)"

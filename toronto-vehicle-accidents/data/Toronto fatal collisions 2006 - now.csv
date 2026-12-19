@@ -4,8 +4,8 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2006_882174,1/9/2006,14:35,Kennedy Rd,Glamorgan Ave,Dorset Park,Y,N,78,NA,NA,Y,NA,N,N
 2006_882501,1/11/2006,11:20,Bartley Dr,Jinnah Crt,Victoria Village,NA,N,17,NA,NA,N,NA,N,N
 2006_886230,1/21/2006,18:29,Midland Ave,Goodland Gt,Agincourt South-Malvern West,Y,N,54,NA,NA,Y,NA,Y,N
-2006_884560,1/24/2006,1:45,Warden Ave,Lawrence Ave E,Wexford/Maryvale,NA,N,39,NA,NA,N,NA,Y,N
 2006_884756,1/24/2006,7:54,Dean Park Rd,Braymore Blvd,West Rouge,Y,N,79,NA,NA,Y,NA,N,N
+2006_884560,1/24/2006,1:45,Warden Ave,Lawrence Ave E,Wexford/Maryvale,NA,N,39,NA,NA,N,NA,Y,N
 2006_884714,1/24/2006,22:20,Mount Pleasant Rd,Whitehall Rd,Rosedale-Moore Park,Y,N,46,NA,NA,N,NA,Y,N
 2006_885650,1/29/2006,20:48,F G Gardiner Xy W W,Kipling Ave,Mimico-Queensway,NA,N,17,NA,NA,Y,NA,Y,N
 2006_888497,2/15/2006,9:35,Westwood Ave,Woodycrest Ave,Danforth East York,Y,N,74,NA,NA,Y,NA,N,N
@@ -73,7 +73,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2007_970644,5/20/2007,4:40,Steeles Ave E,Midland Ave,Milliken,Y,N,58,NA,NA,Y,NA,Y,N
 2007_972841,6/1/2007,19:10,Ellesmere Rd,Brimley Rd,Bendale-Glen Andrew,Y,Y,39,NA,NA,N,NA,N,N
 2007_972843,6/2/2007,0:02,Bloor St E,Drumsnab Rd,Cabbagetown-South St.James Town,Y,Y,26,NA,NA,N,NA,Y,N
-2007_972932,6/2/2007,2:26,Islington Ave,Finch Ave W,Humbermede,Y,N,"17, 16, 15","NA, NA, NA",NA,N,NA,Y,N
+2007_972932,6/2/2007,2:26,Islington Ave,Finch Ave W,Humbermede,Y,N,"16, 17, 15","NA, NA, NA",NA,N,NA,Y,N
 2007_974080,6/8/2007,8:09,Bayview Ave,Fifeshire Rd,St.Andrew-Windfields,Y,N,48,NA,NA,N,NA,N,Y
 2007_975035,6/14/2007,11:24,College St,Grace St,Trinity-Bellwoods,Y,N,73,NA,NA,Y,NA,N,N
 2007_977223,6/30/2007,2:12,Burrard Rd,Caulfield Rd,Elms-Old Rexdale,Y,N,18,NA,NA,N,NA,Y,N
@@ -82,7 +82,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2007_979400,7/11/2007,20:13,Mccowan Rd,Bridlegrove Dr,Cliffcrest,NA,N,36,NA,NA,Y,NA,N,N
 2007_982207,7/18/2007,16:07,Lawrence Ave E,Warden Ave,Wexford/Maryvale,Y,N,39,NA,NA,Y,NA,N,N
 2007_986718,8/5/2007,10:55,Lawrence Ave E,Mccowan Rd,Bendale South,NA,N,76,NA,NA,Y,NA,N,N
-2007_984625,8/13/2007,0:51,F G Gardiner Xy E,Jameson Ave,South Parkdale,NA,N,"2, 63","NA, NA",NA,N,NA,Y,N
+2007_984625,8/13/2007,0:51,F G Gardiner Xy E,Jameson Ave,South Parkdale,NA,N,"63, 2","NA, NA",NA,N,NA,Y,N
 2007_987119,8/28/2007,12:44,Bay Mills Blvd,Eaglestone Rd,Tam O'Shanter-Sullivan,Y,N,7,NA,NA,N,NA,N,Y
 2007_987376,8/30/2007,22:52,F G Gardiner Xy W,Jameson Ave,South Parkdale,NA,Y,25,NA,NA,N,NA,Y,N
 2007_987500,9/2/2007,0:48,Sheppard Ave W,Sentinel Rd,Downsview,NA,N,42,NA,NA,N,NA,Y,N
@@ -112,7 +112,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2008_1019756,2/8/2008,17:49,Wilson Ave,Allingham Gdns,Clanton Park,Y,N,23,NA,NA,Y,NA,Y,N
 2008_1023187,2/24/2008,21:32,Bathurst St,Carpenter Rd,Westminster-Branson,NA,N,15,NA,NA,N,NA,Y,N
 2008_1027306,2/28/2008,10:25,Birchmount Rd,Steeles Ave E,Steeles,Y,N,63,NA,NA,N,NA,N,N
-2008_1024623,2/29/2008,15:30,Weston Rd,Starview Lane,Pelmo Park-Humberlea,NA,N,"33, 56","NA, NA",NA,N,NA,N,N
+2008_1024623,2/29/2008,15:30,Weston Rd,Starview Lane,Pelmo Park-Humberlea,NA,N,"56, 33","NA, NA",NA,N,NA,N,N
 2008_1026843,3/9/2008,9:20,Scarlett Rd,Richview Rd,Humber Heights-Westmount,NA,N,86,NA,NA,N,NA,N,N
 2008_1028235,3/15/2008,14:04,Mount Pleasant Rd,Mount Pleasant Bloor Ramp,Rosedale-Moore Park,Y,N,25,NA,NA,Y,NA,N,N
 2008_1033112,4/13/2008,2:44,Ossington Ave,College St,Trinity-Bellwoods,NA,N,23,NA,NA,Y,NA,Y,N
@@ -172,7 +172,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2009_1109820,6/17/2009,17:08,Keele St,Dundas St W,Junction Area,NA,N,85,NA,NA,Y,NA,N,N
 2009_1110725,6/23/2009,14:49,Bloor St W,St Helens Ave,Dufferin Grove,Y,N,79,NA,NA,Y,NA,N,N
 2009_1111945,6/30/2009,19:30,5050 Sheppard Ave E,,Agincourt South-Malvern West,NA,N,72,NA,NA,Y,NA,N,N
-2009_1112683,7/6/2009,20:30,Don Valley Parkway N,St Dennis Dr,Flemingdon Park,NA,N,"20, 21","NA, NA",NA,N,NA,N,N
+2009_1112683,7/6/2009,20:30,Don Valley Parkway N,St Dennis Dr,Flemingdon Park,NA,N,"21, 20","NA, NA",NA,N,NA,N,N
 2009_1114902,7/18/2009,11:37,Woodbine Ave,Mortimer Ave,Danforth East York,Y,N,86,NA,NA,Y,NA,N,N
 2009_1117854,8/7/2009,14:48,179 Fallingbrook Rd,,Birchcliffe-Cliffside,NA,N,80,NA,NA,Y,NA,N,N
 2009_1121624,8/27/2009,9:47,Lawrence Ave W,Marlee Ave,Yorkdale-Glen Park,Y,N,85,NA,NA,Y,NA,N,N
@@ -185,7 +185,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2009_1133034,10/2/2009,14:00,Bloor St E,Sherbourne St N,North St.James Town,NA,N,41,NA,NA,Y,NA,N,N
 2009_1130393,10/13/2009,6:56,Kennedy Rd,Ellesmere Rd,Dorset Park,NA,N,39,NA,NA,N,NA,Y,N
 2009_1131172,10/16/2009,13:01,Steeles Ave W,Tangreen Crt,,NA,N,80,NA,NA,Y,NA,N,N
-2009_1131264,10/17/2009,23:52,Finch Ave W,Tobermory Dr,Glenfield-Jane Heights,Y,N,"44, 24, 64","NA, NA, NA",NA,N,NA,Y,N
+2009_1131264,10/17/2009,23:52,Finch Ave W,Tobermory Dr,Glenfield-Jane Heights,Y,N,"64, 24, 44","NA, NA, NA",NA,N,NA,Y,N
 2009_1132127,10/21/2009,12:55,Weston Rd,Fenmar Dr,Humber Summit,Y,N,54,NA,NA,Y,NA,N,N
 2009_1132676,10/23/2009,7:15,Finch Ave E,Blackbird Gt,Morningside Heights,Y,N,63,NA,NA,Y,NA,Y,N
 2009_1134244,10/31/2009,9:01,Keele St,Steeles Ave W,York University Heights,Y,N,19,NA,NA,N,NA,N,N
@@ -263,7 +263,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2011_1249510,8/16/2011,6:06,374 Brock Ave,Public Lane,Dufferin Grove,NA,N,59,NA,NA,N,NA,Y,N
 2011_1250553,8/22/2011,5:51,Royal York Rd,Hartfield Rd,Edenbridge-Humber Valley,NA,N,53,NA,NA,N,NA,Y,N
 2011_1252228,8/30/2011,14:38,Lawrence Ave E,E Of Dvp On Ramp Aven,Victoria Village,NA,N,43,NA,NA,N,NA,N,N
-2011_1256815,8/31/2011,19:37,The Queensway,Culnan Ave,,NA,N,78,NA,NA,N,NA,N,N
+2011_1256815,8/31/2011,19:37,The Queensway,Culnan Ave,Etobicoke City Centre,N,N,78,NA,NA,N,NA,N,N
 2011_1252379,9/1/2011,15:40,Midland Ave,Baylawn Dr,Agincourt North,NA,N,36,NA,NA,N,NA,N,N
 2011_1253623,9/12/2011,13:16,Steeles Ave W,Steinway Blvd,,NA,N,22,NA,NA,N,NA,N,N
 2011_1255565,9/23/2011,19:12,Martin Grove Road,Dixon Road,West Humber-Clairville,Y,N,75,NA,NA,Y,NA,N,N
@@ -499,7 +499,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2015_5002074254,12/3/2015,20:38,Kingston Rd,Faircroft Blvd,Cliffcrest,N,N,32,NA,NA,N,NA,Y,N
 2015_5002147377,12/15/2015,11:00,Jane St,Speers Ave,Brookhaven-Amesbury,Y,N,80,NA,NA,N,NA,N,N
 2015_5002235651,12/30/2015,23:39,Danforth Ave,Gillard Ave,Greenwood-Coxwell,Y,N,63,NA,NA,Y,NA,Y,N
-2016_6000014911,1/3/2016,19:15,1400 Kennedy Rd,,Dorset Park,N,N,40,Male,NA,Y,N,Y,N
+2016_6000014911,1/3/2016,19:15,1400 Kennedy Rd,,Dorset Park,N,N,40,Male,N,Y,N,Y,N
 2016_6000032002,1/6/2016,14:29,Black Creek Dr,Eglinton Ave W,Keelesdale-Eglinton West,Y,N,90,Male,N,N,N,N,N
 2016_6000042274,1/8/2016,5:20,Brown S Line,Lake Shore Blvd W,Long Branch,N,N,30,Male,N,N,Y,Y,N
 2016_6000080482,1/14/2016,11:29,Steeles Ave E,Pharmacy Ave,Steeles,Y,N,36,Female,N,N,N,N,N
@@ -534,7 +534,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2016_6000942671,5/31/2016,14:41,Don Valley Parkway S,Lawrence Ave E,Banbury-Don Mills,N,N,72,Male,N,N,N,N,N
 2016_6000983076,6/6/2016,14:35,Kennedy Rd,Eglinton Ave E,Kennedy Park,Y,N,68,Female,N,N,N,N,N
 2016_6001035774,6/14/2016,14:15,Bremner Blvd,Spadina Ave,Harbourfront-CityPlace,N,N,38,Female,N,Y,N,N,N
-2016_6001039195,6/15/2016,0:37,Lawrence Ave E,Valparaiso Ave,Bendale South,N,N,63,Male,NA,Y,N,Y,N
+2016_6001039195,6/15/2016,0:37,Lawrence Ave E,Valparaiso Ave,Bendale South,N,N,63,Male,N,Y,N,Y,N
 2016_6001053517,6/17/2016,3:03,Danforth Rd,St Clair Ave E,Clairlea-Birchmount,N,N,21,Female,N,Y,N,Y,N
 2016_6001088034,6/22/2016,6:55,Dynevor Rd,Kirknewton Rd,Caledonia-Fairbank,N,N,66,Male,N,Y,N,N,N
 2016_6001157650,7/2/2016,18:12,Queens Quay E,Bonnycastle St,St Lawrence-East Bayfront-The Islands,N,N,35,Female,N,N,Y,N,N
@@ -553,11 +553,11 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2016_6001535813,8/30/2016,6:30,Warden Ave,Finch Ave E,East L'Amoreaux,Y,N,26,Male,N,N,N,Y,N
 2016_6001553958,9/1/2016,22:30,Bay St,Harbour St,St Lawrence-East Bayfront-The Islands,Y,Y,32,Male,N,N,N,Y,N
 2016_6001573551,9/5/2016,2:20,Mount Pleasant Rd,Roxborough Dr,Rosedale-Moore Park,Y,N,38,Male,N,N,Y,Y,N
-2016_6001648005,9/16/2016,12:42,110 St Regis Cres,,York University Heights,N,N,82,Male,Y,Y,N,N,N
+2016_6001648005,9/16/2016,12:42,110 St Regis Cres,,York University Heights,N,N,82,Male,Y,N,N,N,N
 2016_6001682532,9/21/2016,17:35,St Clair Ave W,Rushton Rd,Wychwood,Y,N,68,Male,N,Y,N,N,N
 2016_6001731128,9/29/2016,10:40,2336 St Clair Ave W,,Junction Area,N,N,72,Male,N,N,N,N,N
 2016_6001741045,9/30/2016,19:28,Eglinton Ave W,Chiltern Hill Rd,Humewood-Cedarvale,N,N,96,NA,NA,Y,N,Y,N
-2016_6001750735,10/2/2016,10:58,Eglinton Ave E,Winter Ave,Kennedy Park,Y,N,81,Male,Y,Y,N,N,N
+2016_6001750735,10/2/2016,10:58,Eglinton Ave E,Winter Ave,Kennedy Park,Y,N,81,Male,Y,N,N,N,N
 2016_6001753301,10/2/2016,19:40,Eglinton Ave E,Midland Ave,Kennedy Park,N,N,72,Female,N,Y,N,Y,N
 2016_6001807391,10/11/2016,11:52,8 Silverdale Cres,,Parkwoods-O'Connor Hills,N,N,80,Female,N,Y,N,N,N
 2016_6001813893,10/12/2016,11:09,Davenport Rd,Ossington Ave,Wychwood,Y,N,98,Male,N,Y,N,N,N
@@ -585,7 +585,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2017_7000303904,2/18/2017,0:29,Kipling Ave,New Toronto St,Mimico-Queensway,N,N,34,Male,N,N,Y,Y,N
 2017_7000337302,2/23/2017,10:22,Adelaide St W,Bay St,Yonge-Bay Corridor,Y,N,79,Female,N,Y,N,N,N
 2017_7000395986,3/4/2017,10:01,Sheppard Ave W,Magellan Dr,Glenfield-Jane Heights,Y,N,9,Male,N,Y,N,N,N
-2017_7000396718,3/4/2017,12:49,Rexdale Blvd,Ramp To Entrance Rd,West Humber-Clairville,N,N,90,Male,NA,Y,N,N,N
+2017_7000396718,3/4/2017,12:49,Rexdale Blvd,Ramp To Entrance Rd,West Humber-Clairville,N,N,90,Male,N,Y,N,N,N
 2017_7000416403,3/7/2017,15:38,Bloor St W,Kennedy Park Rd,High Park-Swansea,Y,N,38,Female,N,N,N,N,N
 2017_7000485980,3/18/2017,19:32,Jarvis St,Earl Pl,North St.James Town,Y,N,62,Male,N,Y,N,Y,N
 2017_7000487878,3/19/2017,2:55,106 York Mills Rd,,Bridle Path-Sunnybrook-York Mills,N,N,49,Male,N,N,N,Y,N
@@ -676,12 +676,12 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2018_8001362922,7/26/2018,0:58,Eglinton Ave W,Marlee Ave,Oakwood Village,Y,N,55,Female,N,Y,N,Y,N
 2018_8001386062,7/29/2018,10:29,144 Norseman St,,Etobicoke City Centre,N,Y,47,Male,N,N,Y,N,N
 2018_8001394045,7/30/2018,14:27,Warden Ave,Fairfax Cres,Clairlea-Birchmount,Y,N,65,Female,N,Y,N,N,N
-2018_8001440552,8/6/2018,9:14,Claremore Ave,Craiglee Dr,Birchcliffe-Cliffside,Y,N,82,Male,Y,Y,N,N,N
+2018_8001440552,8/6/2018,9:14,Claremore Ave,Craiglee Dr,Birchcliffe-Cliffside,Y,N,82,Male,Y,N,N,N,N
 2018_8001460468,8/9/2018,0:50,Highway 2A W,Highland Creek Overpass,Centennial Scarborough,N,N,27,Male,N,Y,N,Y,N
 2018_8001473575,8/10/2018,20:55,Bellamy Rd N,Brimorton Dr,Woburn North,Y,Y,71,Male,N,N,N,Y,N
 2018_8001512528,8/16/2018,15:55,Leslie St,Eglinton Ave E,Banbury-Don Mills,Y,N,87,Male,N,N,N,N,N
 2018_8001644149,9/5/2018,14:05,Twenty Sixth St,Laburnham Ave,Long Branch,N,N,50,Male,N,Y,N,N,N
-2018_8001685122,9/11/2018,17:08,Lake Shore Blvd W,Sixth St,New Toronto,N,N,71,Female,Y,Y,N,N,N
+2018_8001685122,9/11/2018,17:08,Lake Shore Blvd W,Sixth St,New Toronto,N,N,71,Female,Y,N,N,N,N
 2018_8001708692,9/15/2018,2:40,Parkside Dr,Indian Valley Cres,High Park-Swansea,N,Y,45,Male,N,N,N,Y,N
 2018_8001732179,9/18/2018,18:50,Keele St,Aileen Ave,Keelesdale-Eglinton West,Y,Y,40,Male,N,N,N,N,N
 2018_8001744519,9/20/2018,16:00,Dufferin St,Castlefield Ave,Briar Hill-Belgravia,Y,N,90,NA,NA,Y,N,N,N
@@ -692,7 +692,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2018_8001843657,10/5/2018,18:52,708 Scarlett Rd,,Humber Heights-Westmount,N,Y,48,Male,N,N,N,N,N
 2018_8001856890,10/8/2018,1:17,Sheppard Ave E,Bonnington Pl,Avondale,N,N,34,Male,N,Y,N,Y,N
 2018_8001860748,10/8/2018,20:15,685 Queen St E,,South Riverdale,Y,N,61,Male,N,N,N,Y,Y
-2018_8001923925,10/18/2018,12:17,Ossington Ave,Northumberland St,Dovercourt Village,N,N,90,Male,Y,Y,N,N,N
+2018_8001923925,10/18/2018,12:17,Ossington Ave,Northumberland St,Dovercourt Village,N,N,90,Male,Y,N,N,N,N
 2018_8002016979,11/1/2018,17:12,Avenue Rd,Glengarry Ave,Bedford Park-Nortown,Y,N,40,Female,N,N,N,N,N
 2018_8002018204,11/1/2018,20:43,Kipling Ave,Annabelle Dr,Mount Olive-Silverstone-Jamestown,Y,N,92,Male,N,Y,N,Y,N
 2018_8002065935,11/9/2018,6:50,Ellesmere Rd,Birchmount Rd,Wexford/Maryvale,N,N,59,Female,N,Y,N,Y,N
@@ -704,10 +704,10 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2018_8002341194,12/22/2018,6:23,Davenport Rd,Hazelton Ave,Annex,N,N,53,Female,N,Y,N,Y,N
 2018_8002363781,12/26/2018,18:53,4968 Dundas St W,,Etobicoke City Centre,N,N,76,NA,NA,Y,N,Y,N
 2019_9000008532,1/2/2019,14:05,Lexington Ave,Silverstone Dr,West Humber-Clairville,N,N,52,NA,N,N,Y,N,N
-2019_9000040914,1/7/2019,20:12,Close Ave,Queen St W,South Parkdale,N,N,60,Male,Y,Y,N,Y,N
+2019_9000040914,1/7/2019,20:12,Close Ave,Queen St W,South Parkdale,N,N,60,Male,Y,N,N,Y,N
 2019_9000047172,1/8/2019,18:38,O Connor Dr,St Clair Ave E,O'Connor-Parkview,N,N,69,Female,N,Y,N,Y,N
 2019_9000074527,1/12/2019,22:13,Mccowan Rd,Brimorton Dr,Bendale-Glen Andrew,N,N,44,Male,N,N,N,Y,N
-2019_9000088115,1/15/2019,5:55,155 University Ave,,Yonge-Bay Corridor,N,N,58,Female,NA,Y,N,Y,N
+2019_9000088115,1/15/2019,5:55,155 University Ave,,Yonge-Bay Corridor,N,N,58,Female,N,Y,N,Y,N
 2019_9000097480,1/16/2019,13:03,Allen X S Lawrence E Ramp,Lawrence Ave W,Yorkdale-Glen Park,Y,N,40,Male,N,Y,N,N,N
 2019_9000097665,1/16/2019,13:32,2350 Dufferin St,,Oakwood Village,N,N,75,Male,N,Y,N,N,N
 2019_9000107139,1/17/2019,21:22,Lennox St,Bathurst St,University,Y,N,67,Male,N,Y,N,Y,N
@@ -811,8 +811,8 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2021_1000552546,3/25/2021,23:00,Victoria Park Ave,Sparks Ave,Steeles,N,N,34,Male,N,Y,N,Y,N
 2021_1000692826,4/15/2021,15:30,Finch Ave W,Sentinel Rd,York University Heights,N,N,46,Male,N,Y,N,N,N
 2021_1000734326,4/21/2021,23:05,Dundas St W,Augusta Ave,Kensington-Chinatown,Y,N,35,Male,N,N,N,Y,N
-2021_1000772458,4/27/2021,15:10,Main St,Danforth Ave,East End-Danforth,Y,N,82,Female,Y,Y,N,N,N
-2021_1000934827,5/20/2021,14:38,Kingston Rd,Dorset Rd,Cliffcrest,Y,N,66,Female,Y,Y,N,N,N
+2021_1000772458,4/27/2021,15:10,Main St,Danforth Ave,East End-Danforth,Y,N,82,Female,Y,N,N,N,N
+2021_1000934827,5/20/2021,14:38,Kingston Rd,Dorset Rd,Cliffcrest,Y,N,66,Female,Y,N,N,N,N
 2021_1000938844,5/21/2021,3:25,Dundas St E,Sherbourne St,Moss Park,N,N,58,Female,N,Y,N,Y,N
 2021_1001013918,5/31/2021,22:40,Don Valley Parkway S,Don Mills Rd,Old East York,N,Y,39,Female,N,N,N,Y,N
 2021_1001104105,6/13/2021,13:15,Victoria Park Ave,Finch Ave E,L'Amoreaux West,Y,N,69,Male,N,Y,N,N,N
@@ -944,7 +944,6 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2023_3002330153,10/6/2023,15:44,Browns Line,Jellicoe Ave,Alderwood,N,N,21,Female,N,Y,N,N,N
 2023_3002371012,10/12/2023,6:47,Steeles Ave E,Kelvin Grove Ave,Steeles,Y,N,86,Female,N,Y,N,Y,N
 2023_3002403703,10/16/2023,10:40,Davisville Ave,Mount Pleasant Rd,Mount Pleasant East,Y,N,86,Female,N,Y,N,N,N
-2023_3002964045,12/27/2023,19:44,150 Wynford Dr,,Banbury-Don Mills,Y,N,72,Male,N,Y,N,Y,N
 2023_3002515701,10/30/2023,10:14,Dufferin St,Ridelle Av,Briar Hill-Belgravia,Y,N,84,Male,N,Y,N,N,N
 2023_3002578946,11/7/2023,6:20,Kipling Ave,Ronson Dr,West Humber-Clairville,Y,N,30,Male,N,Y,N,Y,N
 2023_3002611058,11/11/2023,3:03,Fgx W,B Amd Dunn Av,South Parkdale,N,N,22,Male,N,N,Y,Y,N
@@ -956,6 +955,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2023_3002816709,12/7/2023,12:46,St Clair Ave W,Winona Dr,Wychwood,Y,N,50,Female,N,Y,N,N,N
 2023_3002835959,12/9/2023,20:40,256 Epsom Downs Dr,,Oakdale-Beverley Heights,N,N,30,Male,N,Y,N,Y,N
 2023_3002925553,12/21/2023,18:42,Cummer Ave,Fleming Dr,Bayview Woods-Steeles,Y,N,47,Male,N,N,Y,Y,N
+2023_3002964045,12/27/2023,19:44,150 Wynford Dr,,Banbury-Don Mills,Y,N,72,Male,N,Y,N,Y,N
 2023_3002971030,12/28/2023,19:11,Dufferin St,Fisher St,Little Portugal,N,N,81,Male,N,Y,N,Y,N
 2024_4000146970,1/20/2024,8:43,Lake Shore Blvd E,Cherry St,St Lawrence-East Bayfront-The Islands,N,N,18,Male,N,N,N,N,N
 2024_4000216770,1/29/2024,13:46,Mcnicoll Ave,Brimley Rd,Milliken,Y,N,60,Female,N,N,N,N,Y
@@ -995,7 +995,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2024_4002322227,10/24/2024,0:13,Lakeshore Blvd E,Don Rdwy,St Lawrence-East Bayfront-The Islands,N,N,"30, 32, 29, 26","Female, Male, Male, Male",N,N,Y,Y,N
 2024_4002431236,11/7/2024,11:07,Don Valley Pkwy S,Richmond Off Ramp,South Riverdale,N,N,29,Male,N,Y,N,N,N
 2024_4002466842,11/12/2024,9:00,Danforth Ave,Linnsmore Cres,Greenwood-Coxwell,Y,N,90,Female,N,Y,N,N,N
-2024_4002499237,11/16/2024,17:13,3850 Sheppard Ave E,,Tam O'Shanter-Sullivan,N,N,94,Female,NA,Y,N,Y,N
+2024_4002499237,11/16/2024,17:13,3850 Sheppard Ave E,,Tam O'Shanter-Sullivan,N,N,94,Female,N,Y,N,Y,N
 2024_4002499365,11/16/2024,17:30,Sheppard Ave E,Palmdale Dr,Tam O'Shanter-Sullivan,N,N,64,Male,N,Y,N,Y,N
 2024_4002513613,11/18/2024,18:39,650 Lawrence Ave W,,Englemount-Lawrence,N,N,74,NA,N,N,N,Y,N
 2024_4002537551,11/21/2024,0:11,Kennedy Rd,Mcnicoll Ave,Steeles,Y,N,71,Male,N,Y,N,Y,N
@@ -1036,7 +1036,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2025_5002336114,11/7/2025,2:48,Weston Rd,Fenmar Dr,Humber Summit,N,N,40,Male,N,N,N,Y,N
 2025_5002516331,12/2/2025,8:34,32 Middleport Cres,,Malvern East,N,N,66,Male,N,Y,Y,N,N
 2025_5002582520,12/11/2025,8:22,Coronation Dr,Homestead Dr,West Hill,Y,N,74,Female,N,Y,N,N,N
-2025_5002660392,12/21/2025,16:10,Don Valley Pkwy,Eglinton Ave E,Flemingdon Park,Y,N,60,Female,N,N,N,N,N
+2025_5002660392,12/21/2025,16:10,Don Valley Pkwy Ramp,Eglinton Ave E,Banbury-Don Mills,N,N,60,Female,N,N,N,N,N
 2025_5002723792,12/31/2025,7:17,Eglinton Ave E,Lillian St,South Eglinton-Davisville,N,N,70,Female,N,Y,N,Y,N
 2026_6000039154,1/6/2026,14:29,2571 Kingston Rd,Midland Ave,Cliffcrest,N,N,80,Female,N,Y,N,N,N
 2026_6000052216,1/8/2026,9:02,Dixon Rd,Islington Ave,Kingsview Village-The Westway,Y,N,35,Female,N,Y,N,N,N
@@ -1046,24 +1046,24 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2026_6000384932,2/21/2026,20:13,Yonge St,Wedgewood Dr,Newtonbrook East,Y,N,69,Female,N,Y,N,Y,N
 2026_6000480791,3/6/2026,18:40,Steeles Ave W,Gerry Fitzgerald Dr,York University Heights,Y,N,62,Male,N,Y,N,Y,N
 2026_6000526230,3/12/2026,19:46,Lake Shore Blvd W,Long Branch Loop,Long Branch,N,N,41,Male,N,Y,N,Y,N
-2026_6000700795,4/5/2026,15:05,3310 Danforth Ave,,Oakridge,N,Y,21,Male,N,N,N,N,N
-2026_6000753475,4/12/2026,19:12,20 Prince Arthur Ave,,Annex,N,N,80,Female,N,Y,N,N,N
+2026_6000700795,4/5/2026,15:04,Byng Ave,Danforth Ave,Oakridge,N,Y,21,Male,N,N,N,N,N
+2026_6000753475,4/12/2026,19:30,Prince Arthur Ave,20 Prince Arthur Ave,Annex,N,N,80,Female,N,Y,N,N,N
 2026_6000776970,4/15/2026,21:11,Pinebrook Ave,Bartley Dr,Victoria Village,Y,N,78,Male,N,Y,N,Y,N
-2026_6000861635,4/27/2026,7:36,Fundy Bay Blvd,Birchmount Rd,Steeles,Y,Y,29,Female,N,N,N,N,N
-2026_6000869377,4/28/2026,7:53,Islington Avr,Dundas Ave,Princess-Rosethorn,Y,N,50,Male,N,Y,N,N,N
-2026_6000897946,5/1/2026,19:32,112 Goldhawk Tr,,Milliken,N,N,42,Male,N,N,Y,N,N
+2026_6000861635,4/27/2026,7:35,Birchmount Rd,Fundy Bay Blvd,Steeles,Y,Y,29,Female,N,N,N,N,N
+2026_6000869377,4/28/2026,7:50,Islington Ave,Dundas St W,Princess-Rosethorn,Y,N,50,Male,N,Y,N,N,N
+2026_6000897946,5/1/2026,19:30,Goldhawk Trl,Bridport Cres,Milliken,Y,N,42,Male,N,N,Y,N,N
 2026_6000926263,5/5/2026,16:12,Howard Park Ave,Roncesvalles Ave,Roncesvalles,N,Y,25,Male,N,N,N,N,N
 2026_6000965171,5/10/2026,18:08,Orton Park Rd,Botany Hill Park Rd,Morningside,Y,Y,45,Male,N,N,N,N,N
 2026_6001050956,5/21/2026,21:59,11053 Sheppard Ave E,,West Rouge,N,N,42,Male,N,N,N,Y,N
-2026_6001054686,5/22/2026,12:20,Parliament St,Gerrard St,Regent Park,Y,N,39,Female,N,Y,N,N,N
-2026_6001077076,5/25/2026,13:48,400 Nugget Ave,,Agincourt South-Malvern West,N,Y,42,Male,N,N,N,N,N
-2026_6001081218,5/26/2026,0:21,550 Bayview Ave,,Leaside-Bennington,N,Y,37,Male,N,N,N,Y,N
-2026_6001121140,5/31/2026,1:19,Eglinton Ave W,Old Park Rd,Forest Hill North,N,N,66,Male,N,Y,N,Y,N
-2026_6001133854,6/1/2026,18:36,79 Shorncliffe Rd,,Etobicoke City Centre,N,N,63,Male,N,N,N,N,N
-2026_6001265150,6/18/2026,16:45,4200 Bathurst St,,Clanton Park,N,N,90,Male,N,N,Y,N,N
-2026_6001346771,6/29/2026,17:36,Neilson Rd,Tapscott Rd,Malvern East,N,Y,47,Male,N,N,N,N,N
-2026_6001452933,7/7/2026,15:45,Lawrence Ave E,Charlottetown Blvd,Centennial Scarborough,Y,N,91,Female,N,N,N,N,N
+2026_6001054686,5/22/2026,13:11,Parliament St,Gerrard St E,Moss Park,Y,N,39,Female,N,Y,N,N,N
+2026_6001077076,5/25/2026,13:45,400 Nugget Ave,,Agincourt South-Malvern West,N,Y,42,Male,N,N,N,N,N
+2026_6001081218,5/26/2026,0:20,550 Bayview Ave,Pottery Rd,Leaside-Bennington,N,Y,37,Male,N,N,N,Y,N
+2026_6001121140,5/31/2026,1:20,Eglinton Ave W,Old Park Rd,Humewood-Cedarvale,Y,N,66,Male,N,Y,N,Y,N
+2026_6001133854,6/1/2026,18:36,Shorncliffe Rd,Bramshott Rd,Etobicoke City Centre,N,N,63,Male,N,N,N,N,N
+2026_6001265150,6/18/2026,17:26,Bathurst St,Danby Ave,Clanton Park,Y,N,90,Male,N,N,Y,N,N
+2026_6001346771,6/29/2026,17:36,Neilson Rd,Tapscott Rd,Malvern West,N,Y,47,Male,N,N,N,N,N
 2026_6001430081,7/10/2026,13:48,Lawrence Ave E,Birchmount Rd,Wexford/Maryvale,Y,N,"64, 61","Male, Female",N,Y,N,N,N
+2026_6001452933,7/13/2026,15:50,Lawrence Ave E,Charlottetown Blvd,Centennial Scarborough,Y,N,91,Female,N,N,N,N,N
 2026_6001481640,7/17/2026,8:44,Dufferin St,Dufferin Park Ave,Dufferin Grove,Y,N,27,Male,N,N,N,N,N
 2026_6001576257,7/29/2026,19:40,Unwin Ave,Leslie St,South Riverdale,N,N,43,Male,N,N,N,N,N
 2026_6001591576,7/31/2026,18:30,King St E,St Lawrence St,Moss Park,N,N,62,Male,N,Y,N,N,N
@@ -1078,3 +1078,11 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2026_6002089357,10/4/2026,1:40,4801 Keele St,,Downsview,N,N,31,Male,N,Y,N,Y,N
 2026_6002149186,10/11/2026,21:51,Scarborough Golf Club Rd,Lawrence Ave E,Golfdale-Cedarbrae-Woburn,N,N,68,Female,N,N,N,Y,N
 2026_6002282924,10/29/2026,9:02,Millwood Rd,Overlea Blvd,Thorncliffe Park,Y,N,42,NA,N,Y,N,N,N
+2026_6002337240,11/5/2026,1:05,563 Oconnor Dr,,Old East York,N,N,79,Male,N,Y,N,Y,N
+2026_6002387577,11/11/2026,17:10,Morningside Ave,Halfway Ave,Malvern East,N,N,83,Male,N,Y,N,Y,N
+2026_6002461872,11/21/2026,18:03,Finch Ave E,Mccowan Rd,Agincourt North,Y,N,61,Male,N,Y,N,Y,N
+2026_6002487598,11/25/2026,9:27,Dundas St W,University Ave,Yonge-Bay Corridor,Y,N,18,Male,N,N,N,N,Y
+2026_6002500174,11/26/2026,21:40,1939 Kennedy Rd,,Dorset Park,N,N,65,Female,N,N,Y,Y,N
+2026_6002513552,11/28/2026,18:03,Steeles Ave E,Kennedy Rd,Steeles,Y,N,47,Female,N,N,N,Y,N
+2026_6002510293,11/28/2026,9:50,St Clair Ave W,Weston Rd,Junction Area,Y,N,70,Female,N,Y,N,N,N
+2026_6002625700,12/13/2026,17:22,Forest Manor Rd,George Henry Blvd,Henry Farm,Y,N,66,Female,N,Y,N,Y,N

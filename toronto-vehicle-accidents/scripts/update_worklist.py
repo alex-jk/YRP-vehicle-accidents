@@ -22,6 +22,13 @@ def filled(v):
 data = {r["ID"]: r for r in rd(D / "Toronto fatal collisions 2016 - now.csv")}
 searched = {r["ID"] for r in rd(D / "searched_no_info.csv")}
 work = rd(D / "research_worklist.csv")
+# Add collisions that arrived in a data refresh since the worklist was built.
+known = {w["ID"] for w in work}
+for i, r in data.items():
+    if i not in known:
+        search = f'{r["Date"]},{r["Time"]},{r["Main Street"]},{r["Main Street 2"]}, {r["Age"]} fatal'
+        work.append({"ID": i, "Search": search, "Done": ""})
+work.sort(key=lambda w: w["ID"], reverse=True)
 counts = {}
 for w in work:
     n = sum(filled(data[w["ID"]][f]) for f in FIELDS) if w["ID"] in data else 0

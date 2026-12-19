@@ -1,4 +1,13 @@
 ID,Search,Done
+2026_6991301938,"6/23/2026,15:53,Kingston Rd,Raspberry Rd, 73 fatal",searched-no-info
+2026_6002625700,"12/13/2026,17:22,Forest Manor Rd,George Henry Blvd, 66 fatal",done
+2026_6002513552,"11/28/2026,18:03,Steeles Ave E,Kennedy Rd, 47 fatal",done
+2026_6002510293,"11/28/2026,9:50,St Clair Ave W,Weston Rd, 70 fatal",done
+2026_6002500174,"11/26/2026,21:40,1939 Kennedy Rd,, 65 fatal",done
+2026_6002487598,"11/25/2026,9:27,Dundas St W,University Ave, 18 fatal",done
+2026_6002461872,"11/21/2026,18:03,Finch Ave E,Mccowan Rd, 61 fatal",done
+2026_6002387577,"11/11/2026,17:10,Morningside Ave,Halfway Ave, 83 fatal",done
+2026_6002337240,"11/5/2026,1:05,563 Oconnor Dr,, 79 fatal",done
 2026_6002282924,"10/29/2026,9:02,Millwood Rd,Overlea Blvd, 42 fatal",partial
 2026_6002149186,"10/11/2026,21:51,Scarborough Golf Club Rd,Lawrence Ave E, 68 fatal",done
 2026_6002089357,"10/4/2026,1:40,4801 Keele St,, 31 fatal",done
@@ -7,16 +16,15 @@ ID,Search,Done
 2026_6001930216,"9/13/2026,17:49,Eglinton Ave E,Mccowan Rd, 29 fatal",done
 2026_6001889080,"9/8/2026,14:04,Bertrand Ave,Crockford Blvd, 22 fatal",done
 2026_6001864527,"9/5/2026,4:40,Finch Ave W,Romifield Ln, 39, 42 fatal",done
-2026_6001856314,"9/4/2026,6:11,Bridletowne Crcl,Finch Av E, 82 fatal",done
 2026_6001860840,"9/4/2026,17:12,Bathurst St,Lonsmount Dr, 37 fatal",done
+2026_6001856314,"9/4/2026,6:11,Bridletowne Crcl,Finch Av E, 82 fatal",done
 2026_6001738439,"8/19/2026,21:30,Sheppard Ave E,Grand River Blvd, 27 fatal",done
 2026_6001591576,"7/31/2026,18:30,King St E,St Lawrence St, 62 fatal",done
 2026_6001576257,"7/29/2026,19:40,Unwin Ave,Leslie St, 43 fatal",done
 2026_6001481640,"7/17/2026,8:44,Dufferin St,Dufferin Park Ave, 27 fatal",done
-2026_6001430081,"7/10/2026,13:48,Lawrence Ave E,Birchmount Rd, 64, 61 fatal",done
 2026_6001452933,"7/7/2026,15:45,Lawrence Ave E,Charlottetown Blvd, 90 fatal",done
+2026_6001430081,"7/10/2026,13:48,Lawrence Ave E,Birchmount Rd, 64, 61 fatal",done
 2026_6001346771,"6/29/2026,17:36,Neilson Rd,Tapscott Rd, 47 fatal",done
-2026_6991301938,"6/23/2026,15:53,Kingston Rd,Raspberry Rd, 73 fatal",searched-no-info
 2026_6001265150,"6/18/2026,16:45,4200 Bathurst St,, 90 fatal",done
 2026_6001133854,"6/1/2026,18:36,79 Shorncliffe Rd,, 63 fatal",done
 2026_6001121140,"5/31/2026,1:19,Eglinton Ave W,Old Park Rd, 66 fatal",done
@@ -35,11 +43,12 @@ ID,Search,Done
 2026_6000526230,"3/12/2026,19:46,Lake Shore Blvd W,Long Branch Loop, 41 fatal",done
 2026_6000480791,"3/6/2026,18:40,Steeles Ave W,Gerry Fitzgerald Dr, 62 fatal",done
 2026_6000384932,"2/21/2026,20:13,Yonge St,Wedgewood Dr, 69 fatal",done
-2026_6000246478,"2/3/2026,8:22,Steeles Ave W,Petrolia Rd, 30 fatal",done
 2026_6000251229,"2/3/2026,19:19,Dundas St W,Acorn Ave, 28 fatal",done
+2026_6000246478,"2/3/2026,8:22,Steeles Ave W,Petrolia Rd, 30 fatal",done
 2026_6000234080,"2/1/2026,14:58,Keele St,Flamborough Dr, 79 fatal",done
 2026_6000052216,"1/8/2026,9:02,Dixon Rd,Islington Ave, 35 fatal",done
 2026_6000039154,"1/6/2026,14:29,2571 Kingston Rd,Midland Ave, 80 fatal",done
+2025_5999999901,"6/12/2025,21:00,Danforth Ave,Broadview Ave, 50 fatal",searched-no-info
 2025_5002723792,"12/31/2025,7:17,Eglinton Ave E,Lillian St, 70 fatal",done
 2025_5002660392,"12/21/2025,16:10,Don Valley Pkwy,Eglinton Ave E, 60 fatal",done
 2025_5002582520,"12/11/2025,8:22,Coronation Dr,Homestead Dr, 74 fatal",done
@@ -61,7 +70,6 @@ ID,Search,Done
 2025_5001385176,"7/3/2025,15:15,Atomic Ave,North Queen St, 56 fatal",done
 2025_5001315029,"6/24/2025,13:02,Victoria Park Ave,Sunrise Ave, 99 fatal",done
 2025_5001286160,"6/20/2025,19:41,Gardiner Expy E,Islington Ave, 24 fatal",done
-2025_5999999901,"6/12/2025,21:00,Danforth Ave,Broadview Ave, 50 fatal",searched-no-info
 2025_5001208906,"6/10/2025,19:06,Kipling Ave,Steeles Ave W, 29 fatal",done
 2025_5001131644,"5/31/2025,21:56,Eglinton Ave E,Torrance Rd, 65 fatal",done
 2025_5001027926,"5/18/2025,0:32,Hwy 401 Eb Off Ramp Ramp E,Renforth Dr, 13, 6, 15 fatal",done
@@ -82,8 +90,8 @@ ID,Search,Done
 2024_4002643089,"12/6/2024,11:45,North Queen St,Atomic Ave, 51 fatal",done
 2024_4002537551,"11/21/2024,0:11,Kennedy Rd,Mcnicoll Ave, 71 fatal",done
 2024_4002513613,"11/18/2024,18:39,650 Lawrence Ave W,, 74 fatal",partial
-2024_4002499237,"11/16/2024,17:13,3850 Sheppard Ave E,, 94 fatal",partial
 2024_4002499365,"11/16/2024,17:30,Sheppard Ave E,Palmdale Dr, 68 fatal",done
+2024_4002499237,"11/16/2024,17:13,3850 Sheppard Ave E,, 94 fatal",done
 2024_4002466842,"11/12/2024,9:00,Danforth Ave,Linnsmore Cres, 90 fatal",done
 2024_4002431236,"11/7/2024,11:07,Don Valley Pkwy S,Richmond Off Ramp, 29 fatal",done
 2024_4002322227,"10/24/2024,0:13,Lakeshore Blvd E,Don Rdwy, 30, 32, 29, 26 fatal",done
@@ -95,16 +103,16 @@ ID,Search,Done
 2024_4001974620,"9/9/2024,6:13,Steeles Ave W,Klondike Dr, 51 fatal",done
 2024_4001856017,"8/24/2024,20:19,Burnhamthorpe Rd,Royalavon Cres, 26 fatal",done
 2024_4001689430,"8/3/2024,1:19,St Clair Ave W,Dufferin St, 32 fatal",done
-2024_4001619827,"7/25/2024,8:50,144 Bloor St W,, 24 fatal",done
 2024_4001624331,"7/25/2024,19:20,Sheppard Ave E,Atrium Ln, 41 fatal",done
+2024_4001619827,"7/25/2024,8:50,144 Bloor St W,, 24 fatal",done
 2024_4001586268,"7/20/2024,21:53,Nugget Ave,Markham Rd, 27 fatal",done
 2024_4001569684,"7/18/2024,17:50,Queen St E,Sackville St, 0, 42 fatal",done
 2024_4001478967,"7/7/2024,0:59,Brimley Rd,Port Royal Trl, 22 fatal",done
 2024_4001454862,"7/4/2024,2:04,F G Gardiner Xy E,Dufferin St, 40 fatal",done
 2024_4001450896,"7/3/2024,15:39,Queen St W,Fuller Ave, 52 fatal",done
 2024_4001323901,"6/18/2024,10:09,Albion Rd,Claireport Cres, 38 fatal",done
-2024_4001308528,"6/16/2024,11:59,Leaside Bdge,Don Valley Parkway N, 76 fatal",done
 2024_4001308802,"6/16/2024,12:42,Bicknell Ave,Rogers Rd, 69 fatal",done
+2024_4001308528,"6/16/2024,11:59,Leaside Bdge,Don Valley Parkway N, 76 fatal",done
 2024_4001225203,"6/6/2024,5:09,Roncesvalles Ave,Boustead Ave, 48 fatal",done
 2024_4001170728,"5/30/2024,13:48,St. Dunstan Dr,Danforth Ave, 37 fatal",done
 2024_4000924442,"4/30/2024,13:23,Avenue Rd,Elgin Ave, 39 fatal",done
@@ -123,22 +131,22 @@ ID,Search,Done
 2024_4000216770,"1/29/2024,13:46,Mcnicoll Ave,Brimley Rd, 60 fatal",done
 2024_4000146970,"1/20/2024,8:43,Lake Shore Blvd E,Cherry St, 18 fatal",done
 2023_3002971030,"12/28/2023,19:11,Dufferin St,Fisher St, 81 fatal",done
+2023_3002964045,"10/27/2023,19:44,150 Wynford Dr,, 72 fatal",done
 2023_3002925553,"12/21/2023,18:42,Cummer Ave,Fleming Dr, 47 fatal",done
 2023_3002835959,"12/9/2023,20:40,256 Epsom Downs Dr,, 50 fatal",done
 2023_3002816709,"12/7/2023,12:46,St Clair Ave W,Winona Dr, 73 fatal",done
 2023_3002774341,"12/2/2023,3:28,176 Cherry St,, 20 fatal",done
 2023_3002743496,"11/28/2023,10:25,Yonge St,Hillsdale Ave E, 75 fatal",done
 2023_3002633234,"11/14/2023,6:42,Wellington St E,Scott St, 57 fatal",done
-2023_3002626902,"11/13/2023,10:33,Dufferin St,Eglinton Ave W, 53 fatal",done
 2023_3002628249,"11/13/2023,13:30,Finch Ave E,Warden Ave, 34 fatal",done
+2023_3002626902,"11/13/2023,10:33,Dufferin St,Eglinton Ave W, 53 fatal",done
 2023_3002611058,"11/11/2023,3:03,Fgx W,B Amd Dunn Av, 22 fatal",done
 2023_3002578946,"11/7/2023,6:20,Kipling Ave,Ronson Dr, 30 fatal",done
 2023_3002515701,"10/30/2023,10:14,Dufferin St,Ridelle Av, 86 fatal",done
-2023_3002964045,"10/27/2023,19:44,150 Wynford Dr,, 72 fatal",done
 2023_3002403703,"10/16/2023,10:40,Davisville Ave,Mount Pleasant Rd, 86 fatal",done
 2023_3002371012,"10/12/2023,6:47,Steeles Ave E,Kelvin Grove Ave, 86 fatal",done
-2023_3002326104,"10/6/2023,4:11,Burnhamthorpe Rd,The West Mall, 25 fatal",done
 2023_3002330153,"10/6/2023,15:44,Browns Line,Jellicoe Ave, 21 fatal",done
+2023_3002326104,"10/6/2023,4:11,Burnhamthorpe Rd,The West Mall, 25 fatal",done
 2023_3002195156,"9/19/2023,23:02,Kingston Rd,Brimley Rd S, 33 fatal",done
 2023_3002177373,"9/17/2023,19:38,690 Glencairn Ave,, 93 fatal",partial
 2023_3002104181,"9/8/2023,20:39,Victoria Park Ave,Biscayne Blvd, 59 fatal",done
@@ -153,8 +161,8 @@ ID,Search,Done
 2023_3001452923,"6/24/2023,0:31,Gardiner E Lower Jarvis Ramp,Lower Jarvis St, 24 fatal",partial
 2023_3001362364,"6/14/2023,12:35,Eglinton Ave E,Mason Rd, 65 fatal",done
 2023_3001288337,"6/6/2023,7:31,Mount Pleasant Bloor Ramp,Mount Pleasant Rd, 29 fatal",done
-2023_3001202915,"5/28/2023,13:30,Greenholm Crct,Lawrence Ave E, 24 fatal",done
 2023_3001205970,"5/28/2023,19:27,Scarlett Rd,Lockheed Blvd, 32 fatal",done
+2023_3001202915,"5/28/2023,13:30,Greenholm Crct,Lawrence Ave E, 24 fatal",done
 2023_3001076357,"5/13/2023,22:12,Finch Ave W,Champagne Dr, 55 fatal",done
 2023_3001015199,"5/7/2023,0:35,Markham Rd,Sheppard Ave E, 58 fatal",done
 2023_3000965934,"5/1/2023,10:55,Brimley Rd,Lawrence Ave E, 60 fatal",done
@@ -169,8 +177,8 @@ ID,Search,Done
 2023_3000027148,"1/4/2023,17:10,Lake Shore Blvd W,Second St, 59 fatal",done
 2022_2002431114,"12/13/2022,9:10,Steeles Ave W,Kipling Ave, 84 fatal",done
 2022_2002424464,"12/12/2022,11:18,Dundas St W,Spadina Ave, 73 fatal",done
-2022_2002282330,"11/23/2022,3:04,Steeles Ave E,Sewells Rd, 19 fatal",done
 2022_2002286735,"11/23/2022,16:27,St Clair Ave E,Yonge St, 20 fatal",done
+2022_2002282330,"11/23/2022,3:04,Steeles Ave E,Sewells Rd, 19 fatal",done
 2022_2002229988,"11/15/2022,18:25,Don Mills Rd,Dvp S Don Mills S Ramp Rd, 79 fatal",partial
 2022_2002129087,"11/1/2022,17:29,Markham Rd,Eastpark Blvd, 19 fatal",done
 2022_2001898372,"9/29/2022,19:20,Skyway Ave,Dixon Rd, 53 fatal",done
@@ -203,11 +211,11 @@ ID,Search,Done
 2022_2000774562,"4/26/2022,11:49,Bluffwood Dr,Steeles Ave E, 99 fatal",done
 2022_2000699120,"4/15/2022,0:43,Don Valley Parkway S,Leaside Bdge, 37 fatal",done
 2022_2000692125,"4/14/2022,3:16,Spadina Ave,King St W, 30 fatal",done
-2022_2000627947,"4/5/2022,1:25,Lansdowne Ave,Lappin Ave, 47 fatal",done
 2022_2000630643,"4/5/2022,12:30,Finch Ave W,400 S Finch E Ramp, 64 fatal",done
+2022_2000627947,"4/5/2022,1:25,Lansdowne Ave,Lappin Ave, 47 fatal",done
 2022_2000598961,"3/31/2022,17:36,Lake Shore Blvd W,Superior Ave, 36, 75, 43 fatal",done
-2022_2000422292,"3/6/2022,2:40,Lake Shore Blvd W,Jameson Ave, 19 fatal",done
 2022_2000425405,"3/6/2022,15:21,Dundas St E,Bond St, 45 fatal",done
+2022_2000422292,"3/6/2022,2:40,Lake Shore Blvd W,Jameson Ave, 19 fatal",done
 2022_2000383216,"2/28/2022,10:50,Finch Ave E,Mccowan Rd, 47 fatal",done
 2022_2000375775,"2/27/2022,3:48,Yore Rd,Keele St, 23 fatal",done
 2022_2000320162,"2/18/2022,11:44,Bay St,College St, 80 fatal",done
@@ -223,14 +231,14 @@ ID,Search,Done
 2021_1002384384,"12/10/2021,23:45,Lake Shore Blvd E,Lower Jarvis St, 35 fatal",done
 2021_1002330287,"12/3/2021,13:25,Tower Dr,Brian Ave, 81 fatal",done
 2021_1002221731,"11/18/2021,9:59,Sherbourne St,Dundas St E, 59 fatal",done
-2021_1002190393,"11/13/2021,20:12,The Queensway,High St, 22 fatal",done
 2021_1002190676,"11/13/2021,21:00,Renforth Dr,Centennial Park Gt, 5 fatal",done
+2021_1002190393,"11/13/2021,20:12,The Queensway,High St, 22 fatal",done
 2021_1002183788,"11/12/2021,20:30,Don Valley Parkway S,Dundas St E, 34 fatal",done
 2021_1002090164,"10/30/2021,18:40,Kennedy Rd,Lawrence Ave E, 65 fatal",done
 2021_1002054917,"10/25/2021,18:35,Lake Shore Blvd W,Twenty First St, 68 fatal",partial
 2021_1002048741,"10/24/2021,20:19,2233 Bartor Rd,, 49 fatal",done
-2021_1002009493,"10/19/2021,11:40,Danforth Ave,Birchmount Rd, 17 fatal",done
 2021_1002013655,"10/19/2021,21:36,O Connor Dr,Pepler Ave, 81 fatal",done
+2021_1002009493,"10/19/2021,11:40,Danforth Ave,Birchmount Rd, 17 fatal",done
 2021_1001982074,"10/15/2021,12:01,Burnhamthorpe Rd,Shaver Ave N, 59 fatal",done
 2021_1001970214,"10/13/2021,19:27,Don Mills Rd,The Donway W, 61 fatal",done
 2021_1001961568,"10/12/2021,16:39,Parkside Dr,Spring Rd, 69, 71 fatal",done
@@ -238,16 +246,16 @@ ID,Search,Done
 2021_1001888393,"10/1/2021,20:39,Eglinton Ave E,Midland Ave, 46 fatal",done
 2021_1001804125,"9/20/2021,10:33,Victoria Park Ave,Sheppard Ave E, 72 fatal",done
 2021_1001791905,"9/18/2021,13:55,Lawrence Ave W,Weston Rd, 49 fatal",done
-2021_1001685952,"9/3/2021,17:35,College St,University Ave, 24 fatal",done
 2021_1001719723,"9/1/2021,11:24,Coxwell Ave,Gerrard St E, 89 fatal",partial
+2021_1001685952,"9/3/2021,17:35,College St,University Ave, 24 fatal",done
 2021_1001657810,"8/30/2021,22:05,Bloor St W,Dorval Rd, 34 fatal",done
 2021_1001633249,"8/27/2021,14:00,Queens Quay West,Bathurst St, 89 fatal",done
 2021_1001622645,"8/26/2021,3:30,Harbour St,York St, 29 fatal",done
 2021_1001608912,"8/24/2021,8:44,5 Fairview Mall Dr,, 87 fatal",done
 2021_1001597350,"8/22/2021,15:33,Caledonia Rd,Lotherton Ptwy, 39 fatal",done
 2021_1001585997,"8/20/2021,20:20,Neilson Rd,Oakmeadow Blvd, 32 fatal",done
-2021_1001569148,"8/18/2021,14:42,Yonge St,Finch Ave E, 80 fatal",done
 2021_1001570554,"8/18/2021,18:10,Avenue Rd,Bloor St W, 18 fatal",done
+2021_1001569148,"8/18/2021,14:42,Yonge St,Finch Ave E, 80 fatal",done
 2021_1001547694,"8/15/2021,14:15,Don Valley Parkway N,Bayview Bloor Dvp N Ramp, 24 fatal",partial
 2021_1001538488,"8/14/2021,2:43,Bloor St W,Eagle Rd, 21 fatal",done
 2021_1001479611,"8/5/2021,23:02,Dufferin St,Ranee Ave, 18 fatal",done
@@ -256,8 +264,8 @@ ID,Search,Done
 2021_1001373443,"7/21/2021,19:37,27 S 427 C S Ramp,Highway 401 X E, 37 fatal",partial
 2021_1001364901,"7/20/2021,16:11,Carlingview Dr,Constellation Crt, 65, 65 fatal",done
 2021_1001297899,"7/10/2021,21:47,Winterton Dr,Lloyd Manor Rd, 61 fatal",done
-2021_1001250454,"7/4/2021,1:38,Kingston Rd,Sheppard Ave E, 23 fatal",done
 2021_1001250737,"7/4/2021,3:25,Sheppard Ave W,William R Allen Rd, 32 fatal",done
+2021_1001250454,"7/4/2021,1:38,Kingston Rd,Sheppard Ave E, 23 fatal",done
 2021_1001249614,"7/3/2021,22:33,Don Valley Parkway S,Gerrard St E, 19 fatal",done
 2021_1001195784,"6/26/2021,10:04,Huntingwood Dr,Colinayre Cres, 55 fatal",done
 2021_1001163687,"6/21/2021,18:42,Finch Ave E,Kenneth Ave, 77 fatal",done
@@ -274,8 +282,8 @@ ID,Search,Done
 2021_1000073767,"1/12/2021,19:03,Finch Ave W,Kipling Ave, 43 fatal",done
 2021_1000002228,"1/1/2021,11:29,Keele St,Sheppard Ave W, 67 fatal",done
 2020_0002450003,"12/30/2020,17:21,Kennedy Rd,Sheppard Ave E, 56 fatal",done
-2020_0002372537,"12/17/2020,11:41,Lawrence Ave E,Howden Rd, 44 fatal",done
 2020_0002374044,"12/17/2020,15:50,168 Clonmore Dr,, 31 fatal",done
+2020_0002372537,"12/17/2020,11:41,Lawrence Ave E,Howden Rd, 44 fatal",done
 2020_0002332478,"12/10/2020,23:44,Martin Grove Rd,Gihon Spring Dr, 25 fatal",done
 2020_0002298555,"12/5/2020,17:16,2255 Markham Rd,, 39 fatal",done
 2020_0002279200,"12/2/2020,18:29,Dufferin St,Sylvan Ave, 23 fatal",done
@@ -290,11 +298,11 @@ ID,Search,Done
 2020_0001815972,"9/20/2020,18:12,Dundas St W,Denison Ave, 37 fatal",done
 2020_0001776003,"9/19/2020,6:16,Kipling Ave,Stevenson Rd, 62 fatal",done
 2020_0001766820,"9/17/2020,22:40,Warden Ave,401 C E Warden N Ramp, 32 fatal",done
-2020_0001670162,"9/4/2020,4:31,Dundas St W,Nottingham Dr, 32 fatal",done
-2020_0001670339,"9/4/2020,5:51,Finch Ave W,400 N Finch E Ramp, 53 fatal",done
 2020_0001673785,"9/4/2020,15:43,Birchmount Rd,Cass Ave, 34 fatal",done
-2020_0001521326,"8/14/2020,4:45,Lake Shore Blvd E,Cherry St, 63 fatal",partial
+2020_0001670339,"9/4/2020,5:51,Finch Ave W,400 N Finch E Ramp, 53 fatal",done
+2020_0001670162,"9/4/2020,4:31,Dundas St W,Nottingham Dr, 32 fatal",done
 2020_0001522941,"8/14/2020,11:05,Caledonia Rd,Glengrove Ave, 0 fatal",partial
+2020_0001521326,"8/14/2020,4:45,Lake Shore Blvd E,Cherry St, 63 fatal",partial
 2020_0001501323,"8/11/2020,11:09,The East Mall,Montebello Gdns, 3 fatal",done
 2020_0001402441,"7/28/2020,7:00,Stanley Ave,Station Rd, 80 fatal",partial
 2020_0001393549,"7/26/2020,21:19,881 Sheppard Ave W,, 26 fatal",done
@@ -302,8 +310,8 @@ ID,Search,Done
 2020_0001064422,"6/9/2020,22:11,Brimley Rd,Comrie Ter, 21 fatal",done
 2020_0001045060,"6/7/2020,0:15,Keele St,Calvington Dr, 17 fatal",done
 2020_0001010606,"6/1/2020,18:20,Bathurst St,Glengrove Ave, 29 fatal",done
-2020_0000923881,"5/19/2020,10:40,Lawrence Ave E,Kennedy Rd, 59 fatal",done
 2020_0000927087,"5/19/2020,19:52,Burnhamthorpe Rd,Mill Rd, 62 fatal",done
+2020_0000923881,"5/19/2020,10:40,Lawrence Ave E,Kennedy Rd, 59 fatal",done
 2020_0000888584,"5/13/2020,9:45,Lawrence Ave E,Fern Meadow Rd, 75 fatal",done
 2020_0000886175,"5/12/2020,21:09,Tapscott Rd,Melford Dr, 33 fatal",done
 2020_0000656670,"4/3/2020,23:10,Steeles Ave W,Islington Ave, 28 fatal",done
@@ -320,14 +328,14 @@ ID,Search,Done
 2019_9002354607,"12/6/2019,17:20,3680 Keele St,, 75 fatal",partial
 2019_9002294353,"11/28/2019,6:23,Islington Ave,Aviemore Dr, 77 fatal",done
 2019_9002274826,"11/25/2019,12:10,Don Mills Rd,Green Belt Dr, 17 fatal",done
-2019_9002255296,"11/22/2019,13:52,Lawrence Ave W,Rosewell Ave, 91 fatal",done
 2019_9002258968,"11/22/2019,23:21,St Clair Ave W,Christie St, 84 fatal",done
+2019_9002255296,"11/22/2019,13:52,Lawrence Ave W,Rosewell Ave, 91 fatal",done
 2019_9002248311,"11/21/2019,13:40,Mccowan Rd,Sandhurst Crcl, 66 fatal",done
-2019_9002192000,"11/13/2019,9:43,960 Lawrence Ave W,, 69 fatal",done
 2019_9002192530,"11/13/2019,10:51,Keele St,Lawrence Ave W, 24 fatal",done
+2019_9002192000,"11/13/2019,9:43,960 Lawrence Ave W,, 69 fatal",done
 2019_9002099223,"10/30/2019,20:15,39 Howden Rd,, 56 fatal",done
-2019_9002079433,"10/28/2019,6:29,Eglinton Ave E,Don Mills Rd, 74 fatal",done
 2019_9002080634,"10/28/2019,10:05,St Clair Ave W,Castleton Ave, 83 fatal",done
+2019_9002079433,"10/28/2019,6:29,Eglinton Ave E,Don Mills Rd, 74 fatal",done
 2019_9001965744,"10/11/2019,16:24,1166 Islington Ave,, 50 fatal",done
 2019_9001878764,"9/29/2019,20:31,Kipling Ave,Bethridge Rd, 58 fatal",done
 2019_9001872287,"9/28/2019,20:15,Kennedy Rd,St Clair Ave E, 67 fatal",done
@@ -336,8 +344,8 @@ ID,Search,Done
 2019_9001790358,"9/17/2019,20:00,Lawrence Ave E,Ainsdale Rd, 59 fatal",done
 2019_9001734593,"9/10/2019,9:59,Yonge St,Erskine Ave, 54 fatal",done
 2019_9001711653,"9/7/2019,0:17,Lawrence Ave E,Underhill Dr, 20 fatal",done
-2019_9001704678,"9/6/2019,6:30,Warden Ave,Mcnicoll Ave, 96 fatal",done
 2019_9001708503,"9/6/2019,16:17,Dixon Rd,Islington Ave, 75 fatal",done
+2019_9001704678,"9/6/2019,6:30,Warden Ave,Mcnicoll Ave, 96 fatal",done
 2019_9001661234,"8/30/2019,20:23,Sheppard Ave E,Abbotsfield Gt, 34 fatal",done
 2019_9001623743,"8/25/2019,20:35,Kingston Rd,Morningside Ave, 72 fatal",done
 2019_9001591969,"8/21/2019,11:30,Sheppard Ave E,Midland Ave, 76 fatal",done
@@ -359,8 +367,8 @@ ID,Search,Done
 2019_9001044395,"6/6/2019,21:24,Sheppard Ave W,Goddard St, 31 fatal",done
 2019_9000983992,"5/29/2019,13:28,14 Plymbridge Rd,, 28 fatal",partial
 2019_9000846736,"5/10/2019,1:24,Brimley Rd,Mcnicoll Ave, 16 fatal",done
-2019_9000618194,"4/6/2019,9:07,Scottfield Dr,Finch Ave E, 88 fatal",done
 2019_9000618680,"4/6/2019,10:41,Victoria Park Ave,Finch Ave E, 44 fatal",done
+2019_9000618194,"4/6/2019,9:07,Scottfield Dr,Finch Ave E, 88 fatal",done
 2019_9000563702,"3/29/2019,6:30,Bloor St E,Sherbourne St, 62 fatal",done
 2019_9000524060,"3/23/2019,3:30,Sheppard Ave W,Sunfield Rd, 35 fatal",done
 2019_9000419013,"3/7/2019,9:01,Eglinton Ave W,Mcroberts Ave, 79 fatal",done
@@ -369,13 +377,14 @@ ID,Search,Done
 2019_9000198863,"2/1/2019,2:58,Meadowvale Rd,Generation Blvd, 40 fatal",done
 2019_9000115545,"1/19/2019,5:30,Millwood Rd,Laird Dr, 20 fatal",done
 2019_9000107139,"1/17/2019,21:22,Lennox St,Bathurst St, 67 fatal",done
-2019_9000097480,"1/16/2019,13:03,Allen X S Lawrence E Ramp,Lawrence Ave W, 40 fatal",done
 2019_9000097665,"1/16/2019,13:32,2350 Dufferin St,, 75 fatal",done
-2019_9000088115,"1/15/2019,5:55,155 University Ave,, 58 fatal",partial
+2019_9000097480,"1/16/2019,13:03,Allen X S Lawrence E Ramp,Lawrence Ave W, 40 fatal",done
+2019_9000088115,"1/15/2019,5:55,155 University Ave,, 58 fatal",done
 2019_9000074527,"1/12/2019,22:13,Mccowan Rd,Brimorton Dr, 44 fatal",done
 2019_9000047172,"1/8/2019,18:38,O Connor Dr,St Clair Ave E, 69 fatal",done
 2019_9000040914,"1/7/2019,20:12,Close Ave,Queen St W, 60 fatal",done
 2019_9000008532,"1/2/2019,14:05,Lexington Ave,Silverstone Dr, 52 fatal",partial
+2018_8008069034,"5/4/2018,23:54,Dixon Rd,27 S Dixon W Ramp, 63 fatal",done
 2018_8002363781,"12/26/2018,18:53,4968 Dundas St W,, 76 fatal",partial
 2018_8002341194,"12/22/2018,6:23,Davenport Rd,Hazelton Ave, 53 fatal",done
 2018_8002249590,"12/7/2018,18:30,Finch Ave E,Wayside Ave, 83 fatal",done
@@ -384,15 +393,15 @@ ID,Search,Done
 2018_8002139374,"11/20/2018,18:04,665 Lawrence Ave W,, 57 fatal",done
 2018_8002088211,"11/12/2018,18:22,Ellesmere Rd,Neilson Rd, 53 fatal",done
 2018_8002065935,"11/9/2018,6:50,Ellesmere Rd,Birchmount Rd, 59 fatal",done
-2018_8002016979,"11/1/2018,17:12,Avenue Rd,Glengarry Ave, 56 fatal",done
 2018_8002018204,"11/1/2018,20:43,Kipling Ave,Annabelle Dr, 92 fatal",done
+2018_8002016979,"11/1/2018,17:12,Avenue Rd,Glengarry Ave, 56 fatal",done
 2018_8001923925,"10/18/2018,12:17,Ossington Ave,Northumberland St, 96 fatal",done
-2018_8001856890,"10/8/2018,1:17,Sheppard Ave E,Bonnington Pl, 34 fatal",done
 2018_8001860748,"10/8/2018,20:15,685 Queen St E,, 61 fatal",done
+2018_8001856890,"10/8/2018,1:17,Sheppard Ave E,Bonnington Pl, 34 fatal",done
 2018_8001843657,"10/5/2018,18:52,708 Scarlett Rd,, 48 fatal",done
 2018_8001812203,"10/1/2018,6:22,The Queensway,Windermere Ave, 53 fatal",done
-2018_8001780907,"9/26/2018,7:09,St Clair Ave E,Jeanette St, 60 fatal",done
 2018_8001785891,"9/26/2018,20:53,3850 Sheppard Ave E,, 79 fatal",done
+2018_8001780907,"9/26/2018,7:09,St Clair Ave E,Jeanette St, 60 fatal",done
 2018_8001751421,"9/21/2018,16:00,Nuthatch Lane,Doctor O Lane, 57 fatal",done
 2018_8001744519,"9/20/2018,16:00,Dufferin St,Castlefield Ave, 90 fatal",partial
 2018_8001732179,"9/18/2018,18:50,Keele St,Aileen Ave, 40 fatal",done
@@ -417,10 +426,9 @@ ID,Search,Done
 2018_8000967424,"5/29/2018,9:34,Steeles Ave E,Kennedy Rd, 82 fatal",done
 2018_8000912175,"5/20/2018,23:07,Wilson Ave,401 C W Wilson Av Ramp, 40 fatal",done
 2018_8000880741,"5/16/2018,8:00,Jones Ave,Dundas St E, 54 fatal",done
-2018_8000874551,"5/15/2018,9:35,Yonge St,Lawrence Ave E, 73 fatal",done
-2018_8000877104,"5/15/2018,15:58,Lake Shore Bv W,Colborne Lodge Dr, 36 fatal",done
 2018_8000879182,"5/15/2018,22:37,Lake Shore Blvd W,Thirteenth St, 25 fatal",done
-2018_8008069034,"5/4/2018,23:54,Dixon Rd,27 S Dixon W Ramp, 63 fatal",done
+2018_8000877104,"5/15/2018,15:58,Lake Shore Bv W,Colborne Lodge Dr, 36 fatal",done
+2018_8000874551,"5/15/2018,9:35,Yonge St,Lawrence Ave E, 73 fatal",done
 2018_8000722475,"4/23/2018,0:20,Finch Ave W,Signet Dr, 42 fatal",done
 2018_8000716427,"4/21/2018,23:41,Sewells Rd,Hupfield Trl, 27 fatal",done
 2018_8000662467,"4/13/2018,15:12,Jane St,Beverly Hills Dr, 41 fatal",done
@@ -437,14 +445,14 @@ ID,Search,Done
 2018_8000148881,"1/24/2018,11:50,Warden Ave,Bamburgh Crcl, 63 fatal",done
 2018_8000090859,"1/15/2018,15:20,23 Ianhall Rd,, 5 fatal",done
 2018_8000053420,"1/9/2018,18:17,Eglinton Ave E,Rosemount Dr, 74 fatal",done
-2018_8000040229,"1/7/2018,18:16,Eglinton Ave W,Royal York Rd, 87 fatal",done
 2018_8000041197,"1/7/2018,21:51,Steeles Ave E,Eastvale Dr, 21 fatal",done
+2018_8000040229,"1/7/2018,18:16,Eglinton Ave W,Royal York Rd, 87 fatal",done
 2018_8000026643,"1/5/2018,11:45,Sheppard St,Adelaide St W, 85 fatal",done
 2018_8000009665,"1/2/2018,17:18,Brimley Rd,Heather Rd, 71 fatal",done
 2018_8000000539,"1/1/2018,1:25,Bayview Ave,Pottery Rd, 38 fatal",done
 2017_7003241293,"12/21/2017,15:28,Kingston Rd,Warden Ave, 40 fatal",done
-2017_7003233329,"12/20/2017,11:39,College St,Ossington Ave, 45 fatal",done
 2017_7003236001,"12/20/2017,18:45,Passmore Ave,Maybrook Dr, 59 fatal",done
+2017_7003233329,"12/20/2017,11:39,College St,Ossington Ave, 45 fatal",done
 2017_7003222099,"12/18/2017,17:35,Eglinton Ave W,Weston Rd, 85 fatal",done
 2017_7003211588,"12/17/2017,0:41,Kingston Rd,Guildwood Pkwy, 53 fatal",done
 2017_7003200949,"12/15/2017,12:37,Church St,Wellington St E, 23 fatal",done
@@ -459,8 +467,8 @@ ID,Search,Done
 2017_7001803830,"10/5/2017,3:31,Yonge St,Lawrence Ave W, 21 fatal",done
 2017_7001803207,"10/4/2017,23:08,900 York Mills Rd,, 63 fatal",done
 2017_7001794171,"10/3/2017,16:23,Sentinel Rd,Assiniboine Rd, 24 fatal",done
-2017_7001762491,"9/28/2017,16:30,Birchmount Rd,Zenith Dr, 56 fatal",done
 2017_7001764156,"9/28/2017,21:35,4322 Mccowan Rd,, 71 fatal",done
+2017_7001762491,"9/28/2017,16:30,Birchmount Rd,Zenith Dr, 56 fatal",done
 2017_7001757365,"9/27/2017,21:25,Warden Ave,Continental Pl, 5, 33 fatal",done
 2017_7001709828,"9/20/2017,19:53,Broadview Ave,Nealon Ave, 86 fatal",done
 2017_7001671435,"9/15/2017,6:52,Steeles Ave W,Highway 27 N, 56 fatal",done
@@ -473,8 +481,8 @@ ID,Search,Done
 2017_7001442419,"8/10/2017,18:10,Sheppard Ave E,Water Tower Gt, 50 fatal",done
 2017_7001372973,"7/31/2017,7:13,Sherbourne St,Dundas St E, 73 fatal",done
 2017_7001319124,"7/22/2017,23:05,Scarborough Golf Club Rd,Lawrence Ave E, 83 fatal",done
-2017_7001287888,"7/18/2017,10:54,Eglinton Ave E,Midland Ave, 70 fatal",done
 2017_7001289449,"7/18/2017,15:04,Bloor St W,Jane St, 70 fatal",done
+2017_7001287888,"7/18/2017,10:54,Eglinton Ave E,Midland Ave, 70 fatal",done
 2017_7001224899,"7/8/2017,20:07,Bayview Ave,Bloor W Bayview N Ramp, 35 fatal",done
 2017_7001169974,"6/30/2017,13:04,847 Jane St,, 70 fatal",done
 2017_7001052989,"6/13/2017,16:06,5085 Sheppard Ave E,, 1 fatal",partial
@@ -493,13 +501,13 @@ ID,Search,Done
 2017_7000487878,"3/19/2017,2:55,106 York Mills Rd,, 49 fatal",done
 2017_7000485980,"3/18/2017,19:32,Jarvis St,Earl Pl, 62 fatal",done
 2017_7000416403,"3/7/2017,15:38,Bloor St W,Kennedy Park Rd, 38 fatal",done
+2017_7000396718,"3/4/2017,12:49,Rexdale Blvd,Ramp To Entrance Rd, 90 fatal",done
 2017_7000395986,"3/4/2017,10:01,Sheppard Ave W,Magellan Dr, 9 fatal",done
-2017_7000396718,"3/4/2017,12:49,Rexdale Blvd,Ramp To Entrance Rd, 90 fatal",partial
 2017_7000337302,"2/23/2017,10:22,Adelaide St W,Bay St, 79 fatal",done
 2017_7000303904,"2/18/2017,0:29,Kipling Ave,New Toronto St, 34 fatal",done
 2017_7000203536,"2/2/2017,2:19,Brimley Rd,Elgar Ave, 26 fatal",done
-2017_7000178103,"1/29/2017,1:10,F G Gardiner Xy E,Spadina Ave, 19 fatal",done
 2017_7000178684,"1/29/2017,3:45,F G Gardiner Xy W,South Kingsway Ramp, 24 fatal",done
+2017_7000178103,"1/29/2017,1:10,F G Gardiner Xy E,Spadina Ave, 19 fatal",done
 2017_7000155315,"1/25/2017,14:40,Finch Ave W,Weston Rd, 86 fatal",done
 2017_7000125598,"1/21/2017,0:40,Browns Line,Lakeshore W Browns Li Ramp, 24 fatal",done
 2017_7000045777,"1/8/2017,18:29,Ellesmere Rd,Mondeo Dr, 77 fatal",done
@@ -517,11 +525,11 @@ ID,Search,Done
 2016_6001927266,"10/30/2016,2:27,Pharmacy Ave,Eglinton Ave E, 33 fatal",done
 2016_6001911469,"10/27/2016,15:49,Cherry St,Polson St, 54 fatal",done
 2016_6001868616,"10/20/2016,19:22,Eglinton Ave E,Hanna Rd, 63 fatal",done
-2016_6001813893,"10/12/2016,11:09,Davenport Rd,Ossington Ave, 98 fatal",done
 2016_6001813950,"10/12/2016,11:17,Eglinton Ave E,Midland Ave, 41 fatal",done
+2016_6001813893,"10/12/2016,11:09,Davenport Rd,Ossington Ave, 98 fatal",done
 2016_6001807391,"10/11/2016,11:52,8 Silverdale Cres,, 80 fatal",done
-2016_6001750735,"10/2/2016,10:58,Eglinton Ave E,Winter Ave, 81 fatal",done
 2016_6001753301,"10/2/2016,19:40,Eglinton Ave E,Midland Ave, 72 fatal",done
+2016_6001750735,"10/2/2016,10:58,Eglinton Ave E,Winter Ave, 81 fatal",done
 2016_6001741045,"9/30/2016,19:28,Eglinton Ave W,Chiltern Hill Rd, 96 fatal",partial
 2016_6001731128,"9/29/2016,10:40,2336 St Clair Ave W,, 72 fatal",done
 2016_6001682532,"9/21/2016,17:35,St Clair Ave W,Rushton Rd, 68 fatal",done
@@ -531,20 +539,20 @@ ID,Search,Done
 2016_6001535813,"8/30/2016,6:30,Warden Ave,Finch Ave E, 26 fatal",done
 2016_6001466377,"8/19/2016,9:04,Finch Ave E,Skymark Dr, 80 fatal",done
 2016_6001433140,"8/14/2016,2:50,Steeles Ave E,Reesor Rd, 23 fatal",done
-2016_6001376721,"8/5/2016,12:25,Finch Ave W,Talbot Rd, 83 fatal",done
 2016_6001378926,"8/5/2016,18:29,Rexdale Blvd,Humberwood Blvd, 26 fatal",done
+2016_6001376721,"8/5/2016,12:25,Finch Ave W,Talbot Rd, 83 fatal",done
 2016_6001334259,"7/29/2016,18:25,Kingston Rd,Guildcrest Dr, 61 fatal",done
 2016_6001326720,"7/28/2016,14:50,Parliament St,Shuter St, 82 fatal",done
 2016_6001289424,"7/22/2016,19:48,Royal York Rd,Strath Humber Crt, 31 fatal",done
 2016_6001222638,"7/12/2016,17:10,Birmingham St,Elsinore Path, 57 fatal",partial
 2016_6001183781,"7/6/2016,18:31,401 C W Mccowan N Ramp Rd,Mccowan Rd, 40 fatal",partial
-2016_6001174210,"7/5/2016,11:20,Albion Rd,Islington Ave, 55 fatal",done
 2016_6001174772,"7/5/2016,12:47,740 Dupont St,, 71 fatal",done
+2016_6001174210,"7/5/2016,11:20,Albion Rd,Islington Ave, 55 fatal",done
 2016_6001171035,"7/4/2016,20:55,Kipling Ave,Westhumber Blvd, 73 fatal",done
 2016_6001157650,"7/2/2016,18:12,Queens Quay E,Bonnycastle St, 35 fatal",done
 2016_6001088034,"6/22/2016,6:55,Dynevor Rd,Kirknewton Rd, 66 fatal",done
 2016_6001053517,"6/17/2016,3:03,Danforth Rd,St Clair Ave E, 21 fatal",done
-2016_6001039195,"6/15/2016,0:37,Lawrence Ave E,Valparaiso Ave, 70 fatal",partial
+2016_6001039195,"6/15/2016,0:37,Lawrence Ave E,Valparaiso Ave, 70 fatal",done
 2016_6001035774,"6/14/2016,14:15,Bremner Blvd,Spadina Ave, 38 fatal",done
 2016_6000983076,"6/6/2016,14:35,Kennedy Rd,Eglinton Ave E, 68 fatal",done
 2016_6000942671,"5/31/2016,14:41,Don Valley Parkway S,Lawrence Ave E, 72 fatal",done
@@ -566,8 +574,8 @@ ID,Search,Done
 2016_6000441684,"3/14/2016,9:52,Don Mills Rd,Finch Ave E, 55 fatal",done
 2016_6000414700,"3/9/2016,18:35,Steeles Ave W,Islington Ave, 28 fatal",done
 2016_6000381883,"3/4/2016,14:11,Jarvis St,Queen St E, 30 fatal",done
-2016_6000291466,"2/18/2016,13:15,Dawes Rd,Secord Ave, 74 fatal",done
 2016_6000294353,"2/18/2016,22:30,Macdonell Ave,Ln N Queeen E Fuller, 70 fatal",done
+2016_6000291466,"2/18/2016,13:15,Dawes Rd,Secord Ave, 74 fatal",done
 2016_6000261829,"2/13/2016,10:18,Finch Ave W,Tobermory Dr, 71 fatal",done
 2016_6000243323,"2/10/2016,9:54,Wedgewood Dr,Tobruk Cres, 84 fatal",done
 2016_6000188538,"2/1/2016,10:33,Birmingham St,Twenty First St, 88 fatal",done
@@ -579,4 +587,4 @@ ID,Search,Done
 2016_6000080482,"1/14/2016,11:29,Steeles Ave E,Pharmacy Ave, 36 fatal",done
 2016_6000042274,"1/8/2016,5:20,Brown S Line,Lake Shore Blvd W, 42 fatal",done
 2016_6000032002,"1/6/2016,14:29,Black Creek Dr,Eglinton Ave W, 90 fatal",done
-2016_6000014911,"1/3/2016,19:15,1400 Kennedy Rd,, 39 fatal",partial
+2016_6000014911,"1/3/2016,19:15,1400 Kennedy Rd,, 39 fatal",done
