@@ -30,6 +30,7 @@ OUT_PATH = DATA_DIR / "Toronto fatal collisions 2006 - now.csv"
 OUT_PATH_2016 = DATA_DIR / "Toronto fatal collisions 2016 - now.csv"
 OVERRIDES_PATH = DATA_DIR / "overrides.csv"    # ID,Field,Value,Note - manual fixes from news research
 EXCLUSIONS_PATH = DATA_DIR / "exclusions.csv"  # ID,Reason - collisions with no motor vehicle
+ADDITIONS_PATH = DATA_DIR / "manual_additions.csv"  # COLUMNS + Note - news-reported deaths not yet in city data
 COLUMNS = ["ID", "Date", "Time", "Main Street", "Main Street 2", "Municipality", "Intersection",
            "Motorcycle", "Age", "Gender", "Mobility Scooter", "Pedestrian", "Single Vehicle",
            "Night", "Cyclist"]
@@ -159,6 +160,29 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
+def _street_keys(row):
+    """First word of each street name, lowercased ('Queen St W' -> 'queen'); house numbers skipped."""
+    keys = set()
+    for s in (row["Main Street"], row["Main Street 2"]):
+        words = [w for w in s.lower().split() if not w.isdigit()]
+        if words:
+            keys.add(words[0])
+    return keys
+
+
+def add_manual_rows(rows):
+    """Append provisional rows from manual_additions.csv. A manual row is skipped (with a
+    message) once the city data has a collision on the same date sharing a street name,
+    so it can then be deleted from manual_additions.csv."""
+    for m in read_csv(ADDITIONS_PATH):
+        match = next((r for r in rows if r["Date"] == m["Date"] and _street_keys(r) & _street_keys(m)), None)
+        if match:
+            print(f"manual addition {m['ID']} now in city data as {match['ID']}; remove it from manual_additions.csv")
+            continue
+        rows.append({c: m[c] for c in COLUMNS})
+    return rows
+
+
 def apply_manual_fixes(rows):
     """Drop rows listed in exclusions.csv, then apply cell fixes from overrides.csv."""
     excluded = {r["ID"] for r in read_csv(EXCLUSIONS_PATH)}
@@ -184,7 +208,7 @@ def write_rows(path, rows):
 
 def main():
     text = get(ksi_csv_url()).read().decode("utf-8-sig")
-    rows = apply_manual_fixes(build_rows(csv.DictReader(io.StringIO(text))))
+    rows = apply_manual_fixes(add_manual_rows(build_rows(csv.DictReader(io.StringIO(text)))))
     rows.sort(key=lambda r: datetime.strptime(r["Date"], "%m/%d/%Y"))
     write_rows(OUT_PATH, rows)
     print(f"Wrote {len(rows)} fatal collisions to {OUT_PATH}")
