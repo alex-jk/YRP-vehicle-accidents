@@ -1,0 +1,22 @@
+ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,Age Group,Gender,Mobility Scooter,Pedestrian,Single Vehicle,Night,Cyclist
+2023_35339,1/30/2023,6:30,9th Line,Bloomington Road,Whitchurch-Stouffville,Y,N,"NA, NA","Adult, Adult","Male, Male",N,N,N,N,N
+2023_170962,5/19/2023,23:49,Major MacKenzie Dr W,Jane Street,Vaughan,Y,N,NA,NA,NA,N,Y,N,Y,N
+2023_238781,7/5/2023,12:22,Dudley Avenue,NA,Markham,N,NA,NA,NA,NA,NA,Y,NA,N,NA
+2023_269592,7/29/2023,10:23,Keele Street,Sherwood Park Dr,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,N,NA
+2023_307937,8/31/2023,4:38,Mount Albert Road,Centre Street,East Gwillimbury,Y,N,NA,Adult,NA,N,N,Y,Y,N
+2023_346748,10/5/2023,6:44,Confederation Parkway,Camden Drive,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,Y,NA
+2024_65346,3/1/2024,18:46,Highway 404,Queensville Sideroad,East Gwillimbury,Y,N,NA,Adult,Male,N,N,N,N,N
+2025_35158,1/30/2025,17:49,Kennedy Road,Gorvette Road,Markham,Y,N,NA,NA,NA,N,Y,N,Y,N
+2025_49725,2/12/2025,21:56,Sugarforest Drive,NA,Vaughan,N,N,NA,Youth,Male,N,N,N,N,N
+2025_58682,2/21/2025,19:28,Simcoe Promenade,NA,Markham,N,N,NA,Adult,Female,N,N,Y,Y,N
+2025_133978,4/26/2025,22:56,Jane Street,Kirby Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,Y,NA
+2025_160689,5/19/2025,16:05,Highway 27,King Vaughan Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,N,NA
+2025_184610,6/7/2025,12:56,Jane Street,Ahmadiyya Avenue,Vaughan,Y,Y,NA,Adult,Male,N,N,N,N,N
+2025_357297,10/27/2025,16:01,Holborn Road,NA,East Gwillimbury,N,NA,NA,NA,NA,NA,N,NA,N,N
+2025_374224,11/12/2025,9:22,Queen Street,Prospect Street,Newmarket,Y,NA,NA,NA,NA,NA,N,Y,N,N
+2026_56278,2/16/2026,2:29,Wellington Street,Goulding Avenue,Aurora,Y,N,NA,Adult,Female,N,Y,N,Y,N
+2026_80978,3/8/2026,12:58,Highway 7,Bayview Avenue,Richmond Hill,Y,Y,NA,NA,NA,N,N,N,N,N
+2026_140789,4/26/2026,0:36,Leslie Street,Doane Road,East Gwillimbury,Y,N,NA,Youth,NA,N,N,Y,Y,N
+2026_363548,10/25/2026,15:23,King Road,NA,King,N,NA,NA,NA,NA,NA,N,NA,N,N
+2026_365975,10/27/2026,18:45,Ravenshoe Road,Miles Road,Georgina,Y,N,NA,Adult,Male,N,N,N,Y,N
+2026_407130,12/3/2026,9:05,McNaughton Road,Keele Street,Vaughan,Y,N,NA,Adult,Female,N,N,N,N,N
