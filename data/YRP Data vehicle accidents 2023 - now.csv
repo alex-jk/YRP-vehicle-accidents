@@ -6,15 +6,15 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2023_175551,5/23/2023,18:11,Pine Valley Drive,Major MacKenzie Dr W,Vaughan,Y,N,20,Adult,Male,N,Y,N,N,N
 2023_183025,5/29/2023,7:52,Jane Street,NA,King,Y,Y,30,Adult,Male,N,N,N,N,N
 2023_189685,6/1/2023,19:21,Pine Valley Drive,NA,Vaughan,N,N,72,Adult,Female,N,N,N,N,N
-2023_238781,7/5/2023,12:22,Dudley Avenue,NA,Markham,N,NA,NA,NA,NA,NA,Y,NA,NA,NA
+2023_238781,7/5/2023,12:22,Dudley Avenue,NA,Markham,N,NA,NA,NA,NA,NA,Y,NA,N,NA
 2023_265277,7/25/2023,22:15,Highway 7,Thornhill Woods Drive,Vaughan,Y,Y,"45, 47","Adult, Adult","Male, Female",N,N,N,N,N
-2023_269592,7/29/2023,10:23,Keele Street,Sherwood Park Dr,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2023_269592,7/29/2023,10:23,Keele Street,Sherwood Park Dr,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,N,NA
 2023_289387,8/15/2023,10:13,Bayview Avenue,Romfield Circuit,Markham,Y,Y,17,Youth,Male,N,N,N,N,N
 2023_308133,8/31/2023,9:49,Jane Street,Highway 407,Vaughan,Y,N,93,Adult,Male,N,N,N,N,N
 2023_307937,8/31/2023,4:38,Mount Albert Road,Centre Street,East Gwillimbury,Y,N,NA,Adult,NA,N,N,Y,Y,N
 2023_320124,9/11/2023,0:05,Highway 7,Jane Street,Vaughan,Y,Y,55,Adult,Male,N,N,N,Y,N
 2023_338607,9/27/2023,17:37,Mullen Drive,Mullen Drive,Vaughan,Y,N,9,Child,Female,N,Y,N,N,N
-2023_346748,10/5/2023,6:44,Confederation Parkway,Camden Drive,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2023_346748,10/5/2023,6:44,Confederation Parkway,Camden Drive,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,Y,NA
 2023_356007,10/13/2023,19:23,Jane Street,Norwood Avenue,Vaughan,Y,N,17,Youth,Male,N,Y,N,N,N
 2023_374835,10/31/2023,10:09,Major MacKenzie Dr W,Vellore Park Avenue,Vaughan,Y,N,57,Adult,Female,N,Y,N,N,N
 2023_399013,11/23/2023,13:47,Green Lane East,2nd Concession Road,East Gwillimbury,Y,N,65,Adult,Female,N,N,N,N,N
@@ -52,12 +52,12 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2025_35158,1/30/2025,17:49,Kennedy Road,Gorvette Road,Markham,Y,N,NA,NA,NA,N,Y,N,Y,N
 2025_49725,2/12/2025,21:56,Sugarforest Drive,NA,Vaughan,N,N,NA,Youth,Male,N,N,N,N,N
 2025_53858,2/17/2025,14:58,Reesor Road,NA,Markham,N,N,78,Adult,Male,N,Y,N,N,N
-2025_58682,2/21/2025,19:28,Simcoe Promenade,NA,Markham,N,NA,NA,Adult,Female,NA,N,NA,Y,N
+2025_58682,2/21/2025,19:28,Simcoe Promenade,NA,Markham,N,N,NA,Adult,Female,N,N,Y,Y,N
 2025_123955,4/18/2025,11:06,Dufferin Street,Major MacKenzie Dr W,Vaughan,Y,N,68,Adult,Female,N,Y,N,N,N
 2025_132946,4/26/2025,1:28,Highway 7,Martin Grove Road,Vaughan,Y,N,76,Adult,Male,N,Y,N,N,N
-2025_133978,4/26/2025,22:56,Jane Street,Kirby Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2025_133978,4/26/2025,22:56,Jane Street,Kirby Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,Y,NA
 2025_153762,5/13/2025,15:43,10th Concession Road,King Road,King,Y,Y,25,Adult,Male,N,N,N,N,N
-2025_160689,5/19/2025,16:05,Highway 27,King Vaughan Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2025_160689,5/19/2025,16:05,Highway 27,King Vaughan Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,N,NA
 2025_166451,5/24/2025,2:39,Howard Avenue,NA,East Gwillimbury,N,N,23,Adult,Male,N,N,Y,Y,N
 2025_184610,6/7/2025,12:56,Jane Street,Ahmadiyya Avenue,Vaughan,Y,Y,NA,Adult,Male,N,N,N,N,N
 2025_185865,6/8/2025,14:15,Jane Street,NA,King,N,N,93,Adult,Male,N,N,N,N,N
