@@ -22,7 +22,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2023_423082,12/17/2023,15:29,Woodland Acres Crescent,NA,Vaughan,N,N,80,Male,N,Y,N,N,N
 2024_12580,1/12/2024,18:01,Donald Cousens Parkway,Copper Creek Drive,Markham,Y,N,27,Male,N,Y,N,N,N
 2024_18118,1/18/2024,7:23,Weston Road,Villa Royale Avenue,Vaughan,Y,N,15,Male,N,Y,N,N,N
-2024_20632,1/20/2024,10:21,Yonge Street,Kirk Drive,Markham,Y,N,Adult,Male,N,N,N,N,N
+2024_20632,1/20/2024,10:21,Yonge Street,Kirk Drive,Markham,Y,N,35,Male,N,N,N,N,N
 2024_30395,1/30/2024,8:07,Highway 27,Major MacKenzie Dr W,Vaughan,Y,N,57,Male,N,N,N,N,N
 2024_51445,2/18/2024,5:30,8th Concession Road,King Road,King,Y,N,18,Female,N,N,Y,Y,N
 2024_65346,3/1/2024,18:46,Highway 404,Queensville Sideroad,East Gwillimbury,Y,N,Adult,Male,N,N,N,N,N
@@ -49,10 +49,10 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2024_398508,12/18/2024,23:25,Highway 27,NA,Vaughan,N,N,64,Male,N,N,N,N,N
 2024_406681,12/28/2024,3:05,9th Line,Hoover Park Drive,Whitchurch-Stouffville,Y,Y,21,Male,N,N,N,Y,N
 2025_13612,1/12/2025,13:17,Dufferin Street,Major MacKenzie Dr W,Vaughan,Y,N,80,Female,N,N,N,N,N
-2025_35158,1/30/2025,17:49,Kennedy Road,Gorvette Road,Markham,Y,NA,NA,NA,NA,Y,NA,NA,NA
-2025_49725,2/12/2025,21:56,Sugarforest Drive,NA,Vaughan,N,N,Youth,N,N,N,N,N,N
+2025_35158,1/30/2025,17:49,Kennedy Road,Gorvette Road,Markham,Y,N,NA,NA,N,Y,N,Y,N
+2025_49725,2/12/2025,21:56,Sugarforest Drive,NA,Vaughan,N,N,Youth,Male,N,N,N,N,N
 2025_53858,2/17/2025,14:58,Reesor Road,NA,Markham,N,N,78,Male,N,Y,N,N,N
-2025_58682,2/21/2025,19:28,Simcoe Promenade,NA,Markham,N,NA,NA,NA,NA,N,NA,Y,N
+2025_58682,2/21/2025,19:28,Simcoe Promenade,NA,Markham,N,NA,NA,Female,NA,N,NA,Y,N
 2025_123955,4/18/2025,11:06,Dufferin Street,Major MacKenzie Dr W,Vaughan,Y,N,68,Female,N,Y,N,N,N
 2025_132946,4/26/2025,1:28,Highway 7,Martin Grove Road,Vaughan,Y,N,76,Male,N,Y,N,N,N
 2025_133978,4/26/2025,22:56,Jane Street,Kirby Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,NA
@@ -60,7 +60,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2025_160689,5/19/2025,16:05,Highway 27,King Vaughan Road,Vaughan,Y,NA,NA,NA,NA,NA,NA,NA,NA
 2025_166451,5/24/2025,2:39,Howard Avenue,NA,East Gwillimbury,N,N,23,Male,N,N,Y,Y,N
 2025_184610,6/7/2025,12:56,Jane Street,Ahmadiyya Avenue,Vaughan,Y,Y,Adult,Male,N,N,N,N,N
-2025_185865,6/8/2025,14:15,Jane Street,NA,King,N,N,Adult,Male,N,N,N,N,N
+2025_185865,6/8/2025,14:15,Jane Street,NA,King,N,N,93,Male,N,N,N,N,N
 2025_207570,6/25/2025,10:01,Davis Drive West,Dufferin Street,King,Y,N,56,Male,N,N,N,N,N
 2025_212206,6/28/2025,22:21,Weston Road,NA,Vaughan,N,N,48,Male,N,N,Y,N,N
 2025_241107,7/21/2025,8:02,Markham Road,Elson Street,Markham,Y,N,69,Female,N,Y,N,N,N
@@ -80,7 +80,7 @@ ID,Date,Time,Main Street,Main Street 2,Municipality,Intersection,Motorcycle,Age,
 2025_403384,12/9/2025,4:06,Kennedy Road,Bloomington Road E,Whitchurch-Stouffville,Y,N,64,Male,N,Y,N,Y,N
 2025_413308,12/18/2025,16:10,Major MacKenzie Dr E,Leslie Street,Richmond Hill,Y,N,65,Male,N,Y,N,N,N
 2026_25888,1/22/2026,11:08,9th Line,Elgin Mills Road E,Markham,Y,N,75,Male,N,N,N,N,N
-2026_40911,2/3/2026,14:12,Woodbine Avenue,Highway 407,Markham,Y,N,NA,Female,N,N,N,N,N
+2026_40911,2/3/2026,14:12,Woodbine Avenue,Highway 407,Markham,Y,N,60,Female,N,N,N,N,N
 2026_56278,2/16/2026,2:29,Wellington Street,Goulding Avenue,Aurora,Y,N,NA,Female,N,Y,N,Y,N
 2026_66374,2/24/2026,15:37,Bloomington Road,Thornbay Drive,Whitchurch-Stouffville,Y,N,71,Female,N,N,N,N,N
 2026_80978,3/8/2026,12:58,Highway 7,Bayview Avenue,Richmond Hill,Y,Y,NA,NA,N,N,N,N,N
