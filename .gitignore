@@ -208,3 +208,6 @@ __marimo__/
 
 # LibreOffice/OpenOffice lock files
 .~lock.*#
+
+# description agent logs
+data/descriptions/logs/
