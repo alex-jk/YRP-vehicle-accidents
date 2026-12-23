@@ -24,7 +24,7 @@ run_shard() {
   local s=$1
   echo "[$(date +%T)] shard $s started"
   claude -p "Follow plan.md in this repository for shard $s. Write your output with the Write tool to $OUT/shard_$s.csv (properly quoted CSV)." \
-    --allowedTools "WebSearch" "WebFetch" "Read" "Glob" "Grep" "Write($OUT/**)" \
+    --allowedTools "WebSearch" "WebFetch" "Read" "Glob" "Grep" "Edit($OUT/**)" \
     > "$LOGS/shard_$s.log" 2>&1
   echo "[$(date +%T)] shard $s finished (exit $?)"
 }
